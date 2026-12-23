@@ -1,0 +1,32 @@
+# 63 Years — Seerah research handoff
+
+A focused, public, source-linked research handoff for the **63 Years** module of The Quran Insights (KhanKaGyan), intended to enrich the existing **Sīrah Press** interactive learning prototype.
+
+**Research status:** draft research and pointers, not scholar-reviewed publication copy. The files are an organized public-safe selection of the existing Prophetic Journey research workbook and site content baseline, not a dump of the private research database or source books. Many views overlap; 463 entries are not 463 unique historical incidents.
+
+## Start here
+
+- [Source links and editorial boundaries](SOURCES.md) — The Sealed Nectar, Yasir Qadhi's Seerah lectures, Qur'an, hadith and tafsir references.
+- [Research inventory](research/index.json) — file names and counts.
+- [36-point master timeline](research/master-timeline.json) — dates as recorded, learning focus, places, themes and candidate citation locators.
+- [30 core event maps](research/event-map.json) — source chapter, Qur'an/tafsir connections and themes.
+- [Seven life phases](research/life_phases.json) — phases for guided reading.
+- [114-Surah reference index](research/revelation-index.json) — 110 inherited research entries and four canonical reference-only placeholders; inherited revelation ordering, not a verified chronology.
+- [50 companions](research/companions.json) and [15 places](research/geography.json).
+- [17 Shama'il topics](research/shamail_character.json), [13 reported emotional moments](research/reported_emotional_moments.json), [10 thematic lenses](research/character_lenses.json), [12 prayer topics](research/dua_topics.json), [15 reported signs](research/miracles_and_signs.json), [7 early witness source entries](research/early_witness_sources.json).
+- [24 hadith pointers](research/hadith_reference_index.json), [26 earlier-prophet story-context records](research/quran_prophet_story_context.json), [13 tafsir pointers](research/tafsir_reference_index.json).
+- [26 supplementary historical event rows](research/additional_historical_events.json), [27 world-context entries](research/world_context.json), [21 separate post-lifetime context entries](research/post_lifetime_context.json).
+
+## How to use this handoff
+
+Use The Sealed Nectar as the core chronological narrative; use the linked Yasir Qadhi lectures as an additional attributed source. The JSON records provide routes into the research, not automatically approved claims. Check the original source before presenting dates, details, quotations, narrators, gradings or event-to-ayah connections. Do not conflate a thematic connection with an occasion of revelation. Page numbers are inherited candidate locators, can vary by edition, and are not newly checked.
+
+For Sīrah Press, preserve the tactile print, detach and collect mechanism. Enrich its time journey with meaningful incidents, life phases, linked character qualities, family/community and people/place lenses, and source drawers. Use clear language, smooth flow and progressive reading depth. Use faceless, non-figurative historical visualizations; no depiction of the Prophet ﷺ or invented dialogue. Let users learn a coherent life story rather than sort isolated facts. Keep post-lifetime context explicitly separate.
+
+Future directions (not part of this handoff's implementation): a fully RTL Urdu interface and a conversational Urdu voice guide with simple large controls, repeat/pause, chapters and an optional non-voice fallback for parents and seniors.
+
+## Data quality and scope
+
+All records are draft pointers. The master timeline contains 36 items and the event map 30; the two are not one-to-one. The source workbook's revelation sheet duplicated Surahs 34, 45, 58 and 63 and omitted 80, 83, 102 and 105. Duplicate entries were removed and those four Surahs added as reference-only placeholders with null revelation indices. The remaining inherited revelation positions have gaps and cannot be treated as a definitive ordering. A full chronology/source audit remains necessary.
+
+Do not import the material wholesale into production. See the source notes for specific verification checkpoints. Original books, full lecture transcripts, nonpublic database, internal reviewer queue and unrelated project data are not included. Public accessibility is for review and handoff; no blanket license to republish third-party source material is granted.
