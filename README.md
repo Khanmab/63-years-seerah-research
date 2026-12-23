@@ -30,3 +30,11 @@ Future directions (not part of this handoff's implementation): a fully RTL Urdu 
 All records are draft pointers. The master timeline contains 36 items and the event map 30; the two are not one-to-one. The source workbook's revelation sheet duplicated Surahs 34, 45, 58 and 63 and omitted 80, 83, 102 and 105. Duplicate entries were removed and those four Surahs added as reference-only placeholders with null revelation indices. The remaining inherited revelation positions have gaps and cannot be treated as a definitive ordering. A full chronology/source audit remains necessary.
 
 Do not import the material wholesale into production. See the source notes for specific verification checkpoints. Original books, full lecture transcripts, nonpublic database, internal reviewer queue and unrelated project data are not included. Public accessibility is for review and handoff; no blanket license to republish third-party source material is granted.
+
+## Sīrah Press archived builds and V2.1 review
+
+- [V1.0 original — 14 memories](prototypes/v1-original/) (exact HTML, ZIP and source files).
+- [V2.0 expanded — 32 memories](prototypes/v2-expanded/) (exact HTML, ZIP and source files).
+- [V2.1 editorial review and implementation handoff](reviews/v2.1/README.md) (32-memory review, 63 Quranic connections, Yasir Qadhi lecture catalog and supplemental story candidates).
+
+The archived builds are preserved unmodified. The review is an editorial correction plan, not publication clearance; no production deployment or audio verification is implied.

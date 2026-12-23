@@ -1,0 +1,85 @@
+{
+  "status": "Supplementary draft topics identified from targeted Yasir Qadhi transcript passages; not cleared for publication. They can be submemories before adding new top-level incidents.",
+  "records": [
+    {
+      "id": "X01",
+      "topic": "Zayd ibn Harithah and the household",
+      "proposed_placement": "Youth and family, before revelation",
+      "lecture_anchors": [
+        {
+          "lecture": 10,
+          "character_offset": 8137,
+          "transcript_sha256": "24c41a8aaff2f611ef042b0f6bc4e984decaa21adf746b15408b57ef908f8740"
+        }
+      ],
+      "learning_value": "Family bonds, dignity and care. Separate his early relationship to the Prophet from later legal discussions; no invented conversations.",
+      "sealed_nectar_candidate": "PDF p. 49 (early believers); specific household narrative needs independent source check."
+    },
+    {
+      "id": "X02",
+      "topic": "The return for Umrah after Hudaybiyyah",
+      "proposed_placement": "Between Hudaybiyyah and later Makkah milestones",
+      "lecture_anchors": [
+        {
+          "lecture": 72,
+          "character_offset": 908,
+          "transcript_sha256": "32627e699d9c72a217f0c7bea8c16b89d2c16e0a3198e40d06dc56d8a02215bd"
+        }
+      ],
+      "learning_value": "Follow through on agreements; the later pilgrimage provides closure to the treaty story.",
+      "sealed_nectar_candidate": "PDF pp. 242–243 (compensatory Umrah); dates and individual terms to be checked."
+    },
+    {
+      "id": "X03",
+      "topic": "The Year of Delegations",
+      "proposed_placement": "After Tabuk, before the Farewell Pilgrimage",
+      "lecture_anchors": [
+        {
+          "lecture": 94,
+          "character_offset": 3275,
+          "transcript_sha256": "d96fa42e40bc7e14fa30296e586590fbbbb8b04efe0104475831053dcd9309bd"
+        },
+        {
+          "lecture": 95,
+          "character_offset": 1534,
+          "transcript_sha256": "2e9df5b19fcb20c1cc89ebd336c00320ba767509334a412db307e81a2162e000"
+        }
+      ],
+      "learning_value": "The mission increasingly involved reception, dialogue and community ties. Qadhi distinguishes the 9 AH peak from earlier delegations; avoid implying they all happened in that year.",
+      "sealed_nectar_candidate": "PDF pp. 285–294 (delegations candidate)."
+    },
+    {
+      "id": "X04",
+      "topic": "The death of Ibrahim and grief",
+      "proposed_placement": "Late Madinan family and character thread",
+      "lecture_anchors": [
+        {
+          "lecture": 97,
+          "character_offset": 34740,
+          "transcript_sha256": "da72c39f18967d36864edaf15be19c125d035bd4096209a4dfd00295939874a9"
+        },
+        {
+          "lecture": 97,
+          "character_offset": 41705,
+          "transcript_sha256": "da72c39f18967d36864edaf15be19c125d035bd4096209a4dfd00295939874a9"
+        }
+      ],
+      "learning_value": "Show compassion in bereavement and the distinction between natural phenomena and claims about individual deaths; verify precise hadith before writing narration.",
+      "sealed_nectar_candidate": "Specific passage pending; hadith collections require locator and grading review."
+    },
+    {
+      "id": "X05",
+      "topic": "Abu Bakr leads the pilgrimage",
+      "proposed_placement": "Separate 9 AH milestone before the Farewell Pilgrimage",
+      "lecture_anchors": [
+        {
+          "lecture": 99,
+          "character_offset": 6447,
+          "transcript_sha256": "801e86eadef71e245651d5d72ccdf5534c6fee4ba72a5c72dd13fef03868d635"
+        }
+      ],
+      "learning_value": "Delegated responsibility and evolving pilgrimage arrangements. Keep the later Farewell Pilgrimage distinct and avoid overbroad generalizations.",
+      "sealed_nectar_candidate": "PDF p. 281 (check specific account and edition)."
+    }
+  ]
+}

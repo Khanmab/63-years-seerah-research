@@ -1,0 +1,1413 @@
+{
+  "status": "104 archived third-party transcript entries identified and SHA-256 checked; source audio not verified",
+  "dataset": "https://huggingface.co/datasets/rwmasood/transcirpt-seerah-dr-yasir-qadhi",
+  "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D",
+  "records": [
+    {
+      "lecture": 1,
+      "id": "YQ-SEERAH-001",
+      "title": "Seerah 1 - Specialities of Prophet Muhammad - Dr. Yasir Qadhi",
+      "transcript_sha256": "98bd6bc38b8ab12ab926278ada0b119c2d812184742f444aa48d1d2a0af4bf8a",
+      "transcript_chars": 39612,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 2,
+      "id": "YQ-SEERAH-002",
+      "title": "Seerah 2 - Specialities of Prophet Muhammad Part 2 - Dr. Yasir Qadhi",
+      "transcript_sha256": "5839e0a26331e6d628a3951991fcdb30b3d8a949561b8873f99b6f3bbbeedf4f",
+      "transcript_chars": 62893,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 3,
+      "id": "YQ-SEERAH-003",
+      "title": "Seerah 3 - Why study the Seerah? & Pre-Islamic Arabia - Dr. Yasir Qadhi",
+      "transcript_sha256": "98b896fb07376440c057c93a8bc749dd3056cb71b7afa6b9685dbe0d3c701d53",
+      "transcript_chars": 65263,
+      "mapped_memories": [
+        1
+      ],
+      "passage_inspected_for_memories": [
+        1
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 4,
+      "id": "YQ-SEERAH-004",
+      "title": "Seerah 4 - Religious status of the world before Islam - Dr. Yasir Qadhi",
+      "transcript_sha256": "ce4276a21ca5db64a0250e38be39a1317ce78ee32d112ac0799e676e2cec2f0b",
+      "transcript_chars": 72459,
+      "mapped_memories": [
+        1
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 5,
+      "id": "YQ-SEERAH-005",
+      "title": "Seerah 5 - Genealogy & Year of the Elephant - Dr. Yasir Qadhi",
+      "transcript_sha256": "2a794fe6e793523fbc43bf972bdfc6d42dd49008df03f15009c62e4a0f549eec",
+      "transcript_chars": 69014,
+      "mapped_memories": [
+        2
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 6,
+      "id": "YQ-SEERAH-006",
+      "title": "Seerah 6 - The Birth of Prophet Muhammad & Why Arabia? - Dr. Yasir Qadhi",
+      "transcript_sha256": "f8dd528b52696f5f5e7369c506e923ede440fdf9a31de852909a28e28360bf25",
+      "transcript_chars": 67463,
+      "mapped_memories": [
+        2
+      ],
+      "passage_inspected_for_memories": [
+        2
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 7,
+      "id": "YQ-SEERAH-007",
+      "title": "Seerah 7 - The early childhood of Prophet Muhammad - Dr. Yasir Qadhi",
+      "transcript_sha256": "b3d839c7659d335392d587fb94c0fab648d1047127cbeec5f4afa7d6ba2986e0",
+      "transcript_chars": 71900,
+      "mapped_memories": [
+        2
+      ],
+      "passage_inspected_for_memories": [
+        2
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 8,
+      "id": "YQ-SEERAH-008",
+      "title": "Seerah 8 - The early manhood of Prophet Muhammad - Dr. Yasir Qadhi",
+      "transcript_sha256": "bf667387e174335de4c450cfca6270eef3634daacca4d6c900d1f93dc1c73d8f",
+      "transcript_chars": 69319,
+      "mapped_memories": [
+        3
+      ],
+      "passage_inspected_for_memories": [
+        3
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 9,
+      "id": "YQ-SEERAH-009",
+      "title": "Seerah 9 - Marriage to Khadija & Re-building Kaa'ba - Dr. Yasir Qadhi",
+      "transcript_sha256": "713f6582294009e501a23eb09ed59583ea239ab9df4725299aba765fc9b7a69d",
+      "transcript_chars": 69197,
+      "mapped_memories": [
+        3,
+        4
+      ],
+      "passage_inspected_for_memories": [
+        3,
+        4
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 10,
+      "id": "YQ-SEERAH-010",
+      "title": "Seerah 10 - Zayd b. Harithah & Beginning of Revelation - Dr. Yasir Qadhi",
+      "transcript_sha256": "24c41a8aaff2f611ef042b0f6bc4e984decaa21adf746b15408b57ef908f8740",
+      "transcript_chars": 82746,
+      "mapped_memories": [
+        5
+      ],
+      "passage_inspected_for_memories": [
+        5
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D",
+      "supplementary_candidate_ids": [
+        "X01"
+      ]
+    },
+    {
+      "lecture": 11,
+      "id": "YQ-SEERAH-011",
+      "title": "Seerah 11 - The Second Revelation - Dr. Yasir Qadhi",
+      "transcript_sha256": "c42d370577de0b1426d7aba4e1b21c98ae018d4ee377072a6ae51a2e0a4e3ef1",
+      "transcript_chars": 66926,
+      "mapped_memories": [
+        5,
+        6
+      ],
+      "passage_inspected_for_memories": [
+        6
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 12,
+      "id": "YQ-SEERAH-012",
+      "title": "Seerah 12 - Declaration of Prophethood - Dr. Yasir Qadhi",
+      "transcript_sha256": "86c7833fb2c78e1e47f3d4882e934bf72556406e9a88fe5c6738540108ff0ccd",
+      "transcript_chars": 73044,
+      "mapped_memories": [
+        7,
+        8
+      ],
+      "passage_inspected_for_memories": [
+        7,
+        8
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 13,
+      "id": "YQ-SEERAH-013",
+      "title": "Seerah 13 - Opposition from the Quraysh - Dr. Yasir Qadhi",
+      "transcript_sha256": "eb263da7fc0ccc86c8c672ad13a29e205a7bc056b3e654d64103ebe4d80b9ecc",
+      "transcript_chars": 71037,
+      "mapped_memories": [
+        7,
+        8,
+        9
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 14,
+      "id": "YQ-SEERAH-014",
+      "title": "Seerah 14 - Torture and persecution of the weak - Dr. Yasir Qadhi",
+      "transcript_sha256": "5a09e024dfa78181d852c2b08b0a375d0c9e7a02ae028a611180373e2f1b10e3",
+      "transcript_chars": 64690,
+      "mapped_memories": [
+        9
+      ],
+      "passage_inspected_for_memories": [
+        9
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 15,
+      "id": "YQ-SEERAH-015",
+      "title": "Seerah 15 - Torture to the Prophet & Abyssinia - Dr. Yasir Qadhi",
+      "transcript_sha256": "fb31b77f044dee19df5483cd6b0b3f8b3f839ad5c94da1b28f2d7a938ec599a5",
+      "transcript_chars": 66494,
+      "mapped_memories": [
+        9,
+        10
+      ],
+      "passage_inspected_for_memories": [
+        10
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 16,
+      "id": "YQ-SEERAH-016",
+      "title": "Seerah 16 - The Incident of the Satanic Verses - Dr. Yasir Qadhi",
+      "transcript_sha256": "eb95d85cadeaf278ffefe8e2507acbd72815c16345940ddc0775292f86cddf07",
+      "transcript_chars": 57338,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 17,
+      "id": "YQ-SEERAH-017",
+      "title": "Seerah 17 - The second migration to Abyssinia - Dr. Yasir Qadhi",
+      "transcript_sha256": "0b05b001f2dedf459f14bd8a9117ae0b61ddd20970a6ebde3eaa7f90b8edcd59",
+      "transcript_chars": 78162,
+      "mapped_memories": [
+        10
+      ],
+      "passage_inspected_for_memories": [
+        10
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 18,
+      "id": "YQ-SEERAH-018",
+      "title": "Seerah 18 - Conversion of Omar & Hamza and Boycott - Dr. Yasir Qadhi",
+      "transcript_sha256": "49999e51483188f2f624ed4abd2cbe1000969c4882dfa1ed5849dbf5d2fdbfce",
+      "transcript_chars": 66662,
+      "mapped_memories": [
+        11,
+        12
+      ],
+      "passage_inspected_for_memories": [
+        11,
+        12
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 19,
+      "id": "YQ-SEERAH-019",
+      "title": "Seerah 19 - Death of Khadija & Abu Talib - Dr. Yasir Qadhi",
+      "transcript_sha256": "07d8327c6fd42c50ec5e4d3d031eb9cc8c1178d7a0c5711d8632a225650a5125",
+      "transcript_chars": 52252,
+      "mapped_memories": [
+        13
+      ],
+      "passage_inspected_for_memories": [
+        13
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 20,
+      "id": "YQ-SEERAH-020",
+      "title": "Seerah 20 - Incident of Ta'if - Dr. Yasir Qadhi",
+      "transcript_sha256": "c126854c54d5f40ee38eb01e7c3223bad369812a068d458d5487f6f28d3a4a73",
+      "transcript_chars": 71738,
+      "mapped_memories": [
+        14
+      ],
+      "passage_inspected_for_memories": [
+        14
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 21,
+      "id": "YQ-SEERAH-021",
+      "title": "Seerah 21 - Night Journey & Ascension to Heavens 1 - Dr. Yasir Qadhi",
+      "transcript_sha256": "4a190f255d56aa2f6d8659fb90a614a53abfa5f64e9d29213d71687004a5e690",
+      "transcript_chars": 77389,
+      "mapped_memories": [
+        15
+      ],
+      "passage_inspected_for_memories": [
+        15
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 22,
+      "id": "YQ-SEERAH-022",
+      "title": "Seerah 22 - Night Journey & Ascension to Heavens 2 - Dr. Yasir Qadhi",
+      "transcript_sha256": "c04025057539e75a4aea4bc3b2df0dcaa17ddc7b1dd27154f07812fdb0dc419f",
+      "transcript_chars": 72002,
+      "mapped_memories": [
+        15
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 23,
+      "id": "YQ-SEERAH-023",
+      "title": "Seerah 23 - Night Journey & Ascension to Heavens 3 - Dr. Yasir Qadhi",
+      "transcript_sha256": "223c6fe1411b9221d796142bcb5956c8436e55fcfc34db9263692d1e93a297c5",
+      "transcript_chars": 67373,
+      "mapped_memories": [
+        15
+      ],
+      "passage_inspected_for_memories": [
+        15
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 24,
+      "id": "YQ-SEERAH-024",
+      "title": "Seerah 24 - Planting the seeds for Yathrib - Dr. Yasir Qadhi",
+      "transcript_sha256": "e5ace9edc30c56e202a6597170f2ca35a465b8ef8533f66f9d086fcb3261329b",
+      "transcript_chars": 63372,
+      "mapped_memories": [
+        16
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 25,
+      "id": "YQ-SEERAH-025",
+      "title": "Seerah 25 - The Covenant of Women & War protection - Dr. Yasir Qadhi",
+      "transcript_sha256": "55df517b1f35327a60c7f075ec19fcf20f13fca173e414c860554c4637fc487f",
+      "transcript_chars": 53482,
+      "mapped_memories": [
+        16
+      ],
+      "passage_inspected_for_memories": [
+        16
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 26,
+      "id": "YQ-SEERAH-026",
+      "title": "Seerah 26 - The Early Emigration to Madinah - Dr. Yasir Qadhi",
+      "transcript_sha256": "1400d56d093bb189e7093e1e6d94219c7b6b4312bf7049d4e56b6d341ffa5bc1",
+      "transcript_chars": 79351,
+      "mapped_memories": [
+        17
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 27,
+      "id": "YQ-SEERAH-027",
+      "title": "Seerah 27 - The Hijrah - Emigration to Madinah - Dr. Yasir Qadhi",
+      "transcript_sha256": "64e11d1f05551c8bde3f7cb9ea8f2c4da5c81c967586714ebc3bae97160bdbd6",
+      "transcript_chars": 63757,
+      "mapped_memories": [
+        17
+      ],
+      "passage_inspected_for_memories": [
+        17
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 28,
+      "id": "YQ-SEERAH-028",
+      "title": "Seerah 28 - Lessons from Hijrah Blessings of Madinah - Dr. Yasir Qadhi",
+      "transcript_sha256": "85e9aa2263bf535e515ffaaca10193d64d70e392a4c516a93f390e082c7edce9",
+      "transcript_chars": 68999,
+      "mapped_memories": [
+        17
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 29,
+      "id": "YQ-SEERAH-029",
+      "title": "Seerah 29 - Introduction to the Madani Phase - Dr. Yasir Qadhi",
+      "transcript_sha256": "6d9a9306b831a8a81008dbb8361d38b59893642d3e0c567a066cf7263a9d400f",
+      "transcript_chars": 43935,
+      "mapped_memories": [
+        18
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 30,
+      "id": "YQ-SEERAH-030",
+      "title": "Seerah 30 - The Beginning of the Madani Era - Dr. Yasir Qadhi",
+      "transcript_sha256": "dcbf914332f9438791f835ceee3faf9b2b49504d095e32d7145d85dca4cce13b",
+      "transcript_chars": 72488,
+      "mapped_memories": [
+        18
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 31,
+      "id": "YQ-SEERAH-031",
+      "title": "Seerah 31 - Building of the first Mosques in Islam - Dr. Yasir Qadhi",
+      "transcript_sha256": "37a88cadee0cd013662f25b13f13da06a85c939505e9e493cfa16c10ea43ec55",
+      "transcript_chars": 59943,
+      "mapped_memories": [
+        18
+      ],
+      "passage_inspected_for_memories": [
+        18
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 32,
+      "id": "YQ-SEERAH-032",
+      "title": "Seerah 32 - The People of As-Suffa - Dr. Yasir Qadhi",
+      "transcript_sha256": "9c10e2b31bf165f62e0e0e40f23b7e440abc70c1bbd52da52e77ce8b6c4e5117",
+      "transcript_chars": 65977,
+      "mapped_memories": [
+        18
+      ],
+      "passage_inspected_for_memories": [
+        18
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 33,
+      "id": "YQ-SEERAH-033",
+      "title": "Seerah 33 - The Treaty & Constitution of Madinah - Dr. Yasir Qadhi",
+      "transcript_sha256": "96e37e716ce91f3bd1f779c3f05261f1af68b4f59b0dc0ebcf78e1ad90723c81",
+      "transcript_chars": 78378,
+      "mapped_memories": [
+        19
+      ],
+      "passage_inspected_for_memories": [
+        19
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 34,
+      "id": "YQ-SEERAH-034",
+      "title": "Seerah 34 - Change of the Qiblah & Abrogation in Qur'an - Dr. Yasir Qadhi",
+      "transcript_sha256": "bcd71ae18990daa34cc7b9ed4e6c9e58742b108031517a859ed6b6f945099294",
+      "transcript_chars": 70423,
+      "mapped_memories": [
+        20
+      ],
+      "passage_inspected_for_memories": [
+        20
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 35,
+      "id": "YQ-SEERAH-035",
+      "title": "Seerah 35 - The Preparation for Badr - Dr. Yasir Qadhi",
+      "transcript_sha256": "e7ad0e7cab3f20203bc62f297bae889b831294535e0fdf774db61f73e2d2a5be",
+      "transcript_chars": 73493,
+      "mapped_memories": [
+        21
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 36,
+      "id": "YQ-SEERAH-036",
+      "title": "Seerah 36 - The Battle of Badr 1 - Dr. Yasir Qadhi",
+      "transcript_sha256": "a59b03b20b8d3bbe0797f75301bdfd358902b15c315a7aa5d054927bd35c38aa",
+      "transcript_chars": 81229,
+      "mapped_memories": [
+        21
+      ],
+      "passage_inspected_for_memories": [
+        21
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 37,
+      "id": "YQ-SEERAH-037",
+      "title": "Seerah 37 - The Battle of Badr 2 - Dr. Yasir Qadhi",
+      "transcript_sha256": "e00553f0a7129f7f0b1e1cddda363f3c52634d167a48ac6e1fc8570f73bd3d31",
+      "transcript_chars": 86182,
+      "mapped_memories": [
+        21
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 38,
+      "id": "YQ-SEERAH-038",
+      "title": "Seerah 38 - The Battle of Badr 3 - Dr. Yasir Qadhi",
+      "transcript_sha256": "14eaf7a3ad85125a0f247944f0e1a94aaf8140d31fcfd5cc88a317f0b688f4fc",
+      "transcript_chars": 92358,
+      "mapped_memories": [
+        21
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 39,
+      "id": "YQ-SEERAH-039",
+      "title": "Seerah 39 - The Battle of Badr 4 - Dr. Yasir Qadhi",
+      "transcript_sha256": "45a2671fb1cd740d5965a177f69f556918b1aae8d1d9c0a3737171ed36ea969f",
+      "transcript_chars": 80438,
+      "mapped_memories": [
+        21
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 40,
+      "id": "YQ-SEERAH-040",
+      "title": "Seerah 40 - The Battle of Badr 5 - Dr. Yasir Qadhi",
+      "transcript_sha256": "046d5ebe0933806d839bedd27d0d89b54ed123c8f326f0725a1a28e29b002f97",
+      "transcript_chars": 80676,
+      "mapped_memories": [
+        21
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 41,
+      "id": "YQ-SEERAH-041",
+      "title": "Seerah 41 - The Battle of Badr 6 - Dr. Yasir Qadhi",
+      "transcript_sha256": "72c89ea9d88981c0b3ba6ef77c92f536c368c35baa638ade4277ae8c4375b531",
+      "transcript_chars": 75558,
+      "mapped_memories": [
+        21
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 42,
+      "id": "YQ-SEERAH-042",
+      "title": "Seerah 42 - The Battle of Badr 7 - Dr. Yasir Qadhi",
+      "transcript_sha256": "b681d6c8a7d26571488e2ff5738274333b0f5c2edeee914a22289fb648013b0d",
+      "transcript_chars": 82197,
+      "mapped_memories": [
+        21
+      ],
+      "passage_inspected_for_memories": [
+        21
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 43,
+      "id": "YQ-SEERAH-043",
+      "title": "Seerah 43 - Events between Badr & Uhud - Dr. Yasir Qadhi",
+      "transcript_sha256": "e93abbab5f87eb5537b781ec64ef58867f506d6ded15b3103d438620f62b0c4c",
+      "transcript_chars": 72546,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 44,
+      "id": "YQ-SEERAH-044",
+      "title": "Seerah 44 - Assassination of Ka'b ibn al-Ashraf - Dr. Yasir Qadhi",
+      "transcript_sha256": "53b7d6cca4358ec32f5c0978525bb41b89462e5f3ec91f5f83a34ddabded85c9",
+      "transcript_chars": 57536,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 45,
+      "id": "YQ-SEERAH-045",
+      "title": "Seerah 45 - Summary of Meccan period - Dr. Yasir Qadhi",
+      "transcript_sha256": "85b6d5ef61118bf54556234640c9a02b5256fddd5f1fcd199598068beeaaa03a",
+      "transcript_chars": 72437,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 46,
+      "id": "YQ-SEERAH-046",
+      "title": "Seerah 46 - The Battle of Uhud Part 1 - Dr. Yasir Qadhi",
+      "transcript_sha256": "578d99d5a1005f5c87c06ce1d6e5346ff87a5b1e036cbfdafe570ccd464e79c0",
+      "transcript_chars": 73873,
+      "mapped_memories": [
+        22
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 47,
+      "id": "YQ-SEERAH-047",
+      "title": "Seerah 47 - The Battle of Uhud Part 2 (with Maps) - Dr. Yasir Qadhi",
+      "transcript_sha256": "659006c131b71de06f0e9e997c796836f1a44ec9c35afbc328af5615e235dcf7",
+      "transcript_chars": 65532,
+      "mapped_memories": [
+        22
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 48,
+      "id": "YQ-SEERAH-048",
+      "title": "Seerah 48 - Martyrdom of Hamza | Uhud Part 3 - Dr. Yasir Qadhi",
+      "transcript_sha256": "7c6d6b1818952600d292d39b819afa93743d4c1d397665c160052cbbba3faa38",
+      "transcript_chars": 69375,
+      "mapped_memories": [
+        22
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 49,
+      "id": "YQ-SEERAH-049",
+      "title": "Seerah 49 - The Prophet Injured | Uhud Part 4 - Dr. Yasir Qadhi",
+      "transcript_sha256": "32069a57b5eadfb0f3a542f6cc4fb5bdbf75a4f817ac90b246f3e38e6f54b14f",
+      "transcript_chars": 52312,
+      "mapped_memories": [
+        22
+      ],
+      "passage_inspected_for_memories": [
+        22
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 50,
+      "id": "YQ-SEERAH-050",
+      "title": "Seerah 50 - The Battle of Uhud Part 5 - Dr. Yasir Qadhi",
+      "transcript_sha256": "5e1f53bc764c8722888459afde06670ad1b90081f8051047c987acc5ce2e1108",
+      "transcript_chars": 63182,
+      "mapped_memories": [
+        22
+      ],
+      "passage_inspected_for_memories": [
+        22
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 51,
+      "id": "YQ-SEERAH-051",
+      "title": "Seerah 51 - Massacres of Al Raji & Bir Ma'una - Dr. Yasir Qadhi",
+      "transcript_sha256": "256392b1d9cd0c5d9b8068009f70b4920905b30d8413009be81f06bfba77f7e8",
+      "transcript_chars": 61698,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 52,
+      "id": "YQ-SEERAH-052",
+      "title": "Seerah 52 - Background of the wives of Muhammad - Dr. Yasir Qadhi",
+      "transcript_sha256": "42cf88102733b89d212c8063fd344702a9e93d4603745c84f8fd473047528b47",
+      "transcript_chars": 69902,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 53,
+      "id": "YQ-SEERAH-053",
+      "title": "Seerah 53 - Expulsion of Banu Nadheer - Dr. Yasir Qadhi",
+      "transcript_sha256": "c831f9e724a49773d888dd0e90243ebaa20d8d8bba9242687e5ffc6958873364",
+      "transcript_chars": 67972,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 54,
+      "id": "YQ-SEERAH-054",
+      "title": "Seerah 54 - Expedition of al-Muraysi & Banu al-Mustaliq - Dr. Yasir Qadhi",
+      "transcript_sha256": "6008987e69705253cc1e08ca53ca6754843dbb5f767a6d28bda4136fefffb45b",
+      "transcript_chars": 66063,
+      "mapped_memories": [
+        23
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 55,
+      "id": "YQ-SEERAH-055",
+      "title": "Seerah 55 - Return from Al-Muraysi' & Slander of Aisha P1 - Dr. Yasir Qadhi",
+      "transcript_sha256": "a7d23fcdf1494a512481e628b111d5dcdcae2d61adbfc5574961a724bc3f8f91",
+      "transcript_chars": 64184,
+      "mapped_memories": [
+        23
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 56,
+      "id": "YQ-SEERAH-056",
+      "title": "Seerah 56 - The Slander of Aisha (ra) Part 2 - Dr. Yasir Qadhi",
+      "transcript_sha256": "083d46eda6f7014897b8c8ac8d5572da972139d248ae6cedb2f78269a08f1957",
+      "transcript_chars": 76742,
+      "mapped_memories": [
+        23
+      ],
+      "passage_inspected_for_memories": [
+        23
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 57,
+      "id": "YQ-SEERAH-057",
+      "title": "Seerah 57 - The Battle of Khandaq/Ahzab - Dr. Yasir Qadhi",
+      "transcript_sha256": "b084681ae243d4c675a976d33d31e70d5b2896c0099b6dabbf38e55ffbacb7b8",
+      "transcript_chars": 67649,
+      "mapped_memories": [
+        24
+      ],
+      "passage_inspected_for_memories": [
+        24
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 58,
+      "id": "YQ-SEERAH-058",
+      "title": "Seerah 58 - The Battle of Khandaq/Ahzab p2 - Dr. Yasir Qadhi",
+      "transcript_sha256": "3ea3a82731f5353934cafa6b0ce351b7b6ac645e885f0fa448731a25f465af3c",
+      "transcript_chars": 51085,
+      "mapped_memories": [
+        24
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 59,
+      "id": "YQ-SEERAH-059",
+      "title": "Seerah 59 - The Battle of Khandaq/Ahzab p3 - Dr. Yasir Qadhi",
+      "transcript_sha256": "2f0b833b5b6ee737ea1e38272346d418f66061a766ca3db922913f9d47646b6e",
+      "transcript_chars": 70035,
+      "mapped_memories": [
+        24
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 60,
+      "id": "YQ-SEERAH-060",
+      "title": "Seerah 60 - The Battle of Khandaq/Ahzab p4 - Dr. Yasir Qadhi",
+      "transcript_sha256": "1d0a816335ea90ef1dadf8bc9187361314144be26cc362a1c38f71ad4ae0e54e",
+      "transcript_chars": 64005,
+      "mapped_memories": [
+        24
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 61,
+      "id": "YQ-SEERAH-061",
+      "title": "Seerah 61 - The Tribe of Banu Quraytha - Dr. Yasir Qadhi",
+      "transcript_sha256": "8e6c232c98c7a4ebfb606032c069daa674ea3bee2ab52135d4cb9c2715108408",
+      "transcript_chars": 79920,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 62,
+      "id": "YQ-SEERAH-062",
+      "title": "Seerah 62 - Minor expeditions between Khandaq & Hudaybiyyah - Dr. Yasir Qadhi",
+      "transcript_sha256": "f6380bf2025f43338303604f9926adc0101267c3f9a76e756d8b23002c75cb14",
+      "transcript_chars": 72993,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 63,
+      "id": "YQ-SEERAH-063",
+      "title": "Seerah 63 - Between the Battle of Khandaq & Hudaybiyya - P1 - Dr. Yasir Qadhi",
+      "transcript_sha256": "b0fb730b7fab57ca6301c7bcd87168b0b0a0876ef2be2e5157b4020c3abf4ddf",
+      "transcript_chars": 69997,
+      "mapped_memories": [
+        25
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 64,
+      "id": "YQ-SEERAH-064",
+      "title": "Seerah 64 - The Treaty of Hudaybiyya - Part 2 - Dr. Yasir Qadhi",
+      "transcript_sha256": "8840f29e2e8b6356d14834d17eac20cbddb057c44b34e711c9d7120f0dd3ac04",
+      "transcript_chars": 78955,
+      "mapped_memories": [
+        25
+      ],
+      "passage_inspected_for_memories": [
+        25
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 65,
+      "id": "YQ-SEERAH-065",
+      "title": "Seerah 65 - The Treaty of Hudaybiyya - Part 3 - Dr. Yasir Qadhi",
+      "transcript_sha256": "21f5da0c5c91e32e68c0e3aecc9df024cb4c20a1369fe70eac46a77f14e14ee7",
+      "transcript_chars": 75187,
+      "mapped_memories": [
+        25
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 66,
+      "id": "YQ-SEERAH-066",
+      "title": "Seerah 66 - The Treaty of Hudaybiyya - Part 4 - Dr. Yasir Qadhi",
+      "transcript_sha256": "fa8a64dab4514ff1b046cf6e61d64f60086115a2f0da09951645ae861637c1cd",
+      "transcript_chars": 73583,
+      "mapped_memories": [
+        25
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 67,
+      "id": "YQ-SEERAH-067",
+      "title": "Seerah 67 - The Treaty of Hudaybiyya - Part 5 - Dr. Yasir Qadhi",
+      "transcript_sha256": "55f1c3974d33ab11cd49c66a5f32c8e368b00ade8c7fbfac18cbdfa5c190a77a",
+      "transcript_chars": 79284,
+      "mapped_memories": [
+        25
+      ],
+      "passage_inspected_for_memories": [
+        25
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 68,
+      "id": "YQ-SEERAH-068",
+      "title": "Seerah 68 - The Battle of Khaybar Part 1 - Dr. Yasir Qadhi",
+      "transcript_sha256": "01357411ed985fdb1aa737452f44425a5e63fe9594fe85f3cd033a3c65672e61",
+      "transcript_chars": 67852,
+      "mapped_memories": [
+        27
+      ],
+      "passage_inspected_for_memories": [
+        27
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 69,
+      "id": "YQ-SEERAH-069",
+      "title": "Seerah 69 - The Prophet's Marriage to Zaynab - Dr. Yasir Qadhi",
+      "transcript_sha256": "2fccb59bab43d3a8cc768a7fccef5190f034903a135d07a01985c7e0682fa2b8",
+      "transcript_chars": 71222,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 70,
+      "id": "YQ-SEERAH-070",
+      "title": "Seerah 70 - The Battle of Khaybar Part 2 - Dr. Yasir Qadhi",
+      "transcript_sha256": "0b40951176ce19f5e0f255df1c81b1fbe6e0cc52a76edd32e143826b38382497",
+      "transcript_chars": 54107,
+      "mapped_memories": [
+        27
+      ],
+      "passage_inspected_for_memories": [
+        27
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 71,
+      "id": "YQ-SEERAH-071",
+      "title": "Seerah 71 - Letters to various Rulers - Dr. Yasir Qadhi",
+      "transcript_sha256": "eb9a9f1399c4cc61f4a985d4a809ab9d609128777c9fa120840f8d1db7f21090",
+      "transcript_chars": 60881,
+      "mapped_memories": [
+        26
+      ],
+      "passage_inspected_for_memories": [
+        26
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 72,
+      "id": "YQ-SEERAH-072",
+      "title": "Seerah 72 - Umrah Al Qadah - Dr. Yasir Qadhi",
+      "transcript_sha256": "32627e699d9c72a217f0c7bea8c16b89d2c16e0a3198e40d06dc56d8a02215bd",
+      "transcript_chars": 66409,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D",
+      "supplementary_candidate_ids": [
+        "X02"
+      ]
+    },
+    {
+      "lecture": 73,
+      "id": "YQ-SEERAH-073",
+      "title": "Seerah 73 - Battle of Mu'tah Part 1 - Dr. Yasir Qadhi",
+      "transcript_sha256": "6ad9bee42d027e9540b3ca66784520fd536e2d04a034e570257d08394a6ac59d",
+      "transcript_chars": 72172,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 74,
+      "id": "YQ-SEERAH-074",
+      "title": "Seerah 74 - Battle of Mu'tah Part 2 - Dr. Yasir Qadhi",
+      "transcript_sha256": "1d44cd75e649022c9a93d96d9126f0be6bb6c5e344ee7fd3d5f1bd6644051f3c",
+      "transcript_chars": 60353,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 75,
+      "id": "YQ-SEERAH-075",
+      "title": "Seerah 75 - Recap & Battle of Dhat Al Salasil - Dr. Yasir Qadhi",
+      "transcript_sha256": "b13be645576d8cab812aa714b6b97b6cf5958a7d68174c94d28697aa4616dfad",
+      "transcript_chars": 54615,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 76,
+      "id": "YQ-SEERAH-076",
+      "title": "Seerah 76 - The Conquest of Makkah Part 1 - Dr. Yasir Qadhi",
+      "transcript_sha256": "7f3afa24e590092b651422b711cd2af0f4d9cf88b12d7950898e1cea1459b18e",
+      "transcript_chars": 52576,
+      "mapped_memories": [
+        28
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 77,
+      "id": "YQ-SEERAH-077",
+      "title": "Seerah 77 - The Conquest of Makkah Part 2 - Dr. Yasir Qadhi",
+      "transcript_sha256": "97794030db9ef6aba20ed2821035eceeca41789588f77ef8cde958bc2984e42a",
+      "transcript_chars": 63879,
+      "mapped_memories": [
+        28
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 78,
+      "id": "YQ-SEERAH-078",
+      "title": "Seerah 78 - The Conquest of Makkah Part 3 - Dr. Yasir Qadhi",
+      "transcript_sha256": "d1e18975dbd664772e11ac629ed0637ef443c95937b89a44f7e82d531c66d0b5",
+      "transcript_chars": 57981,
+      "mapped_memories": [
+        28
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 79,
+      "id": "YQ-SEERAH-079",
+      "title": "Seerah 79 - The Conquest of Makkah Part 4 - Dr. Yasir Qadhi",
+      "transcript_sha256": "09e050973f3480e2bd5490743f6bf6761a64e2de00710563ebde46f00631c89b",
+      "transcript_chars": 58365,
+      "mapped_memories": [
+        28
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 80,
+      "id": "YQ-SEERAH-080",
+      "title": "Seerah 80 - The Conquest of Makkah Part 5 - Dr. Yasir Qadhi",
+      "transcript_sha256": "9cd97955204b5e04d794d94847a4092632ad5d530763b0339e925acb5dda4c12",
+      "transcript_chars": 70890,
+      "mapped_memories": [
+        28
+      ],
+      "passage_inspected_for_memories": [
+        28
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 81,
+      "id": "YQ-SEERAH-081",
+      "title": "Seerah 81 - The Conquest of Makkah Part 6 - Dr. Yasir Qadhi",
+      "transcript_sha256": "700ca10577f4e0b4142ac93a5a4d44578f3410ee7fddb99a25c0685b584269c0",
+      "transcript_chars": 68132,
+      "mapped_memories": [
+        28
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 82,
+      "id": "YQ-SEERAH-082",
+      "title": "Seerah 82 - Battle of Hunayn Part 1 - Dr. Yasir Qadhi",
+      "transcript_sha256": "c8ff78b3b5c41109333ccddc23bd4f2403ecfbf32bcd414cfe0ba7242824ef22",
+      "transcript_chars": 58029,
+      "mapped_memories": [
+        29
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 83,
+      "id": "YQ-SEERAH-083",
+      "title": "Seerah 83 - Battle of Hunayn Part 2 - Dr. Yasir Qadhi",
+      "transcript_sha256": "10dc799accc7ef2bf85509747859dfe17dc5a5f02d26c3560a285dddbb9a645d",
+      "transcript_chars": 77571,
+      "mapped_memories": [
+        29
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 84,
+      "id": "YQ-SEERAH-084",
+      "title": "Seerah 84 - Conversion of Ka'b ibn Zuhayr - Dr. Yasir Qadhi",
+      "transcript_sha256": "860f1df3ae0f65a6c2bc954d5453c6783c34b599bd0e4ea32c624af6fe81b689",
+      "transcript_chars": 52840,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 85,
+      "id": "YQ-SEERAH-085",
+      "title": "Seerah 85 - Miracles of Prophet Muhammad - Dr. Yasir Qadhi",
+      "transcript_sha256": "9e34640100b46ec1e3dea6d1bef8ba1a32523aebf76e0893c9c58521eec3b946",
+      "transcript_chars": 70377,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 86,
+      "id": "YQ-SEERAH-086",
+      "title": "Seerah 86 - Recap & Lessons from Hunayn & Ta'if - Dr. Yasir Qadhi",
+      "transcript_sha256": "cebad86b3602c44fb8f764b031a827a027a1c7df540b0900a175c26d59983765",
+      "transcript_chars": 68787,
+      "mapped_memories": [
+        29
+      ],
+      "passage_inspected_for_memories": [
+        29
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 87,
+      "id": "YQ-SEERAH-087",
+      "title": "Seerah 87 - Battle of Tabuk 1 - Dr. Yasir Qadhi",
+      "transcript_sha256": "43aac38176ce422c4698593e5fcf9a1379fdf50bb9b79aaada12231af92d2893",
+      "transcript_chars": 58908,
+      "mapped_memories": [
+        30
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 88,
+      "id": "YQ-SEERAH-088",
+      "title": "Seerah 88 - Battle of Tabuk 2 - Dr. Yasir Qadhi",
+      "transcript_sha256": "04dcd417fe0cc2f2bf2be936488720919311ed47247416ee28baffddec3068a4",
+      "transcript_chars": 62691,
+      "mapped_memories": [
+        30
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 89,
+      "id": "YQ-SEERAH-089",
+      "title": "Seerah 89 - Story of Ka'b b. Malik - Dr. Yasir Qadhi",
+      "transcript_sha256": "e86e08e98cb26d00522555bc3e27182d0d3dd23f13347c1324df5d6d40a67cbd",
+      "transcript_chars": 69940,
+      "mapped_memories": [
+        30
+      ],
+      "passage_inspected_for_memories": [
+        30
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 90,
+      "id": "YQ-SEERAH-090",
+      "title": "Seerah 90 - Battle of Tabuk 3 - Dr. Yasir Qadhi",
+      "transcript_sha256": "437f95ca230e866a0c0646c0f5d1cdc39c8fff8e92015a4ed77e7b524c42347d",
+      "transcript_chars": 73164,
+      "mapped_memories": [
+        30
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 91,
+      "id": "YQ-SEERAH-091",
+      "title": "Seerah 91 - Battle of Tabuk 4 - Dr. Yasir Qadhi",
+      "transcript_sha256": "d89d5c50a627878adc3a02be2b951f5beb47fa6fbf7c17df0b4312b0b14e2e6e",
+      "transcript_chars": 55178,
+      "mapped_memories": [
+        30
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 92,
+      "id": "YQ-SEERAH-092",
+      "title": "Seerah 92 - Battle of Tabuk 5 - Dr. Yasir Qadhi",
+      "transcript_sha256": "48b25b48ca0f36f013349da89efe1c20b571919582cdef8b176587a5e8459633",
+      "transcript_chars": 66915,
+      "mapped_memories": [
+        30
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 93,
+      "id": "YQ-SEERAH-093",
+      "title": "Seerah 93 - Tafsir of Surat At-Tawbah & Tabuk - Dr. Yasir Qadhi",
+      "transcript_sha256": "f0f2abc6bfc74ebc3b3a20886059e4cbe54a392ad0a82f64a5153821cabc0806",
+      "transcript_chars": 66889,
+      "mapped_memories": [
+        30
+      ],
+      "passage_inspected_for_memories": [
+        30
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 94,
+      "id": "YQ-SEERAH-094",
+      "title": "Seerah 94 - The Year of Delegations - Part 1 - Dr. Yasir Qadhi",
+      "transcript_sha256": "d96fa42e40bc7e14fa30296e586590fbbbb8b04efe0104475831053dcd9309bd",
+      "transcript_chars": 57682,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D",
+      "supplementary_candidate_ids": [
+        "X03"
+      ]
+    },
+    {
+      "lecture": 95,
+      "id": "YQ-SEERAH-095",
+      "title": "Seerah 95 - The Year of Delegations - Part 2 - Dr. Yasir Qadhi",
+      "transcript_sha256": "2e9df5b19fcb20c1cc89ebd336c00320ba767509334a412db307e81a2162e000",
+      "transcript_chars": 67394,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D",
+      "supplementary_candidate_ids": [
+        "X03"
+      ]
+    },
+    {
+      "lecture": 96,
+      "id": "YQ-SEERAH-096",
+      "title": "Seerah 96 - The Year of Delegations - Part 3 - Dr. Yasir Qadhi",
+      "transcript_sha256": "bdcb97d40149987859e86af4ade262894510a3fca08a0df9cef1eaa452506818",
+      "transcript_chars": 71976,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 97,
+      "id": "YQ-SEERAH-097",
+      "title": "Seerah 97 - Maria the Copt & Death of Ibrahim - Dr. Yasir Qadhi",
+      "transcript_sha256": "da72c39f18967d36864edaf15be19c125d035bd4096209a4dfd00295939874a9",
+      "transcript_chars": 65763,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D",
+      "supplementary_candidate_ids": [
+        "X04"
+      ]
+    },
+    {
+      "lecture": 98,
+      "id": "YQ-SEERAH-098",
+      "title": "Seerah 98 - Marital dispute with the Wives - Dr. Yasir Qadhi",
+      "transcript_sha256": "3312c2b35683b1e1027b192ec0dc1ef0c3a65686a261a17eba1c1e3bd2942807",
+      "transcript_chars": 67607,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 99,
+      "id": "YQ-SEERAH-099",
+      "title": "Seerah 99 - Verse of Sword & Hajj of Abu Bakr - Dr. Yasir Qadhi",
+      "transcript_sha256": "801e86eadef71e245651d5d72ccdf5534c6fee4ba72a5c72dd13fef03868d635",
+      "transcript_chars": 65027,
+      "mapped_memories": [
+        31
+      ],
+      "passage_inspected_for_memories": [],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D",
+      "supplementary_candidate_ids": [
+        "X05"
+      ]
+    },
+    {
+      "lecture": 100,
+      "id": "YQ-SEERAH-100",
+      "title": "Seerah 100 - The Farewell Hajj - Dr. Yasir Qadhi",
+      "transcript_sha256": "f69ca7d70e8a7601d4935e5949a8d596e96f031f19ef52e6b9eaf5aa2964a8a0",
+      "transcript_chars": 72233,
+      "mapped_memories": [
+        31
+      ],
+      "passage_inspected_for_memories": [
+        31
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 101,
+      "id": "YQ-SEERAH-101",
+      "title": "Seerah 101 - The Death of Prophet Muhammad - Dr. Yasir Qadhi",
+      "transcript_sha256": "a8c6e1a8ab1a56b6c631fe1b73b7d59c90881080c3ace13a96c867a511a662b2",
+      "transcript_chars": 97028,
+      "mapped_memories": [
+        32
+      ],
+      "passage_inspected_for_memories": [
+        32
+      ],
+      "review_status": "targeted transcript passages inspected",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 102,
+      "id": "YQ-SEERAH-102",
+      "title": "Seerah 102 - The Mosque & Grave of Muhammad - Dr. Yasir Qadhi",
+      "transcript_sha256": "b74a4408c7162ccde9a3b5448f3f46641182aba1ef7b5c821c818d4bbbf9dd2a",
+      "transcript_chars": 75109,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 103,
+      "id": "YQ-SEERAH-103",
+      "title": "Seerah 103 - The 1st Rightful Khalifah of Islam Part 1: Incident of the Scrolls - Dr. Yasir Qadhi",
+      "transcript_sha256": "6c02a812259370b8b9c1b41bcd3e95100add364e5c481b9335ae8ff1ff27eb5e",
+      "transcript_chars": 23593,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    },
+    {
+      "lecture": 104,
+      "id": "YQ-SEERAH-104",
+      "title": "Seerah 104 - The 1st Rightful Khalifah of Islam Part 2: Election of Abu Bakr - Dr. Yasir Qadhi",
+      "transcript_sha256": "068d01c2682d7b6bc83592bd44d652f8116dfa4def4fea7b833c70f0ea526732",
+      "transcript_chars": 68006,
+      "mapped_memories": [],
+      "passage_inspected_for_memories": [],
+      "review_status": "indexed by title; not passage/audio verified",
+      "playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D"
+    }
+  ]
+}

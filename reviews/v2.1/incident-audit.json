@@ -1,0 +1,1030 @@
+{
+  "version": "2.1-review",
+  "status": "editorial and source-traceability review, not scholarly publication clearance",
+  "records": [
+    {
+      "number": 1,
+      "id": "arabia-before-islam",
+      "title": "Arabia before Islam",
+      "date_as_delivered": "Before 570 CE",
+      "original_source_pages": "8–28",
+      "sealed_nectar_locator_checked": "PDF pp. 8, 22, 28; broader pp. 8–28",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "Avoid portraying all Arabia as uniformly immoral or lawless. The first event is contextual, not a dated incident.",
+      "recommended_content_direction": "Set the social context: tribal affiliations and diverse religious traditions shaped life; pilgrimage, trade and protection structures must be understood before the mission.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-003",
+          "title": "Seerah 3 - Why study the Seerah? & Pre-Islamic Arabia - Dr. Yasir Qadhi",
+          "transcript_sha256": "98b896fb07376440c057c93a8bc749dd3056cb71b7afa6b9685dbe0d3c701d53",
+          "character_offset_zero_based": 64095,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "number": 2,
+      "id": "birth-makkah",
+      "title": "Birth & early care",
+      "date_as_delivered": "c. 570 CE · Year of the Elephant",
+      "original_source_pages": "37–41",
+      "sealed_nectar_locator_checked": "PDF pp. 37–40",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "Traditional association with the Year of the Elephant, not a verified exact birth day or CE year. Several early-life events are grouped together.",
+      "recommended_content_direction": "Distinguish birth, foster care, loss of parents and guardianship. Qadhi explicitly discusses disagreement over birth dating and the foster-care account.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-006",
+          "title": "Seerah 6 - The Birth of Prophet Muhammad & Why Arabia? - Dr. Yasir Qadhi",
+          "transcript_sha256": "f8dd528b52696f5f5e7369c506e923ede440fdf9a31de852909a28e28360bf25",
+          "character_offset_zero_based": 37230,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-007",
+          "title": "Seerah 7 - The early childhood of Prophet Muhammad - Dr. Yasir Qadhi",
+          "transcript_sha256": "b3d839c7659d335392d587fb94c0fab648d1047127cbeec5f4afa7d6ba2986e0",
+          "character_offset_zero_based": 9144,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "number": 3,
+      "id": "youth-khadijah",
+      "title": "Youth, Al-Fudūl & Khadijah",
+      "date_as_delivered": "c. 595 CE · Before prophethood",
+      "original_source_pages": "41–44",
+      "sealed_nectar_locator_checked": "PDF pp. 41–43",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "One c. 595 date is inadequate for both the alliance in youth and later marriage; avoid making the joint event a single year.",
+      "recommended_content_direction": "Present the alliance for justice, honest trade and marriage to Khadijah as separate submoments. Qadhi discusses the justice pact before the marriage.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-008",
+          "title": "Seerah 8 - The early manhood of Prophet Muhammad - Dr. Yasir Qadhi",
+          "transcript_sha256": "bf667387e174335de4c450cfca6270eef3634daacca4d6c900d1f93dc1c73d8f",
+          "character_offset_zero_based": 36015,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-009",
+          "title": "Seerah 9 - Marriage to Khadija & Re-building Kaa'ba - Dr. Yasir Qadhi",
+          "transcript_sha256": "713f6582294009e501a23eb09ed59583ea239ab9df4725299aba765fc9b7a69d",
+          "character_offset_zero_based": 15461,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        8,
+        9
+      ]
+    },
+    {
+      "number": 4,
+      "id": "black-stone",
+      "title": "The Black Stone",
+      "date_as_delivered": "c. 605 CE · Before prophethood",
+      "original_source_pages": "41–42",
+      "sealed_nectar_locator_checked": "PDF pp. 41–42",
+      "status": "retain_with_qualification",
+      "scholar_review_required": true,
+      "review_finding": "The reported arbitration is a biographical account; do not suggest 4:58 was revealed for this incident.",
+      "recommended_content_direction": "The solution distributed participation rather than privileging one clan; the ethical point is trust and conflict resolution.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-009",
+          "title": "Seerah 9 - Marriage to Khadija & Re-building Kaa'ba - Dr. Yasir Qadhi",
+          "transcript_sha256": "713f6582294009e501a23eb09ed59583ea239ab9df4725299aba765fc9b7a69d",
+          "character_offset_zero_based": 55680,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-009",
+          "title": "Seerah 9 - Marriage to Khadija & Re-building Kaa'ba - Dr. Yasir Qadhi",
+          "transcript_sha256": "713f6582294009e501a23eb09ed59583ea239ab9df4725299aba765fc9b7a69d",
+          "character_offset_zero_based": 61351,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        9
+      ]
+    },
+    {
+      "number": 5,
+      "id": "first-revelation",
+      "title": "The first revelation",
+      "date_as_delivered": "610 CE · Age 40",
+      "original_source_pages": "44–48",
+      "sealed_nectar_locator_checked": "PDF pp. 44–45",
+      "status": "retain_with_qualification",
+      "scholar_review_required": true,
+      "review_finding": "Specify first five verses, not entire surah. Do not describe the initial command as the creation of knowledge.",
+      "recommended_content_direction": "Separate retreat at Hira, beginning of revelation, and Khadijah’s reassurance. The lecture recounts the hadith transmitted by Aishah.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-010",
+          "title": "Seerah 10 - Zayd b. Harithah & Beginning of Revelation - Dr. Yasir Qadhi",
+          "transcript_sha256": "24c41a8aaff2f611ef042b0f6bc4e984decaa21adf746b15408b57ef908f8740",
+          "character_offset_zero_based": 33691,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        10,
+        11
+      ]
+    },
+    {
+      "number": 6,
+      "id": "revelation-pause",
+      "title": "The pause & return",
+      "date_as_delivered": "610 CE · Early revelation",
+      "original_source_pages": "45–48",
+      "sealed_nectar_locator_checked": "PDF pp. 45, 48 (return of revelation)",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "Avoid precise length, invented interior state or unsupported description of Khadijah during the pause. Source accounts differ on wording and duration.",
+      "recommended_content_direction": "Use a cautious account of interruption and return, with 74:1–7 linked via the narrated revelation account, and spiritual preparation as thematic reflection.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-011",
+          "title": "Seerah 11 - The Second Revelation - Dr. Yasir Qadhi",
+          "transcript_sha256": "c42d370577de0b1426d7aba4e1b21c98ae018d4ee377072a6ae51a2e0a4e3ef1",
+          "character_offset_zero_based": 3250,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-011",
+          "title": "Seerah 11 - The Second Revelation - Dr. Yasir Qadhi",
+          "transcript_sha256": "c42d370577de0b1426d7aba4e1b21c98ae018d4ee377072a6ae51a2e0a4e3ef1",
+          "character_offset_zero_based": 6408,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        11
+      ]
+    },
+    {
+      "number": 7,
+      "id": "secret-call",
+      "title": "The secret call",
+      "date_as_delivered": "610–613 CE · The secret call",
+      "original_source_pages": "48–52",
+      "sealed_nectar_locator_checked": "PDF pp. 48–52",
+      "status": "retain_with_qualification",
+      "scholar_review_required": true,
+      "review_finding": "Early teaching period is conventionally about three years; not every detail of when Dar al-Arqam was used is established.",
+      "recommended_content_direction": "Explain the gradual education of early believers and distinguish private teaching from the public proclamation.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-012",
+          "title": "Seerah 12 - Declaration of Prophethood - Dr. Yasir Qadhi",
+          "transcript_sha256": "86c7833fb2c78e1e47f3d4882e934bf72556406e9a88fe5c6738540108ff0ccd",
+          "character_offset_zero_based": 2134,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        12,
+        13
+      ]
+    },
+    {
+      "number": 8,
+      "id": "mount-safa",
+      "title": "Mount aṣ-Ṣafā",
+      "date_as_delivered": "c. 613 CE · The open call",
+      "original_source_pages": "52–55",
+      "sealed_nectar_locator_checked": "PDF pp. 52–55, especially 53",
+      "status": "retain_with_qualification",
+      "scholar_review_required": true,
+      "review_finding": "Approximate 613 CE is more consistent with the preceding phase; distinguish address to relatives from the wider Safa report.",
+      "recommended_content_direction": "Public warning: established credibility and protection of the community; classify 26:214 and 111:1–5 with explicit narration basis.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-012",
+          "title": "Seerah 12 - Declaration of Prophethood - Dr. Yasir Qadhi",
+          "transcript_sha256": "86c7833fb2c78e1e47f3d4882e934bf72556406e9a88fe5c6738540108ff0ccd",
+          "character_offset_zero_based": 23877,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-012",
+          "title": "Seerah 12 - Declaration of Prophethood - Dr. Yasir Qadhi",
+          "transcript_sha256": "86c7833fb2c78e1e47f3d4882e934bf72556406e9a88fe5c6738540108ff0ccd",
+          "character_offset_zero_based": 22536,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        12,
+        13
+      ]
+    },
+    {
+      "number": 9,
+      "id": "persecution",
+      "title": "Persecution of the believers",
+      "date_as_delivered": "c. 614–615 CE · Early persecution",
+      "original_source_pages": "55–63",
+      "sealed_nectar_locator_checked": "PDF pp. 55–63, especially 59–63",
+      "status": "retain_with_qualification",
+      "scholar_review_required": true,
+      "review_finding": "Treat persecution as multiple reported experiences rather than one single incident date; retain respectful, non-graphic wording.",
+      "recommended_content_direction": "Use reports about vulnerable early Muslims and the contrast in social protection. The coercion reference 16:106 should be attributed to the relevant tafsir tradition.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-014",
+          "title": "Seerah 14 - Torture and persecution of the weak - Dr. Yasir Qadhi",
+          "transcript_sha256": "5a09e024dfa78181d852c2b08b0a375d0c9e7a02ae028a611180373e2f1b10e3",
+          "character_offset_zero_based": 14508,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "number": 10,
+      "id": "abyssinia",
+      "title": "Migration to Abyssinia",
+      "date_as_delivered": "c. 615 CE · 5th year of prophethood",
+      "original_source_pages": "63–67",
+      "sealed_nectar_locator_checked": "PDF pp. 63–67, especially 64–66",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "First migration and the later larger migration/Ja’far audience are compressed into c. 615. Do not imply they were one event.",
+      "recommended_content_direction": "Use two submoments: first refuge and later migration, followed by the account of Ja’far reciting Maryam before the ruler; dates and numbers require source attribution.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-015",
+          "title": "Seerah 15 - Torture to the Prophet & Abyssinia - Dr. Yasir Qadhi",
+          "transcript_sha256": "fb31b77f044dee19df5483cd6b0b3f8b3f839ad5c94da1b28f2d7a938ec599a5",
+          "character_offset_zero_based": 36593,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-017",
+          "title": "Seerah 17 - The second migration to Abyssinia - Dr. Yasir Qadhi",
+          "transcript_sha256": "0b05b001f2dedf459f14bd8a9117ae0b61ddd20970a6ebde3eaa7f90b8edcd59",
+          "character_offset_zero_based": 26751,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-017",
+          "title": "Seerah 17 - The second migration to Abyssinia - Dr. Yasir Qadhi",
+          "transcript_sha256": "0b05b001f2dedf459f14bd8a9117ae0b61ddd20970a6ebde3eaa7f90b8edcd59",
+          "character_offset_zero_based": 49998,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        15,
+        17
+      ]
+    },
+    {
+      "number": 11,
+      "id": "hamzah-umar",
+      "title": "Ḥamzah & ‘Umar",
+      "date_as_delivered": "c. 616 CE · Makkan period",
+      "original_source_pages": "69–72",
+      "sealed_nectar_locator_checked": "PDF pp. 69–72",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "Hamzah learned about an incident rather than necessarily witnessing it; the familiar Umar conversion account and Ta-Ha association need report qualification.",
+      "recommended_content_direction": "Show two conversion accounts separately, with hope and change as a learning lens; no fabricated speech.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-018",
+          "title": "Seerah 18 - Conversion of Omar & Hamza and Boycott - Dr. Yasir Qadhi",
+          "transcript_sha256": "49999e51483188f2f624ed4abd2cbe1000969c4882dfa1ed5849dbf5d2fdbfce",
+          "character_offset_zero_based": 5639,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-018",
+          "title": "Seerah 18 - Conversion of Omar & Hamza and Boycott - Dr. Yasir Qadhi",
+          "transcript_sha256": "49999e51483188f2f624ed4abd2cbe1000969c4882dfa1ed5849dbf5d2fdbfce",
+          "character_offset_zero_based": 32982,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-018",
+          "title": "Seerah 18 - Conversion of Omar & Hamza and Boycott - Dr. Yasir Qadhi",
+          "transcript_sha256": "49999e51483188f2f624ed4abd2cbe1000969c4882dfa1ed5849dbf5d2fdbfce",
+          "character_offset_zero_based": 15365,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        18
+      ]
+    },
+    {
+      "number": 12,
+      "id": "boycott",
+      "title": "The boycott of Banū Hāshim",
+      "date_as_delivered": "c. 617–619 CE · The boycott",
+      "original_source_pages": "75–79",
+      "sealed_nectar_locator_checked": "PDF pp. 75–79, especially 75–77",
+      "status": "retain_with_qualification",
+      "scholar_review_required": true,
+      "review_finding": "Boycott affected the clan and allies, not just individual believers. Treat years as approximate.",
+      "recommended_content_direction": "Explain social and commercial exclusion and kinship obligations, showing patience through community support.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-018",
+          "title": "Seerah 18 - Conversion of Omar & Hamza and Boycott - Dr. Yasir Qadhi",
+          "transcript_sha256": "49999e51483188f2f624ed4abd2cbe1000969c4882dfa1ed5849dbf5d2fdbfce",
+          "character_offset_zero_based": 40840,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        18
+      ]
+    },
+    {
+      "number": 13,
+      "id": "year-of-grief",
+      "title": "The Year of Grief",
+      "date_as_delivered": "c. 619 CE · 10th year of prophethood",
+      "original_source_pages": "79–82",
+      "sealed_nectar_locator_checked": "PDF pp. 79–82",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "The order and precise intervals of the deaths should not be asserted beyond the source; Surah ad-Duha is not verified as revealed for this grief.",
+      "recommended_content_direction": "Keep losses distinct, Khadijah’s family support and Abu Talib’s protection; frame the Qur’anic application as comfort, not an occasion of revelation.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-019",
+          "title": "Seerah 19 - Death of Khadija & Abu Talib - Dr. Yasir Qadhi",
+          "transcript_sha256": "07d8327c6fd42c50ec5e4d3d031eb9cc8c1178d7a0c5711d8632a225650a5125",
+          "character_offset_zero_based": 1724,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-019",
+          "title": "Seerah 19 - Death of Khadija & Abu Talib - Dr. Yasir Qadhi",
+          "transcript_sha256": "07d8327c6fd42c50ec5e4d3d031eb9cc8c1178d7a0c5711d8632a225650a5125",
+          "character_offset_zero_based": 39671,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        19
+      ]
+    },
+    {
+      "number": 14,
+      "id": "taif",
+      "title": "The journey to Ṭā’if",
+      "date_as_delivered": "c. 619 CE · After the Year of Grief",
+      "original_source_pages": "82–84",
+      "sealed_nectar_locator_checked": "PDF pp. 82–84, especially 82, 84",
+      "status": "retain_with_qualification",
+      "scholar_review_required": true,
+      "review_finding": "The 619 CE is the cited edition’s reckoning; label approximate and keep jinn account as attributed source tradition, not a directly dated claim from verses.",
+      "recommended_content_direction": "Highlight seeking support, perseverance and the alternative horizon in the narrative; avoid invented prayer or dialogue.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-020",
+          "title": "Seerah 20 - Incident of Ta'if - Dr. Yasir Qadhi",
+          "transcript_sha256": "c126854c54d5f40ee38eb01e7c3223bad369812a068d458d5487f6f28d3a4a73",
+          "character_offset_zero_based": 3172,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-020",
+          "title": "Seerah 20 - Incident of Ta'if - Dr. Yasir Qadhi",
+          "transcript_sha256": "c126854c54d5f40ee38eb01e7c3223bad369812a068d458d5487f6f28d3a4a73",
+          "character_offset_zero_based": 47917,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        20
+      ]
+    },
+    {
+      "number": 15,
+      "id": "isra-miraj",
+      "title": "The Night Journey",
+      "date_as_delivered": "Before hijrah · exact date disputed",
+      "original_source_pages": "89–92",
+      "sealed_nectar_locator_checked": "PDF pp. 89–92",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "Keep exact date disputed. 17:1 explicitly addresses the Night Journey; interpretation of 53:1–18 must be treated as an attributed link, not a direct comprehensive description of the Ascension.",
+      "recommended_content_direction": "Separate the Night Journey, Ascension reports and institution of the five daily prayers. Qadhi discusses dating uncertainty and prayer.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-021",
+          "title": "Seerah 21 - Night Journey & Ascension to Heavens 1 - Dr. Yasir Qadhi",
+          "transcript_sha256": "4a190f255d56aa2f6d8659fb90a614a53abfa5f64e9d29213d71687004a5e690",
+          "character_offset_zero_based": 17678,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-023",
+          "title": "Seerah 23 - Night Journey & Ascension to Heavens 3 - Dr. Yasir Qadhi",
+          "transcript_sha256": "223c6fe1411b9221d796142bcb5956c8436e55fcfc34db9263692d1e93a297c5",
+          "character_offset_zero_based": 61856,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "number": 16,
+      "id": "aqabah",
+      "title": "The Pledges of al-‘Aqabah",
+      "date_as_delivered": "621–622 CE · Before hijrah",
+      "original_source_pages": "93–98",
+      "sealed_nectar_locator_checked": "PDF pp. 93–98, especially 93, 95, 98",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "Distinguish first and second pledges, their differing obligations and subsequent migration; 59:8 concerns emigrants, 59:9 helpers.",
+      "recommended_content_direction": "Show Yathrib contacts, early teaching, the first pledge and the later protection pledge as distinct milestones.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-025",
+          "title": "Seerah 25 - The Covenant of Women & War protection - Dr. Yasir Qadhi",
+          "transcript_sha256": "55df517b1f35327a60c7f075ec19fcf20f13fca173e414c860554c4637fc487f",
+          "character_offset_zero_based": 2067,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-025",
+          "title": "Seerah 25 - The Covenant of Women & War protection - Dr. Yasir Qadhi",
+          "transcript_sha256": "55df517b1f35327a60c7f075ec19fcf20f13fca173e414c860554c4637fc487f",
+          "character_offset_zero_based": 52032,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        24,
+        25
+      ]
+    },
+    {
+      "number": 17,
+      "id": "hijrah",
+      "title": "The Hijrah",
+      "date_as_delivered": "622 CE · 1 AH",
+      "original_source_pages": "103–108",
+      "sealed_nectar_locator_checked": "PDF pp. 103–108",
+      "status": "retain_with_qualification",
+      "scholar_review_required": true,
+      "review_finding": "The cave and plot are source-linked; do not infer that both details appear in 9:40 or make every traditional travel detail canonical.",
+      "recommended_content_direction": "Emphasize preparation, companionship, trust in Allah and arrival without detailed evasion instructions; 9:40 and 8:30 separately.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-027",
+          "title": "Seerah 27 - The Hijrah - Emigration to Madinah - Dr. Yasir Qadhi",
+          "transcript_sha256": "64e11d1f05551c8bde3f7cb9ea8f2c4da5c81c967586714ebc3bae97160bdbd6",
+          "character_offset_zero_based": 29699,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "number": 18,
+      "id": "mosque-brotherhood",
+      "title": "Mosque & brotherhood",
+      "date_as_delivered": "622 CE · Early Madinan period",
+      "original_source_pages": "118–123",
+      "sealed_nectar_locator_checked": "PDF pp. 118–123",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "Include Quba as separate mosque milestone; distinguish building the mosque from the brotherhood institution, rather than treating them as a single instant.",
+      "recommended_content_direction": "Qadhi distinguishes Quba and Madinah mosque reports and draws lessons from mutual support. Add a separate Ahl al-Suffa learning/community thread later.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-031",
+          "title": "Seerah 31 - Building of the first Mosques in Islam - Dr. Yasir Qadhi",
+          "transcript_sha256": "37a88cadee0cd013662f25b13f13da06a85c939505e9e493cfa16c10ea43ec55",
+          "character_offset_zero_based": 6292,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-031",
+          "title": "Seerah 31 - Building of the first Mosques in Islam - Dr. Yasir Qadhi",
+          "transcript_sha256": "37a88cadee0cd013662f25b13f13da06a85c939505e9e493cfa16c10ea43ec55",
+          "character_offset_zero_based": 56003,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-032",
+          "title": "Seerah 32 - The People of As-Suffa - Dr. Yasir Qadhi",
+          "transcript_sha256": "9c10e2b31bf165f62e0e0e40f23b7e440abc70c1bbd52da52e77ce8b6c4e5117",
+          "character_offset_zero_based": 40242,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "number": 19,
+      "id": "madinah-charter",
+      "title": "The Charter of Madinah",
+      "date_as_delivered": "622 CE · Early Madinan period",
+      "original_source_pages": "119–124",
+      "sealed_nectar_locator_checked": "PDF pp. 119–124, especially 124",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "Charter text and exact scope depend on source transmission; Qadhi explicitly discusses the lack of a complete direct chain for some versions. Avoid claims of modern legal equivalence.",
+      "recommended_content_direction": "Describe the reported agreement and its mutual responsibilities with an attribution/qualification, not an unqualified verbatim historical document.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-033",
+          "title": "Seerah 33 - The Treaty & Constitution of Madinah - Dr. Yasir Qadhi",
+          "transcript_sha256": "96e37e716ce91f3bd1f779c3f05261f1af68b4f59b0dc0ebcf78e1ad90723c81",
+          "character_offset_zero_based": 1421,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        33
+      ]
+    },
+    {
+      "number": 20,
+      "id": "qiblah-change",
+      "title": "The change of qiblah",
+      "date_as_delivered": "624 CE · 2 AH",
+      "original_source_pages": "130–131",
+      "sealed_nectar_locator_checked": "PDF pp. 130–131, especially 130",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "The individual date is 624 CE in the edition, but its phase label ends in 623. Change Phase V to 622–624 or move this memory.",
+      "recommended_content_direction": "Explain common prayer direction and the Qur’anic discussion; Qadhi places the change about 15–16 months after migration.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-034",
+          "title": "Seerah 34 - Change of the Qiblah & Abrogation in Qur'an - Dr. Yasir Qadhi",
+          "transcript_sha256": "bcd71ae18990daa34cc7b9ed4e6c9e58742b108031517a859ed6b6f945099294",
+          "character_offset_zero_based": 6316,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        34
+      ]
+    },
+    {
+      "number": 21,
+      "id": "badr",
+      "title": "The Battle of Badr",
+      "date_as_delivered": "624 CE · 2 AH",
+      "original_source_pages": "132–146",
+      "sealed_nectar_locator_checked": "PDF pp. 132–146, especially 132, 145–146",
+      "status": "retain_with_qualification",
+      "scholar_review_required": true,
+      "review_finding": "Avoid moralizing victory as proof of righteousness or adding tactical details. Use chapter-specific verses rather than broad unsupported claims.",
+      "recommended_content_direction": "Qadhi treats Badr and then Al-Anfal as a teaching unit. Connect the event with reliance, responsibility and the communal questions addressed in the surah.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-036",
+          "title": "Seerah 36 - The Battle of Badr 1 - Dr. Yasir Qadhi",
+          "transcript_sha256": "a59b03b20b8d3bbe0797f75301bdfd358902b15c315a7aa5d054927bd35c38aa",
+          "character_offset_zero_based": 3460,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-042",
+          "title": "Seerah 42 - The Battle of Badr 7 - Dr. Yasir Qadhi",
+          "transcript_sha256": "b681d6c8a7d26571488e2ff5738274333b0f5c2edeee914a22289fb648013b0d",
+          "character_offset_zero_based": 20032,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "number": 22,
+      "id": "uhud",
+      "title": "The Battle of Uḥud",
+      "date_as_delivered": "625 CE · 3 AH",
+      "original_source_pages": "155–185",
+      "sealed_nectar_locator_checked": "PDF pp. 155–185, especially 155, 184–185",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "Replace claim about reliance on numbers (especially explicit at Hunayn) with Uhud-specific lessons of obedience, setback, grief and consultation.",
+      "recommended_content_direction": "Qadhi identifies the distributed Uhud passages in Ali Imran; include 3:144 in this memory and separately its later recitation.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-049",
+          "title": "Seerah 49 - The Prophet Injured | Uhud Part 4 - Dr. Yasir Qadhi",
+          "transcript_sha256": "32069a57b5eadfb0f3a542f6cc4fb5bdbf75a4f817ac90b246f3e38e6f54b14f",
+          "character_offset_zero_based": 25653,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-050",
+          "title": "Seerah 50 - The Battle of Uhud Part 5 - Dr. Yasir Qadhi",
+          "transcript_sha256": "5e1f53bc764c8722888459afde06670ad1b90081f8051047c987acc5ce2e1108",
+          "character_offset_zero_based": 25382,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        46,
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "number": 23,
+      "id": "slander-affair",
+      "title": "The slander affair",
+      "date_as_delivered": "c. 626 CE · 5–6 AH",
+      "original_source_pages": "208–210",
+      "sealed_nectar_locator_checked": "PDF pp. 208–210, especially 209–210",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "Keep 5–6 AH as disputed and avoid forcing a precise CE year or sequence relative to trench. Do not spell out the allegation.",
+      "recommended_content_direction": "Focus on the harm of spreading allegations, the Qur’anic response, and safeguarding dignity; 24:11–26 is the anchor.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-056",
+          "title": "Seerah 56 - The Slander of Aisha (ra) Part 2 - Dr. Yasir Qadhi",
+          "transcript_sha256": "083d46eda6f7014897b8c8ac8d5572da972139d248ae6cedb2f78269a08f1957",
+          "character_offset_zero_based": 1454,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-056",
+          "title": "Seerah 56 - The Slander of Aisha (ra) Part 2 - Dr. Yasir Qadhi",
+          "transcript_sha256": "083d46eda6f7014897b8c8ac8d5572da972139d248ae6cedb2f78269a08f1957",
+          "character_offset_zero_based": 3776,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        54,
+        55,
+        56
+      ]
+    },
+    {
+      "number": 24,
+      "id": "trench",
+      "title": "The Battle of the Trench",
+      "date_as_delivered": "627 CE · 5 AH",
+      "original_source_pages": "195–204",
+      "sealed_nectar_locator_checked": "PDF pp. 195–204, especially 195–203",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "The lecture notes a 4 AH/5 AH dating dispute; source uses 5 AH. Keep the predominant date as attributed, not definitive. Remove optional intelligence details.",
+      "recommended_content_direction": "Keep the crisis, mutual consultation and solidarity; use the Confederates verses with carefully framed lessons.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-057",
+          "title": "Seerah 57 - The Battle of Khandaq/Ahzab - Dr. Yasir Qadhi",
+          "transcript_sha256": "b084681ae243d4c675a976d33d31e70d5b2896c0099b6dabbf38e55ffbacb7b8",
+          "character_offset_zero_based": 1347,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-057",
+          "title": "Seerah 57 - The Battle of Khandaq/Ahzab - Dr. Yasir Qadhi",
+          "transcript_sha256": "b084681ae243d4c675a976d33d31e70d5b2896c0099b6dabbf38e55ffbacb7b8",
+          "character_offset_zero_based": 2240,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        57,
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "number": 25,
+      "id": "hudaybiyyah",
+      "title": "The Treaty of al-Ḥudaybiyyah",
+      "date_as_delivered": "628 CE · 6 AH · Dhu al-Qa‘dah",
+      "original_source_pages": "213–220",
+      "sealed_nectar_locator_checked": "PDF pp. 213–220",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "48:18 directly recalls the pledge under the tree; existing context label is inconsistent. Avoid saying every verse in the surah exclusively relates to a single moment.",
+      "recommended_content_direction": "Qadhi treats the agreement and the Qur’anic interpretation of victory together. Show the tension between immediate feeling and longer-term peace.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-064",
+          "title": "Seerah 64 - The Treaty of Hudaybiyya - Part 2 - Dr. Yasir Qadhi",
+          "transcript_sha256": "8840f29e2e8b6356d14834d17eac20cbddb057c44b34e711c9d7120f0dd3ac04",
+          "character_offset_zero_based": 2423,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-067",
+          "title": "Seerah 67 - The Treaty of Hudaybiyya - Part 5 - Dr. Yasir Qadhi",
+          "transcript_sha256": "55f1c3974d33ab11cd49c66a5f32c8e368b00ade8c7fbfac18cbdfa5c190a77a",
+          "character_offset_zero_based": 1503,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        63,
+        64,
+        65,
+        66,
+        67
+      ]
+    },
+    {
+      "number": 26,
+      "id": "letters-to-rulers",
+      "title": "Letters to rulers",
+      "date_as_delivered": "628 CE · Late 6–early 7 AH",
+      "original_source_pages": "221–231",
+      "sealed_nectar_locator_checked": "PDF pp. 221–230; source introduction p. 221",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "Replace categorical assertion all letters preceded Khaybar. Qadhi says correspondence began after Hudaybiyyah, probably around/before Khaybar, and continued. The 3:64 citation is explicitly found in the reported letter to Heraclius.",
+      "recommended_content_direction": "A diplomacy thread can span several years. Attribute individual letters separately, rather than implying one dispatch date or unverified common wording.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-071",
+          "title": "Seerah 71 - Letters to various Rulers - Dr. Yasir Qadhi",
+          "transcript_sha256": "eb9a9f1399c4cc61f4a985d4a809ab9d609128777c9fa120840f8d1db7f21090",
+          "character_offset_zero_based": 1017,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-071",
+          "title": "Seerah 71 - Letters to various Rulers - Dr. Yasir Qadhi",
+          "transcript_sha256": "eb9a9f1399c4cc61f4a985d4a809ab9d609128777c9fa120840f8d1db7f21090",
+          "character_offset_zero_based": 6192,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-071",
+          "title": "Seerah 71 - Letters to various Rulers - Dr. Yasir Qadhi",
+          "transcript_sha256": "eb9a9f1399c4cc61f4a985d4a809ab9d609128777c9fa120840f8d1db7f21090",
+          "character_offset_zero_based": 22840,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        71
+      ]
+    },
+    {
+      "number": 27,
+      "id": "khaybar",
+      "title": "The campaign of Khaybar",
+      "date_as_delivered": "628 CE · 7 AH · Muḥarram",
+      "original_source_pages": "233–239",
+      "sealed_nectar_locator_checked": "PDF pp. 233–238",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "Qadhi discusses competing dates, including months in 7 AH; avoid forcing exact Muharram date and dependence on prior letters. Treat 48:18 as pledge context, 48:19–21 interpreted in relation to later gains.",
+      "recommended_content_direction": "Describe the episode and subsequent land/produce agreement from historical accounts; use neutral language about communities.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-068",
+          "title": "Seerah 68 - The Battle of Khaybar Part 1 - Dr. Yasir Qadhi",
+          "transcript_sha256": "01357411ed985fdb1aa737452f44425a5e63fe9594fe85f3cd033a3c65672e61",
+          "character_offset_zero_based": 15472,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-070",
+          "title": "Seerah 70 - The Battle of Khaybar Part 2 - Dr. Yasir Qadhi",
+          "transcript_sha256": "0b40951176ce19f5e0f255df1c81b1fbe6e0cc52a76edd32e143826b38382497",
+          "character_offset_zero_based": 6154,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        68,
+        70
+      ]
+    },
+    {
+      "number": 28,
+      "id": "conquest-makkah",
+      "title": "The Conquest of Makkah",
+      "date_as_delivered": "630 CE · 8 AH · Ramaḍān",
+      "original_source_pages": "249–267",
+      "sealed_nectar_locator_checked": "PDF pp. 249–257; avoid overbroad span to 267",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "Use broad clemency rather than unlimited universal amnesty; distinguish reports of pardons from authenticated particulars. An-Nasr timing is not the date of the conquest.",
+      "recommended_content_direction": "Tell the return to Makkah with a focus on restraint and the religious transformation; attribute forgiveness accounts rather than inventing dialogue.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-080",
+          "title": "Seerah 80 - The Conquest of Makkah Part 5 - Dr. Yasir Qadhi",
+          "transcript_sha256": "9cd97955204b5e04d794d94847a4092632ad5d530763b0339e925acb5dda4c12",
+          "character_offset_zero_based": 1856,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ]
+    },
+    {
+      "number": 29,
+      "id": "hunayn-taif",
+      "title": "Ḥunayn & Ṭā’if",
+      "date_as_delivered": "630 CE · 8 AH · Shawwāl",
+      "original_source_pages": "258–267",
+      "sealed_nectar_locator_checked": "PDF pp. 258–267",
+      "status": "retain_with_qualification",
+      "scholar_review_required": true,
+      "review_finding": "Keep Hunayn and the later Taif siege as distinct submoments; ensure no tactical reenactment. 9:25–27 is specifically Hunayn, not all the siege details.",
+      "recommended_content_direction": "Contrast reliance on numbers with trust; use a separate Taif follow-up and source-qualified account of the later reconciliation.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-086",
+          "title": "Seerah 86 - Recap & Lessons from Hunayn & Ta'if - Dr. Yasir Qadhi",
+          "transcript_sha256": "cebad86b3602c44fb8f764b031a827a027a1c7df540b0900a175c26d59983765",
+          "character_offset_zero_based": 2122,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-086",
+          "title": "Seerah 86 - Recap & Lessons from Hunayn & Ta'if - Dr. Yasir Qadhi",
+          "transcript_sha256": "cebad86b3602c44fb8f764b031a827a027a1c7df540b0900a175c26d59983765",
+          "character_offset_zero_based": 3736,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        82,
+        83,
+        86
+      ]
+    },
+    {
+      "number": 30,
+      "id": "tabuk",
+      "title": "The expedition of Tabūk",
+      "date_as_delivered": "630 CE · 9 AH · Rajab",
+      "original_source_pages": "272–280",
+      "sealed_nectar_locator_checked": "PDF pp. 272–280; later Tabuk repentance account requires additional locator check",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "Avoid implying all of 9:38–129 is about one expedition; use focused passages. Date in Rajab 9 AH should lead, with approximate CE qualified.",
+      "recommended_content_direction": "Make Ka’b ibn Malik’s repentance a source-linked submemory, distinct from the expedition. Use the 9:117–118 discussion and lesson of honesty.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-089",
+          "title": "Seerah 89 - Story of Ka'b b. Malik - Dr. Yasir Qadhi",
+          "transcript_sha256": "e86e08e98cb26d00522555bc3e27182d0d3dd23f13347c1324df5d6d40a67cbd",
+          "character_offset_zero_based": 3798,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-089",
+          "title": "Seerah 89 - Story of Ka'b b. Malik - Dr. Yasir Qadhi",
+          "transcript_sha256": "e86e08e98cb26d00522555bc3e27182d0d3dd23f13347c1324df5d6d40a67cbd",
+          "character_offset_zero_based": 4640,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-093",
+          "title": "Seerah 93 - Tafsir of Surat At-Tawbah & Tabuk - Dr. Yasir Qadhi",
+          "transcript_sha256": "f0f2abc6bfc74ebc3b3a20886059e4cbe54a392ad0a82f64a5153821cabc0806",
+          "character_offset_zero_based": 8423,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93
+      ]
+    },
+    {
+      "number": 31,
+      "id": "farewell-hajj",
+      "title": "The Farewell Pilgrimage",
+      "date_as_delivered": "632 CE · 10 AH · Dhu al-Ḥijjah",
+      "original_source_pages": "298–302",
+      "sealed_nectar_locator_checked": "PDF pp. 298–302; completion signs p. 304",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "Do not say An-Nasr revealed soon afterward with certainty; this edition relates its relevance to the final pilgrimage period. Distinguish separate pilgrimage sermons and verified narration for individual teachings.",
+      "recommended_content_direction": "Group teachings on sanctity of life/property and duties, with individual sourcing. Keep 5:3 as direct associated report; 110:1–3 as context for completion.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-100",
+          "title": "Seerah 100 - The Farewell Hajj - Dr. Yasir Qadhi",
+          "transcript_sha256": "f69ca7d70e8a7601d4935e5949a8d596e96f031f19ef52e6b9eaf5aa2964a8a0",
+          "character_offset_zero_based": 7476,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-100",
+          "title": "Seerah 100 - The Farewell Hajj - Dr. Yasir Qadhi",
+          "transcript_sha256": "f69ca7d70e8a7601d4935e5949a8d596e96f031f19ef52e6b9eaf5aa2964a8a0",
+          "character_offset_zero_based": 44042,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        99,
+        100
+      ]
+    },
+    {
+      "number": 32,
+      "id": "final-passing",
+      "title": "The final passing",
+      "date_as_delivered": "632 CE · 11 AH",
+      "original_source_pages": "304–310",
+      "sealed_nectar_locator_checked": "PDF pp. 304–310, especially 309–310",
+      "status": "revise",
+      "scholar_review_required": true,
+      "review_finding": "39:30 concerns mortality, not succession; 3:144 belongs to Uhud and was later recited at the passing. The transcript appears to misstate Az-Zumar verse number; do not copy it.",
+      "recommended_content_direction": "Keep the passing and community response distinct from later succession events. Cite 3:144 as later historical use, not revelation for the death; keep 39:30 as mortality context.",
+      "yq_passages": [
+        {
+          "lecture": "YQ-SEERAH-101",
+          "title": "Seerah 101 - The Death of Prophet Muhammad - Dr. Yasir Qadhi",
+          "transcript_sha256": "a8c6e1a8ab1a56b6c631fe1b73b7d59c90881080c3ace13a96c867a511a662b2",
+          "character_offset_zero_based": 9729,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-101",
+          "title": "Seerah 101 - The Death of Prophet Muhammad - Dr. Yasir Qadhi",
+          "transcript_sha256": "a8c6e1a8ab1a56b6c631fe1b73b7d59c90881080c3ace13a96c867a511a662b2",
+          "character_offset_zero_based": 10062,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        },
+        {
+          "lecture": "YQ-SEERAH-101",
+          "title": "Seerah 101 - The Death of Prophet Muhammad - Dr. Yasir Qadhi",
+          "transcript_sha256": "a8c6e1a8ab1a56b6c631fe1b73b7d59c90881080c3ace13a96c867a511a662b2",
+          "character_offset_zero_based": 10282,
+          "status": "local transcript passage inspected; audio/timestamp not verified"
+        }
+      ],
+      "related_lecture_numbers": [
+        101
+      ]
+    }
+  ]
+}
