@@ -1,0 +1,77 @@
+{
+  "status": "DRAFT RESEARCH INDEX — source verification and scholarly review required; not publication clearance",
+  "records": [
+    {
+      "research_id": "Du'as of the Prophet ﷺ:3",
+      "situation": "Cave of Thawr — darkest moment of Hijrah",
+      "source_candidate": "At-Tawbah 9:40 (Quran records it); Sahih Bukhari and Muslim",
+      "grade_as_recorded_requires_review": "Sahih (Two Sahihs)"
+    },
+    {
+      "research_id": "Du'as of the Prophet ﷺ:4",
+      "situation": "Before the Battle of Badr — all-night prayer",
+      "source_candidate": "Sahih Al-Bukhari (Kitab Al-Maghazi); Imam Muslim",
+      "grade_as_recorded_requires_review": "Sahih"
+    },
+    {
+      "research_id": "Du'as of the Prophet ﷺ:5",
+      "situation": "After stoning in Ta'if — bleeding and alone",
+      "source_candidate": "Ibn Hisham's Seerah (strong Seerah chain); authenticated by scholars of Seerah",
+      "grade_as_recorded_requires_review": "Hasan (Seerah chain — strong)"
+    },
+    {
+      "research_id": "Du'as of the Prophet ﷺ:6",
+      "situation": "In prostration (sujud) — the closest to Allah",
+      "source_candidate": "Sahih Al-Bukhari and Sahih Muslim (Aishah RA narrates this as his ruku'/sujud dhikr in his final period)",
+      "grade_as_recorded_requires_review": "Sahih (Two Sahihs)"
+    },
+    {
+      "research_id": "Du'as of the Prophet ﷺ:7",
+      "situation": "Morning du'a — entering the day",
+      "source_candidate": "Abu Dawud; At-Tirmidhi; graded Hasan by At-Tirmidhi",
+      "grade_as_recorded_requires_review": "Hasan Sahih"
+    },
+    {
+      "research_id": "Du'as of the Prophet ﷺ:8",
+      "situation": "Du'a for distress and grief — Dua Karb",
+      "source_candidate": "Sahih Al-Bukhari; Sahih Muslim (Ibn Abbas RA narrates)",
+      "grade_as_recorded_requires_review": "Sahih (Two Sahihs)"
+    },
+    {
+      "research_id": "Du'as of the Prophet ﷺ:9",
+      "situation": "Dua Yunus — from the depths",
+      "source_candidate": "At-Tirmidhi (graded Hasan Sahih); also Sa'd ibn Abi Waqqas narration in Ahmad",
+      "grade_as_recorded_requires_review": "Hasan Sahih"
+    },
+    {
+      "research_id": "Du'as of the Prophet ﷺ:10",
+      "situation": "Before sleeping",
+      "source_candidate": "Sahih Al-Bukhari (Hudhayfah ibn Al-Yaman RA narrates the sleeping du'a)",
+      "grade_as_recorded_requires_review": "Sahih"
+    },
+    {
+      "research_id": "Du'as of the Prophet ﷺ:11",
+      "situation": "At Ta'if — for the people who stoned him",
+      "source_candidate": "Agreed upon in multiple chains; narrated in context of both Ta'if and Uhud wounds",
+      "grade_as_recorded_requires_review": "Sahih / strong Seerah chain"
+    },
+    {
+      "research_id": "Du'as of the Prophet ﷺ:12",
+      "situation": "Istikhara — seeking divine guidance in decisions",
+      "source_candidate": "Sahih Al-Bukhari (Jabir ibn Abdullah RA narrates — Bukhari placed it in Kitab Al-Tahajjud)",
+      "grade_as_recorded_requires_review": "Sahih (Bukhari)"
+    },
+    {
+      "research_id": "Du'as of the Prophet ﷺ:13",
+      "situation": "On entering the masjid",
+      "source_candidate": "Sahih Muslim (Abu Hurayrah RA narrates)",
+      "grade_as_recorded_requires_review": "Sahih (Muslim)"
+    },
+    {
+      "research_id": "Du'as of the Prophet ﷺ:14",
+      "situation": "Farewell Pilgrimage — his final public prayer",
+      "source_candidate": "Sahih Muslim; Sahih Al-Bukhari (multiple companion narrations of the Farewell Sermon)",
+      "grade_as_recorded_requires_review": "Sahih (Two Sahihs)"
+    }
+  ]
+}

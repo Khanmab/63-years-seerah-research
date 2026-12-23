@@ -1,0 +1,110 @@
+{
+  "status": "DRAFT RESEARCH INDEX — source verification and scholarly review required; not publication clearance",
+  "records": [
+    {
+      "research_id": "Miracles Map:3",
+      "category": "Water",
+      "reported_topic": "Water flowing from between his fingers ﷺ",
+      "source_candidate": "Sahih Al-Bukhari (Anas RA and Jabir RA — separate accounts, different occasions); also Sahih Muslim",
+      "grade_as_recorded_requires_review": "Sahih (multiple independent chains)"
+    },
+    {
+      "research_id": "Miracles Map:4",
+      "category": "Water",
+      "reported_topic": "Increasing of water in the vessel at Hudaybiyyah",
+      "source_candidate": "Sahih Al-Bukhari (Jabir RA narrates)",
+      "grade_as_recorded_requires_review": "Sahih (Bukhari)"
+    },
+    {
+      "research_id": "Miracles Map:5",
+      "category": "Water",
+      "reported_topic": "Zamzam water — guidance to Hajar and Ismail",
+      "source_candidate": "Sahih Al-Bukhari (long narration from Ibn Abbas RA — the founding of Makkah hadith)",
+      "grade_as_recorded_requires_review": "Sahih (Bukhari)"
+    },
+    {
+      "research_id": "Miracles Map:6",
+      "category": "Food",
+      "reported_topic": "Food multiplication — feeding the army from one sheep",
+      "source_candidate": "Sahih Al-Bukhari; Sahih Muslim (Jabir RA's detailed narration)",
+      "grade_as_recorded_requires_review": "Sahih (Two Sahihs)"
+    },
+    {
+      "research_id": "Miracles Map:7",
+      "category": "Food",
+      "reported_topic": "Dates multiplying in Abu Hurayrah's cloth",
+      "source_candidate": "Sahih Al-Bukhari (Abu Hurayrah RA's own account)",
+      "grade_as_recorded_requires_review": "Sahih (Bukhari)"
+    },
+    {
+      "research_id": "Miracles Map:8",
+      "category": "Nature",
+      "reported_topic": "The moon splitting (Shaqq al-Qamar)",
+      "source_candidate": "Sahih Al-Bukhari; Sahih Muslim; At-Tirmidhi (multiple companion narrations); Al-Qamar 54:1 (Quranic confirmation)",
+      "grade_as_recorded_requires_review": "Sahih (Two Sahihs + Quran)"
+    },
+    {
+      "research_id": "Miracles Map:9",
+      "category": "Nature",
+      "reported_topic": "The tree that wept",
+      "source_candidate": "Sahih Al-Bukhari (Jabir RA narrates; also Ibn Umar RA)",
+      "grade_as_recorded_requires_review": "Sahih (Bukhari — Mutawatir level of narration)"
+    },
+    {
+      "research_id": "Miracles Map:10",
+      "category": "Nature",
+      "reported_topic": "The stone that greeted him",
+      "source_candidate": "Sahih Muslim (Ali RA narrates)",
+      "grade_as_recorded_requires_review": "Sahih (Muslim)"
+    },
+    {
+      "research_id": "Miracles Map:11",
+      "category": "Nature",
+      "reported_topic": "The camel that complained to him",
+      "source_candidate": "Abu Dawud; Imam Ahmad (authenticated by Al-Hakim)",
+      "grade_as_recorded_requires_review": "Hasan Sahih"
+    },
+    {
+      "research_id": "Miracles Map:12",
+      "category": "Healing",
+      "reported_topic": "Healing Ali's RA eyes at Khaybar",
+      "source_candidate": "Sahih Al-Bukhari; Sahih Muslim",
+      "grade_as_recorded_requires_review": "Sahih (Two Sahihs)"
+    },
+    {
+      "research_id": "Miracles Map:13",
+      "category": "Healing",
+      "reported_topic": "Healing Khubayb's wound on the day of Badr",
+      "source_candidate": "Sahih Al-Bukhari",
+      "grade_as_recorded_requires_review": "Sahih (Bukhari)"
+    },
+    {
+      "research_id": "Miracles Map:14",
+      "category": "Knowledge — Unseen",
+      "reported_topic": "Predicting the character of Uthman RA",
+      "source_candidate": "Sahih Al-Bukhari (Aishah RA narrates the modesty of Uthman)",
+      "grade_as_recorded_requires_review": "Sahih"
+    },
+    {
+      "research_id": "Miracles Map:15",
+      "category": "Knowledge — Unseen",
+      "reported_topic": "Predicting the conquest of Persia, Rome, and Yemen",
+      "source_candidate": "Sahih Al-Bukhari (Jabir RA and others — the Trench digging narrations)",
+      "grade_as_recorded_requires_review": "Sahih (Bukhari)"
+    },
+    {
+      "research_id": "Miracles Map:16",
+      "category": "Knowledge — Unseen",
+      "reported_topic": "Naming the hypocrites to Hudhayfah RA",
+      "source_candidate": "Sahih Al-Bukhari; Sahih Muslim",
+      "grade_as_recorded_requires_review": "Sahih (Two Sahihs)"
+    },
+    {
+      "research_id": "Miracles Map:17",
+      "category": "The Quran itself",
+      "reported_topic": "The Quran — the permanent living miracle",
+      "source_candidate": "Universally confirmed — the text itself; also Two Sahihs, all major collections",
+      "grade_as_recorded_requires_review": "Mutawatir (mass-transmitted — the highest possible grade)"
+    }
+  ]
+}

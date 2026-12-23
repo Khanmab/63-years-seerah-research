@@ -1,0 +1,47 @@
+{
+  "status": "DRAFT RESEARCH INDEX — source verification and scholarly review required; not publication clearance",
+  "records": [
+    {
+      "research_id": "Witness Testimonies:3",
+      "witness": "Umm Ma'bad Al-Khuza'iyya",
+      "source_candidate": "Ibn Hisham's Seerah; Al-Hakim's Mustadrak (authenticated); Ibn Kathir Al-Bidayah",
+      "category": "Companion witness (outsider)"
+    },
+    {
+      "research_id": "Witness Testimonies:4",
+      "witness": "Ali ibn Abi Talib RA",
+      "source_candidate": "At-Tirmidhi Shama'il (graded Hasan); Ibn Kathir Al-Bidayah",
+      "category": "Companion witness (intimate)"
+    },
+    {
+      "research_id": "Witness Testimonies:5",
+      "witness": "Anas ibn Malik RA",
+      "source_candidate": "Sahih Al-Bukhari; Sahih Muslim; At-Tirmidhi Shama'il",
+      "category": "Companion witness (daily intimate)"
+    },
+    {
+      "research_id": "Witness Testimonies:6",
+      "witness": "Aishah RA",
+      "source_candidate": "Sahih Muslim (the 'his character was the Quran' narration); Sahih Bukhari (multiple); At-Tirmidhi",
+      "category": "Companion witness (most intimate)"
+    },
+    {
+      "research_id": "Witness Testimonies:7",
+      "witness": "Abu Hurayrah RA",
+      "source_candidate": "At-Tirmidhi Shama'il; also referenced in Shama'il commentary",
+      "category": "Companion witness"
+    },
+    {
+      "research_id": "Witness Testimonies:8",
+      "witness": "Abu Sufyan ibn Harb",
+      "source_candidate": "Sahih Al-Bukhari (the famous Heraclius account — one of the longest and most important hadith in Bukhari, narrated by Ibn Abbas through Abu Sufyan)",
+      "category": "Former enemy — under oath to honesty"
+    },
+    {
+      "research_id": "Witness Testimonies:9",
+      "witness": "Heraclius (Hiraql)",
+      "source_candidate": "Sahih Al-Bukhari (comprehensive account — one of the most historically important hadith narratives)",
+      "category": "Emperor's private assessment"
+    }
+  ]
+}

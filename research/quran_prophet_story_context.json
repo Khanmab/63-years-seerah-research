@@ -1,0 +1,209 @@
+{
+  "status": "DRAFT RESEARCH INDEX — source verification and scholarly review required; not publication clearance",
+  "records": [
+    {
+      "research_id": "Prophets in Quran:4",
+      "prophet": "Idris ﷺ",
+      "revelation_phase_candidate": "Early Makkan",
+      "quran_surahs_candidate": "Maryam 19:56-57; Al-Anbiya 21:85-86",
+      "story_topic": "Idris: raised to a high station (Rafa'nahu maqanan 'aliyya)",
+      "source_candidate": "Al-Bukhari (Isra wal Miraj hadith — the Prophet ﷺ met Idris in the fourth heaven); Maryam commentary in IK Vol 6"
+    },
+    {
+      "research_id": "Prophets in Quran:5",
+      "prophet": "Nuh ﷺ",
+      "revelation_phase_candidate": "Early-Mid Makkan",
+      "quran_surahs_candidate": "Nuh 71 (full surah); Hud 11:25-49; Al-Muminun 23:23-30; Al-Araf 7:59-64; Yunus 10:71-73; Al-Ankabut 29:14-15; Al-Qamar 54:9-17; Al-Shu'ara 26:105-122",
+      "story_topic": "Nuh's call (950 years); building the Ark; the Flood; Nuh's son who refused; salvation of believers",
+      "source_candidate": "Tafsir IK Vol 9 (Surah Nuh, pp. 5220-5265); also Hud commentary; confirmed in Two Sahihs (Isra narration — Prophet ﷺ met Nuh in second heaven)"
+    },
+    {
+      "research_id": "Prophets in Quran:6",
+      "prophet": "Hud ﷺ",
+      "revelation_phase_candidate": "Early-Mid Makkan",
+      "quran_surahs_candidate": "Hud 11:50-60; Al-Araf 7:65-72; Al-Ahqaf 46:21-26; Al-Shu'ara 26:123-140; Al-Qamar 54:18-21",
+      "story_topic": "Hud's call to Ad; their arrogance; the destroying wind (7 nights 8 days)",
+      "source_candidate": "Tafsir IK (Hud 11; Al-Ahqaf 46; Al-Araf 7)"
+    },
+    {
+      "research_id": "Prophets in Quran:7",
+      "prophet": "Salih ﷺ",
+      "revelation_phase_candidate": "Early-Mid Makkan",
+      "quran_surahs_candidate": "Hud 11:61-68; Al-Araf 7:73-79; Al-Shu'ara 26:141-159; Al-Naml 27:45-53; Al-Qamar 54:23-31; Ash-Shams 91:11-15",
+      "story_topic": "Salih's she-camel (a miracle sign); the Thamud people hamstringing it; divine punishment (thunderbolt)",
+      "source_candidate": "Tafsir IK (Hud 11; Al-Araf 7; Ash-Shams 91)"
+    },
+    {
+      "research_id": "Prophets in Quran:8",
+      "prophet": "Lut ﷺ",
+      "revelation_phase_candidate": "Early-Mid Makkan",
+      "quran_surahs_candidate": "Hud 11:77-83; Al-Araf 7:80-84; Al-Ankabut 29:28-35; Al-Hijr 15:61-77; Al-Shu'ara 26:160-175",
+      "story_topic": "Lut's people and their transgression; the angels visiting Ibrahim and then Lut; the destruction of Sodom",
+      "source_candidate": "Tafsir IK (Hud 11; Al-Ankabut 29; Al-Hijr 15)"
+    },
+    {
+      "research_id": "Prophets in Quran:9",
+      "prophet": "Ibrahim ﷺ",
+      "revelation_phase_candidate": "Early Makkan",
+      "quran_surahs_candidate": "Al-Anbiya 21:51-73; Al-Anam 6:74-83; Maryam 19:41-50; Al-Shu'ara 26:69-89",
+      "story_topic": "Ibrahim destroying his people's idols; confrontation with his father Azar; thrown into the fire (Nimrod's fire); 'Be cool and safe, O fire!'",
+      "source_candidate": "Tafsir IK Vol 5-6 (Al-Anbiya 21; Maryam 19); also Musnad Ahmad"
+    },
+    {
+      "research_id": "Prophets in Quran:10",
+      "prophet": "↑ Ibrahim",
+      "revelation_phase_candidate": "Mid Makkan",
+      "quran_surahs_candidate": "Al-Mumtahanah 60:4; Ibrahim 14:35-41; Al-Baqarah 2:124-129; Al-Hajj 22:26-27",
+      "story_topic": "Ibrahim leaving his father and people; migration; building the Kaaba with Ismail; establishing Makkah as a place of worship",
+      "source_candidate": "Tafsir IK Vol 1 (Al-Baqarah 2:124-129); confirmed in Two Sahihs (Black Stone and Kaaba narrations)"
+    },
+    {
+      "research_id": "Prophets in Quran:11",
+      "prophet": "↑ Ibrahim",
+      "revelation_phase_candidate": "Mid Makkan",
+      "quran_surahs_candidate": "As-Saffat 37:99-113",
+      "story_topic": "The vision of Ibrahim sacrificing his son; Ismail's acceptance; the ram substituted; the promise of Ishaq",
+      "source_candidate": "Tafsir IK Vol 7 (As-Saffat 37); major scholarly debate on which son — IK presents both views"
+    },
+    {
+      "research_id": "Prophets in Quran:12",
+      "prophet": "Ismail ﷺ",
+      "revelation_phase_candidate": "Mid Makkan",
+      "quran_surahs_candidate": "Ibrahim 14:35-40; Al-Baqarah 2:125-129; As-Saffat 37:99-113; Maryam 19:54-55",
+      "story_topic": "Ismail in the desert with Hajar; the miracle of Zamzam; building the Kaaba with Ibrahim; the sacrifice",
+      "source_candidate": "Tafsir IK Vol 1 (Al-Baqarah); Sahih Al-Bukhari (Hajar and Zamzam hadith — long narration from Ibn Abbas)"
+    },
+    {
+      "research_id": "Prophets in Quran:13",
+      "prophet": "Yaqub ﷺ",
+      "revelation_phase_candidate": "Mid Makkan",
+      "quran_surahs_candidate": "Yusuf 12:4-101 (throughout); Maryam 19:49; Al-Anbiya 21:72",
+      "story_topic": "Yaqub's dream interpretation; his warning to Yusuf; his grief; his prophecy of Yusuf's return",
+      "source_candidate": "Tafsir IK Vol 4 (Surah Yusuf 12)"
+    },
+    {
+      "research_id": "Prophets in Quran:14",
+      "prophet": "Yusuf ﷺ",
+      "revelation_phase_candidate": "Mid Makkan",
+      "quran_surahs_candidate": "Yusuf 12 — complete surah (111 verses)",
+      "story_topic": "1. The dream (11 stars + sun + moon); 2. Brothers' jealousy and the pit; 3. Slave sale to Egypt; 4. Al-Aziz's wife's attempted seduction; 5. Prison and dream interpretation; 6. Pharaoh's dream (7 fat + 7 lean cows); 7. Yusuf as Minister; 8. Brothers come to Egypt; 9. Binyamin's cup; 10. Reunion with father; 11. Prostration fulfilled — the dream comes true",
+      "source_candidate": "Tafsir IK Vol 4 (Surah Yusuf 12 complete); Imam Ahmad + Ibn Jarir for cause of revelation"
+    },
+    {
+      "research_id": "Prophets in Quran:15",
+      "prophet": "Musa ﷺ",
+      "revelation_phase_candidate": "Early Makkan",
+      "quran_surahs_candidate": "Ta-Ha 20:9-98; Al-Araf 7:103-162; Al-Qasas 28 (full); Al-Kahf 18:60-82 (Musa and Khidr)",
+      "story_topic": "Musa's birth in the basket; raised in Pharaoh's palace; killing the Egyptian; exile to Madyan; the burning bush; the staff and miracles; confrontation with Fir'awn; parting of the sea",
+      "source_candidate": "Tafsir IK Vol 5-6 (Ta-Ha 20; Al-Qasas 28); Sahih Al-Bukhari — Isra narration (Prophet ﷺ met Musa in sixth heaven, Musa wept saying the new nation would enter Paradise more than his own)"
+    },
+    {
+      "research_id": "Prophets in Quran:16",
+      "prophet": "↑ Musa",
+      "revelation_phase_candidate": "Mid-Late Makkan",
+      "quran_surahs_candidate": "Al-Isra 17:101-103; Al-Araf 7:130-145; Yunus 10:75-90; Ghafir 40:23-46",
+      "story_topic": "The 9 signs; the plagues of Egypt; the parting of the sea; Fir'awn's drowning; his last-minute 'I believe'",
+      "source_candidate": "Tafsir IK Vol 3-4 (Yunus 10; Al-Araf 7)"
+    },
+    {
+      "research_id": "Prophets in Quran:17",
+      "prophet": "↑ Musa",
+      "revelation_phase_candidate": "Madani (early)",
+      "quran_surahs_candidate": "Al-Baqarah 2:51-73; 2:87-93; Al-Maidah 5:20-26; Al-Araf 7:138-156",
+      "story_topic": "Musa at Sinai (40 nights); the golden calf; the Tawrah tablets; Banu Israel's ingratitude; the 70 elders",
+      "source_candidate": "Tafsir IK Vol 1 (Al-Baqarah 2); also Al-Araf 7; confirmed in hadith collections"
+    },
+    {
+      "research_id": "Prophets in Quran:18",
+      "prophet": "↑ Musa",
+      "revelation_phase_candidate": "Mid Makkan",
+      "quran_surahs_candidate": "Al-Kahf 18:60-82",
+      "story_topic": "Musa and his servant seeking Khidr; three events: scuttling the ship, killing the boy, rebuilding the wall; the explanation of each",
+      "source_candidate": "Tafsir IK Vol 5 (Al-Kahf 18:60-82); Sahih Al-Bukhari and Sahih Muslim — full narration from Ibn Abbas"
+    },
+    {
+      "research_id": "Prophets in Quran:19",
+      "prophet": "Dawud ﷺ",
+      "revelation_phase_candidate": "Mid Makkan",
+      "quran_surahs_candidate": "Al-Anbiya 21:78-82; Saba 34:10-11; Sad 38:17-26; An-Naml 27:15-16",
+      "story_topic": "Dawud vs Jalut (Goliath); Allah's gifts — iron, softening of iron, the Psalms (Zabur); Dawud's trial and repentance; Sulayman as his son",
+      "source_candidate": "Tafsir IK Vol 7-8 (Sad 38; Saba 34); Al-Baqarah 2:251"
+    },
+    {
+      "research_id": "Prophets in Quran:20",
+      "prophet": "Sulayman ﷺ",
+      "revelation_phase_candidate": "Mid Makkan",
+      "quran_surahs_candidate": "An-Naml 27:15-44; Saba 34:12-14; Al-Anbiya 21:81-82; Sad 38:30-40",
+      "story_topic": "Sulayman and the birds (Hudhud's report on Bilqis/Queen of Sheba); Bilqis visits Sulayman; his throne brought instantly; the wind and jinn under his command; his death — the staff and the worm",
+      "source_candidate": "Tafsir IK Vol 6-7 (An-Naml 27; Saba 34)"
+    },
+    {
+      "research_id": "Prophets in Quran:21",
+      "prophet": "Ayyub ﷺ",
+      "revelation_phase_candidate": "Mid Makkan",
+      "quran_surahs_candidate": "Al-Anbiya 21:83-84; Sad 38:41-44",
+      "story_topic": "Ayyub's prolonged illness and loss; his cry to Allah 'Harm has touched me'; Allah's response; restoration of family and wealth",
+      "source_candidate": "Tafsir IK Vol 5-6 (Al-Anbiya 21; Sad 38); Imam Ahmad"
+    },
+    {
+      "research_id": "Prophets in Quran:22",
+      "prophet": "Yunus ﷺ",
+      "revelation_phase_candidate": "Mid Makkan",
+      "quran_surahs_candidate": "Yunus 10:98; Al-Anbiya 21:87-88; As-Saffat 37:139-148; Al-Qalam 68:48-50",
+      "story_topic": "Yunus leaving his people without permission; swallowed by the whale (nun); the prayer in darkness; release; the gourd tree; his people's belief",
+      "source_candidate": "Tafsir IK Vol 5-7 (Al-Anbiya 21; As-Saffat 37; Yunus 10)"
+    },
+    {
+      "research_id": "Prophets in Quran:23",
+      "prophet": "Zakariyya ﷺ",
+      "revelation_phase_candidate": "Mid Makkan",
+      "quran_surahs_candidate": "Maryam 19:1-15; Al-Anbiya 21:89-90; Aal Imran 3:37-41",
+      "story_topic": "Zakariyya seeing Maryam's miraculous provision; his secret du'a for a son in old age; the response ('a son whose name is Yahya'); the sign of three days' silence",
+      "source_candidate": "Tafsir IK Vol 5-6 (Maryam 19; Aal Imran 3)"
+    },
+    {
+      "research_id": "Prophets in Quran:24",
+      "prophet": "Yahya ﷺ",
+      "revelation_phase_candidate": "Mid Makkan",
+      "quran_surahs_candidate": "Maryam 19:12-15; Al-Anbiya 21:90; Aal Imran 3:39",
+      "story_topic": "Yahya's birth; his wisdom given as a child; his piety; his greetings of peace at birth, death, and resurrection",
+      "source_candidate": "Tafsir IK Vol 5-6 (Maryam 19; Aal Imran 3)"
+    },
+    {
+      "research_id": "Prophets in Quran:25",
+      "prophet": "Isa ﷺ",
+      "revelation_phase_candidate": "Mid Makkan → Madani",
+      "quran_surahs_candidate": "Maryam 19:16-40; Aal Imran 3:42-59; Al-Maidah 5:110-120; An-Nisa 4:157-158; Al-Zukhruf 43:57-65",
+      "story_topic": "Maryam's miraculous conception; Isa's birth under a date palm; speaking in the cradle; miracles: healing blind and lepers, raising the dead, birds of clay; the disciples; the Last Supper and the Table; the crucifixion/raising; his return at the End of Times",
+      "source_candidate": "Tafsir IK Vol 5-6 (Maryam 19); Vol 2 (Aal Imran 3); confirmed in Sahih Muslim — Isa's descent at the white minaret in Damascus before the Day of Judgment"
+    },
+    {
+      "research_id": "Prophets in Quran:26",
+      "prophet": "Shuayb ﷺ",
+      "revelation_phase_candidate": "Mid Makkan",
+      "quran_surahs_candidate": "Hud 11:84-95; Al-Araf 7:85-93; Al-Shu'ara 26:176-191",
+      "story_topic": "Shuayb calling the people of Madyan to honest trade; their rejection; their destruction",
+      "source_candidate": "Tafsir IK Vol 3-4 (Hud 11; Al-Araf 7)"
+    },
+    {
+      "research_id": "Prophets in Quran:27",
+      "prophet": "Ilyas ﷺ",
+      "revelation_phase_candidate": "Mid Makkan",
+      "quran_surahs_candidate": "As-Saffat 37:123-132; Al-Anam 6:85",
+      "story_topic": "Ilyas calling Baal-worshippers; his message; his exaltation by Allah",
+      "source_candidate": "Tafsir IK Vol 7 (As-Saffat 37); Al-Anam 6"
+    },
+    {
+      "research_id": "Prophets in Quran:28",
+      "prophet": "Al-Yasa ﷺ",
+      "revelation_phase_candidate": "Mid Makkan",
+      "quran_surahs_candidate": "Al-Anam 6:86; Sad 38:48",
+      "story_topic": "Brief mention as one of the excellent",
+      "source_candidate": "Tafsir IK Vol 8 (Sad 38)"
+    },
+    {
+      "research_id": "Prophets in Quran:30",
+      "prophet": "SUMMARY: 25 story segments across 18 prophets mentioned in the Quran. Most frequently mentioned: Musa ﷺ (136 Quranic mentions, 28 surahs) | Ibrahim ﷺ (69 mentions) | Isa ﷺ (25 mentions) | Nuh ﷺ (43 mentions) | Yusuf ﷺ (27 mentions — one complete surah). All content paraphrased from Tafsir Ibn Kathir (10 volumes). Scholar review required before publication."
+    }
+  ]
+}

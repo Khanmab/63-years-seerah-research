@@ -1,0 +1,93 @@
+{
+  "status": "DRAFT RESEARCH INDEX — source verification and scholarly review required; not publication clearance",
+  "records": [
+    {
+      "research_id": "Emotional Themes Map:3",
+      "lens": "Awe",
+      "life_phase": "First Revelation (Age 40)",
+      "quran_refs": [
+        "96:1",
+        "53:8"
+      ]
+    },
+    {
+      "research_id": "Emotional Themes Map:4",
+      "lens": "Grief",
+      "life_phase": "Year of Grief (Ages 50-51)",
+      "quran_refs": [
+        "93:3",
+        "94:5"
+      ]
+    },
+    {
+      "research_id": "Emotional Themes Map:5",
+      "lens": "Patience (Sabr)",
+      "life_phase": "All of Makkah period (Ages 40-53)",
+      "quran_refs": [
+        "2:153",
+        "39:10"
+      ]
+    },
+    {
+      "research_id": "Emotional Themes Map:6",
+      "lens": "Courage",
+      "life_phase": "Open Call period; battles; Hijra",
+      "quran_refs": [
+        "3:139"
+      ]
+    },
+    {
+      "research_id": "Emotional Themes Map:7",
+      "lens": "Trust (Tawakkul)",
+      "life_phase": "Cave Thawr (Hijra); Badr; Hudaybiyah",
+      "quran_refs": [
+        "9:51",
+        "48:1"
+      ]
+    },
+    {
+      "research_id": "Emotional Themes Map:8",
+      "lens": "Mercy",
+      "life_phase": "Conquest of Makkah; Ta'if response; final sermon",
+      "quran_refs": [
+        "21:107"
+      ]
+    },
+    {
+      "research_id": "Emotional Themes Map:9",
+      "lens": "Hope",
+      "life_phase": "Ta'if onward; Aqabah pledges; Hijra",
+      "quran_refs": [
+        "3:189",
+        "2:286"
+      ]
+    },
+    {
+      "research_id": "Emotional Themes Map:10",
+      "lens": "Joy (Farhan)",
+      "life_phase": "Arrival in Madinah; Conquest of Makkah; Farewell Pilgrimage",
+      "quran_refs": [
+        "48:18",
+        "5:3"
+      ]
+    },
+    {
+      "research_id": "Emotional Themes Map:11",
+      "lens": "Humility",
+      "life_phase": "Lifetime — especially at heights of power",
+      "quran_refs": [
+        "68:4",
+        "17:37"
+      ]
+    },
+    {
+      "research_id": "Emotional Themes Map:12",
+      "lens": "Completion (Tamam)",
+      "life_phase": "Final Year — Farewell Pilgrimage",
+      "quran_refs": [
+        "5:3",
+        "110:3"
+      ]
+    }
+  ]
+}

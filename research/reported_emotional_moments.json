@@ -1,0 +1,109 @@
+{
+  "status": "DRAFT RESEARCH INDEX — source verification and scholarly review required; not publication clearance",
+  "records": [
+    {
+      "research_id": "Emotional Interior:3",
+      "emotion_category": "Weeping",
+      "occasion": "Reciting the Quran — listening to Ibn Masud RA",
+      "reported_witness": "Ibn Masud RA (first-person account)",
+      "source_candidate": "Sahih Al-Bukhari; Sahih Muslim",
+      "phase_as_recorded": "Madinah period"
+    },
+    {
+      "research_id": "Emotional Interior:4",
+      "emotion_category": "Weeping",
+      "occasion": "The death of his son Ibrahim",
+      "reported_witness": "Anas ibn Malik RA; Al-Bara' ibn Azib RA",
+      "source_candidate": "Sahih Al-Bukhari; Sahih Muslim",
+      "phase_as_recorded": "10 AH"
+    },
+    {
+      "research_id": "Emotional Interior:5",
+      "emotion_category": "Weeping",
+      "occasion": "Visiting his mother Aminah's grave",
+      "reported_witness": "Abu Hurayrah RA; Buraidah RA",
+      "source_candidate": "Sahih Muslim",
+      "phase_as_recorded": "Post-Hijrah period (late)"
+    },
+    {
+      "research_id": "Emotional Interior:6",
+      "emotion_category": "Weeping",
+      "occasion": "Night prayer — weeping until morning",
+      "reported_witness": "Aishah RA (she narrates this multiple times with slight variations)",
+      "source_candidate": "Sahih Al-Bukhari; Sahih Muslim",
+      "phase_as_recorded": "Madinah period"
+    },
+    {
+      "research_id": "Emotional Interior:7",
+      "emotion_category": "Joy",
+      "occasion": "When Aishah beat him in a race",
+      "reported_witness": "Aishah RA",
+      "source_candidate": "Sahih Abu Dawud; authenticated by Al-Albani",
+      "phase_as_recorded": "Madinah period"
+    },
+    {
+      "research_id": "Emotional Interior:8",
+      "emotion_category": "Joy",
+      "occasion": "Reuniting with Zayd ibn Harithah RA after years",
+      "reported_witness": "Aishah RA",
+      "source_candidate": "At-Tirmidhi (graded Hasan); referenced in Shama'il literature",
+      "phase_as_recorded": "Madinah period"
+    },
+    {
+      "research_id": "Emotional Interior:9",
+      "emotion_category": "Joy",
+      "occasion": "Playing with his grandchildren Hasan and Husayn",
+      "reported_witness": "Abu Hurayrah RA; Shaddad ibn Aws RA; multiple companions",
+      "source_candidate": "Sahih narrations in multiple collections; the prostration account in At-Tirmidhi and Ahmad",
+      "phase_as_recorded": "Madinah period"
+    },
+    {
+      "research_id": "Emotional Interior:10",
+      "emotion_category": "Love",
+      "occasion": "His love for Khadijah RA — years after her death",
+      "reported_witness": "Aishah RA (she admitted her jealousy honestly)",
+      "source_candidate": "Sahih Al-Bukhari; Sahih Muslim",
+      "phase_as_recorded": "Madinah period (years after Khadijah's death)"
+    },
+    {
+      "research_id": "Emotional Interior:11",
+      "emotion_category": "Love",
+      "occasion": "His love for his companions — Bilal's footsteps in Paradise",
+      "reported_witness": "Abu Hurayrah RA narrates (Bilal's account); also narrated by Bilal's companions",
+      "source_candidate": "Sahih Al-Bukhari",
+      "phase_as_recorded": "Madinah period"
+    },
+    {
+      "research_id": "Emotional Interior:12",
+      "emotion_category": "Fear of Allah",
+      "occasion": "During an eclipse — rushing to the masjid",
+      "reported_witness": "Aishah RA; Abu Bakra RA",
+      "source_candidate": "Sahih Al-Bukhari; Sahih Muslim",
+      "phase_as_recorded": "Madinah period"
+    },
+    {
+      "research_id": "Emotional Interior:13",
+      "emotion_category": "Fear of Allah",
+      "occasion": "His face in a storm",
+      "reported_witness": "Aishah RA",
+      "source_candidate": "Sahih Al-Bukhari",
+      "phase_as_recorded": "Madinah period"
+    },
+    {
+      "research_id": "Emotional Interior:14",
+      "emotion_category": "Playfulness",
+      "occasion": "Joking with Zahir — the companion who considered himself unlovable",
+      "reported_witness": "Anas ibn Malik RA",
+      "source_candidate": "Ahmad; At-Tirmidhi (graded Hasan)",
+      "phase_as_recorded": "Madinah period"
+    },
+    {
+      "research_id": "Emotional Interior:15",
+      "emotion_category": "Playfulness",
+      "occasion": "Teasing his uncle — 'old women don't enter Paradise'",
+      "reported_witness": "Al-Hasan Al-Basri (mursal chain); also narrated in Shama'il literature",
+      "source_candidate": "At-Tirmidhi Shama'il; Hasan in chain",
+      "phase_as_recorded": "Madinah period"
+    }
+  ]
+}

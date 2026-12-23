@@ -1,0 +1,306 @@
+{
+  "status": "DRAFT RESEARCH INDEX — source verification and scholarly review required; not publication clearance",
+  "records": [
+    {
+      "research_id": "Hadith_Bank:3",
+      "reference_id": "H001",
+      "event_id": "E002",
+      "event_title": "Lineage, family, and birth of the Prophet ﷺ",
+      "quran_refs": [],
+      "narrator_as_recorded": "Ibn Abbas (RA) via Al-Bukhari",
+      "source_collections_candidate": "Sahih Al-Bukhari; also Ahmad, Ibn Jarir",
+      "grade_as_recorded_requires_review": "Sahih",
+      "ibn_kathir_edition_locator_candidate": "pp. 5651-5658"
+    },
+    {
+      "research_id": "Hadith_Bank:4",
+      "reference_id": "H002",
+      "event_id": "E003",
+      "event_title": "Babyhood, Halimah, mother, grandfather, uncle",
+      "quran_refs": [
+        "93:6-8"
+      ],
+      "narrator_as_recorded": "Jundub (RA) via Imam Ahmad; also Al-Bukhari, Muslim, At-Tirmidhi, An-Nasa'i, Ibn Abi Hatim, Ibn Jarir",
+      "source_collections_candidate": "Sahih Al-Bukhari; Sahih Muslim; Ahmad; At-Tirmidhi; An-Nasa'i",
+      "grade_as_recorded_requires_review": "Sahih (collected in the Two Sahihs and all major collections)",
+      "ibn_kathir_edition_locator_candidate": "pp. 5599-5608"
+    },
+    {
+      "research_id": "Hadith_Bank:5",
+      "reference_id": "H003",
+      "event_id": "E005",
+      "event_title": "First revelation in Cave Hira",
+      "quran_refs": [
+        "96:1-5"
+      ],
+      "narrator_as_recorded": "Aishah (RA) via Imam Ahmad; recorded in Two Sahihs (Al-Bukhari and Muslim) by way of Az-Zuhri",
+      "source_collections_candidate": "Sahih Al-Bukhari (Kitab Bad' Al-Wahy); Sahih Muslim; Imam Ahmad",
+      "grade_as_recorded_requires_review": "Sahih — in the Two Sahihs; Ibn Kathir: 'This Hadith has been recorded in the Two Sahihs by way of Az-Zuhri. We have discussed its chain of narration at length in our explanation of Sahih Al-Bukhari.'",
+      "ibn_kathir_edition_locator_candidate": "pp. 5610-5618"
+    },
+    {
+      "research_id": "Hadith_Bank:6",
+      "reference_id": "H004",
+      "event_id": "E005",
+      "event_title": "First revelation in Cave Hira — Abu Jahl context",
+      "quran_refs": [
+        "96:9-18"
+      ],
+      "narrator_as_recorded": "Ibn Abbas (RA) via Al-Bukhari; also Ahmad, At-Tirmidhi, An-Nasa'i, Ibn Jarir",
+      "source_collections_candidate": "Sahih Al-Bukhari; Ahmad; At-Tirmidhi; An-Nasa'i; Ibn Jarir",
+      "grade_as_recorded_requires_review": "Sahih — At-Tirmidhi graded it Hasan Sahih",
+      "ibn_kathir_edition_locator_candidate": "pp. 5614-5617"
+    },
+    {
+      "research_id": "Hadith_Bank:7",
+      "reference_id": "H005",
+      "event_id": "E005",
+      "event_title": "First revelation — Salah and proximity to Allah",
+      "quran_refs": [
+        "96:19"
+      ],
+      "narrator_as_recorded": "Abu Hurayrah (RA) via Sahih Muslim",
+      "source_collections_candidate": "Sahih Muslim",
+      "grade_as_recorded_requires_review": "Sahih",
+      "ibn_kathir_edition_locator_candidate": "pp. 5617-5618"
+    },
+    {
+      "research_id": "Hadith_Bank:8",
+      "reference_id": "H006",
+      "event_id": "E018",
+      "event_title": "Migration to Madinah and Cave of Thawr",
+      "quran_refs": [
+        "9:40"
+      ],
+      "narrator_as_recorded": "Anas ibn Malik (RA) — narrating Abu Bakr's words — recorded by Imam Ahmad; collected in the Two Sahihs",
+      "source_collections_candidate": "Sahih Al-Bukhari; Sahih Muslim; Imam Ahmad",
+      "grade_as_recorded_requires_review": "Sahih — recorded in the Two Sahihs (Al-Bukhari and Muslim)",
+      "ibn_kathir_edition_locator_candidate": "pp. 2077-2085"
+    },
+    {
+      "research_id": "Hadith_Bank:9",
+      "reference_id": "H007",
+      "event_id": "E018",
+      "event_title": "Migration to Madinah — Hijrah purpose",
+      "quran_refs": [
+        "9:40"
+      ],
+      "narrator_as_recorded": "Abu Musa Al-Ash'ari (RA) — recorded in the Two Sahihs",
+      "source_collections_candidate": "Sahih Al-Bukhari; Sahih Muslim",
+      "grade_as_recorded_requires_review": "Sahih — in the Two Sahihs",
+      "ibn_kathir_edition_locator_candidate": "pp. 2084-2085"
+    },
+    {
+      "research_id": "Hadith_Bank:10",
+      "reference_id": "H008",
+      "event_id": "E021",
+      "event_title": "Battle of Badr",
+      "quran_refs": [
+        "8:1"
+      ],
+      "narrator_as_recorded": "Sa'd bin Malik (RA) via Imam Ahmad; collected by Abu Dawud, At-Tirmidhi, An-Nasa'i",
+      "source_collections_candidate": "Imam Ahmad; Abu Dawud; At-Tirmidhi; An-Nasa'i",
+      "grade_as_recorded_requires_review": "Hasan Sahih — At-Tirmidhi's grading",
+      "ibn_kathir_edition_locator_candidate": "pp. 1916-1920"
+    },
+    {
+      "research_id": "Hadith_Bank:11",
+      "reference_id": "H009",
+      "event_id": "E021",
+      "event_title": "Battle of Badr — Angelic support",
+      "quran_refs": [
+        "8:9",
+        "3:123-126"
+      ],
+      "narrator_as_recorded": "Ibn Abbas (RA) via Umar ibn Al-Khattab (RA) — recorded by Imam Ahmad and Muslim (Abu Ja'far bin Jarir At-Tabari and Muslim)",
+      "source_collections_candidate": "Sahih Muslim; Imam Ahmad; Ibn Jarir",
+      "grade_as_recorded_requires_review": "Sahih",
+      "ibn_kathir_edition_locator_candidate": "pp. 1935-1940"
+    },
+    {
+      "research_id": "Hadith_Bank:12",
+      "reference_id": "H010",
+      "event_id": "E021",
+      "event_title": "Battle of Badr — Prophet's supplication",
+      "quran_refs": [
+        "8:9"
+      ],
+      "narrator_as_recorded": "Reported in the Sahih — narrated from the events at Badr",
+      "source_collections_candidate": "Sahih (recorded in Al-Bukhari under Kitab Al-Maghazi)",
+      "grade_as_recorded_requires_review": "Sahih",
+      "ibn_kathir_edition_locator_candidate": "pp. 1930-1932"
+    },
+    {
+      "research_id": "Hadith_Bank:13",
+      "reference_id": "H011",
+      "event_id": "E022",
+      "event_title": "Battle of Uhud",
+      "quran_refs": [
+        "3:121-179"
+      ],
+      "narrator_as_recorded": "Ibn Abbas (RA) via Ali bin Abi Talhah — referenced by Al-Bukhari and extensive chain in Ibn Kathir's commentary on Aal Imran",
+      "source_collections_candidate": "Al-Bukhari (Kitab Al-Maghazi); Sahih Muslim; Imam Ahmad",
+      "grade_as_recorded_requires_review": "Sahih — Aal Imran's Uhud section extensively cross-referenced across all major collections",
+      "ibn_kathir_edition_locator_candidate": "pp. 750-790"
+    },
+    {
+      "research_id": "Hadith_Bank:14",
+      "reference_id": "H012",
+      "event_id": "E023",
+      "event_title": "The Slander Affair — Hadith Al-Ifk",
+      "quran_refs": [
+        "24:11-26"
+      ],
+      "narrator_as_recorded": "Az-Zuhri (from multiple companions including Aishah RA, Ibn Abbas RA, Sa'id bin Al-Musayyib, Urwah bin Az-Zubayr) — recorded in the Two Sahihs; Imam Ahmad; Ibn Ishaq",
+      "source_collections_candidate": "Sahih Al-Bukhari; Sahih Muslim; Imam Ahmad; Ibn Ishaq (as cited by Ibn Kathir)",
+      "grade_as_recorded_requires_review": "Sahih — Ibn Kathir: 'recorded by Al-Bukhari and Muslim in the Two Sahihs from the Hadith of Az-Zuhri'",
+      "ibn_kathir_edition_locator_candidate": "pp. 3428-3450"
+    },
+    {
+      "research_id": "Hadith_Bank:15",
+      "reference_id": "H013",
+      "event_id": "E024",
+      "event_title": "Battle of the Trench — Al-Khandaq",
+      "quran_refs": [
+        "33:9-27"
+      ],
+      "narrator_as_recorded": "Salman Al-Farisi (RA) — referenced in Ibn Kathir's commentary; also Muslim, Imam Ahmad",
+      "source_collections_candidate": "Sahih Muslim; Imam Ahmad; Ibn Kathir's Seerah commentary on Al-Ahzab",
+      "grade_as_recorded_requires_review": "Sahih",
+      "ibn_kathir_edition_locator_candidate": "pp. 3970-3990"
+    },
+    {
+      "research_id": "Hadith_Bank:16",
+      "reference_id": "H014",
+      "event_id": "E025",
+      "event_title": "Treaty of Hudaybiyyah",
+      "quran_refs": [
+        "48:1-29"
+      ],
+      "narrator_as_recorded": "Jabir bin Abdullah (RA) — recorded by Al-Bukhari and Muslim (Two Sahihs); also Umar ibn Al-Khattab (RA) via Imam Ahmad; Salamah bin Al-Akwa' (RA) via Al-Bukhari",
+      "source_collections_candidate": "Sahih Al-Bukhari; Sahih Muslim; Imam Ahmad; Abu Bakr Al-Humaydi",
+      "grade_as_recorded_requires_review": "Sahih — multiple narrations in the Two Sahihs",
+      "ibn_kathir_edition_locator_candidate": "pp. 4738-4785"
+    },
+    {
+      "research_id": "Hadith_Bank:17",
+      "reference_id": "H015",
+      "event_id": "E025",
+      "event_title": "Treaty of Hudaybiyyah — Pledge of Ridwan",
+      "quran_refs": [
+        "48:18"
+      ],
+      "narrator_as_recorded": "Jabir bin Abdullah (RA) via Muslim; Hafsa bint Umar — referenced by Al-Bukhari and Muslim; Umar ibn Al-Khattab (RA)",
+      "source_collections_candidate": "Sahih Muslim; Sahih Al-Bukhari; Imam Ahmad",
+      "grade_as_recorded_requires_review": "Sahih",
+      "ibn_kathir_edition_locator_candidate": "pp. 4752-4760"
+    },
+    {
+      "research_id": "Hadith_Bank:18",
+      "reference_id": "H016",
+      "event_id": "E028",
+      "event_title": "Conquest of Makkah",
+      "quran_refs": [
+        "110:1-3"
+      ],
+      "narrator_as_recorded": "Al-Bara' bin Azib (RA) via Al-Bukhari; Imam Ahmad via Abdullah ibn Mughaffal (RA)",
+      "source_collections_candidate": "Sahih Al-Bukhari; Sahih Muslim; Imam Ahmad; At-Tirmidhi; An-Nasa'i",
+      "grade_as_recorded_requires_review": "Sahih — recorded in the Two Sahihs and by all major collectors",
+      "ibn_kathir_edition_locator_candidate": "pp. 4738-4745; pp. 5674-5677"
+    },
+    {
+      "research_id": "Hadith_Bank:19",
+      "reference_id": "H017",
+      "event_id": "E029",
+      "event_title": "Expedition of Tabuk and the three who stayed behind",
+      "quran_refs": [
+        "9:117-118"
+      ],
+      "narrator_as_recorded": "Ka'b ibn Malik (RA) — long hadith recorded in the Two Sahihs; referenced extensively by Ibn Kathir",
+      "source_collections_candidate": "Sahih Al-Bukhari; Sahih Muslim; Imam Ahmad (full long narration)",
+      "grade_as_recorded_requires_review": "Sahih — in the Two Sahihs; Ibn Kathir: one of the longest individual hadith accounts in the Seerah",
+      "ibn_kathir_edition_locator_candidate": "pp. 2150-2168"
+    },
+    {
+      "research_id": "Hadith_Bank:20",
+      "reference_id": "H018",
+      "event_id": "E030",
+      "event_title": "Farewell Pilgrimage, final illness, and passing",
+      "quran_refs": [
+        "5:3",
+        "110:1-3",
+        "39:30"
+      ],
+      "narrator_as_recorded": "Umar ibn Al-Khattab (RA) via Al-Bukhari; Ibn Abbas (RA); Aishah (RA) via multiple collections",
+      "source_collections_candidate": "Sahih Al-Bukhari (Kitab Al-Tafsir, Al-Ma'idah); Imam Ahmad; recorded also in At-Tirmidhi",
+      "grade_as_recorded_requires_review": "Sahih — Al-Bukhari recorded Ibn Abbas's interpretation of An-Nasr as signalling the Prophet's ﷺ approaching death",
+      "ibn_kathir_edition_locator_candidate": "pp. 184-192; pp. 5674-5677"
+    },
+    {
+      "research_id": "Hadith_Bank:21",
+      "reference_id": "H019",
+      "event_id": "E014",
+      "event_title": "Deaths of Abu Talib and Khadijah RA — Year of Sorrow",
+      "quran_refs": [],
+      "narrator_as_recorded": "Jundub (RA) via Al-Bukhari; Muslim; At-Tirmidhi; An-Nasa'i; Ibn Abi Hatim; Ibn Jarir (multiple simultaneous citations)",
+      "source_collections_candidate": "Sahih Al-Bukhari; Sahih Muslim; At-Tirmidhi; An-Nasa'i; Ibn Abi Hatim; Ibn Jarir — Ibn Kathir: 'All recorded this hadith'",
+      "grade_as_recorded_requires_review": "Sahih — six major hadith collections",
+      "ibn_kathir_edition_locator_candidate": "pp. 5599-5608"
+    },
+    {
+      "research_id": "Hadith_Bank:22",
+      "reference_id": "H020",
+      "event_id": "E011",
+      "event_title": "First migration to Abyssinia",
+      "quran_refs": [],
+      "narrator_as_recorded": "Ibn Ishaq (citing the Seerah chain) — referenced by Ibn Kathir in his Tafsir of Surah Maryam; also narrations in Musnad Ahmad",
+      "source_collections_candidate": "Ibn Ishaq (Seerah chain); Musnad Ahmad; referenced by Ibn Kathir in Maryam Tafsir",
+      "grade_as_recorded_requires_review": "Hasan — Ibn Kathir references this as a well-known account; verify exact chain before scripting",
+      "ibn_kathir_edition_locator_candidate": "pp. 2913-2940"
+    },
+    {
+      "research_id": "Hadith_Bank:23",
+      "reference_id": "H021",
+      "event_id": "E020",
+      "event_title": "Change of Qiblah — Jerusalem to Makkah",
+      "quran_refs": [
+        "2:142-150"
+      ],
+      "narrator_as_recorded": "Al-Bara' ibn Azib (RA) — recorded by Al-Bukhari and Muslim; Ibn Abbas (RA) via Ibn Jarir",
+      "source_collections_candidate": "Sahih Al-Bukhari; Sahih Muslim; Ibn Jarir",
+      "grade_as_recorded_requires_review": "Sahih — in the Two Sahihs",
+      "ibn_kathir_edition_locator_candidate": "pp. 380-393"
+    },
+    {
+      "research_id": "Hadith_Bank:24",
+      "reference_id": "H022",
+      "event_id": "E019",
+      "event_title": "Building the new society and mosque",
+      "quran_refs": [
+        "2:177",
+        "49:10"
+      ],
+      "narrator_as_recorded": "Ibn Abbas (RA) via Ali bin Abi Talhah (Al-Bukhari's chain); also narrations in Ahmad",
+      "source_collections_candidate": "Al-Bukhari (via Ali bin Abi Talhah from Ibn Abbas); also Imam Ahmad",
+      "grade_as_recorded_requires_review": "Sahih chain (Ali bin Abi Talhah from Ibn Abbas is a well-known reliable chain in tafsir)",
+      "ibn_kathir_edition_locator_candidate": "pp. 370-380"
+    },
+    {
+      "research_id": "Hadith_Bank:25",
+      "reference_id": "H023",
+      "event_id": "E025",
+      "event_title": "Treaty of Hudaybiyyah — glad tidings",
+      "quran_refs": [
+        "48:18-21"
+      ],
+      "narrator_as_recorded": "Imam Ahmad from Jabir bin Abdullah (RA); also Muslim",
+      "source_collections_candidate": "Imam Ahmad; Sahih Muslim; Sahih Al-Bukhari (Sa'id bin Al-Musayyib narration)",
+      "grade_as_recorded_requires_review": "Sahih",
+      "ibn_kathir_edition_locator_candidate": "pp. 4755-4762"
+    },
+    {
+      "research_id": "Hadith_Bank:27",
+      "reference_id": "IMPORTANT: All hadith summaries above are paraphrased from Ibn Kathir's Tafsir (10 volumes, English PDF). They are extracted from specific PDF pages cited in column I. For direct quotation in publications, consult the original Arabic sources and obtain qualified scholarly review. Grading column reflects Ibn Kathir's own citations (e.g. 'Sahih', 'Hasan Sahih', 'Hasan') or notes where verification is needed. Green = Sahih/Hasan Sahih | Yellow = Hasan | Red = Needs verification."
+    }
+  ]
+}

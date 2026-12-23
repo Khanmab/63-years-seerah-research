@@ -1,0 +1,124 @@
+{
+  "status": "DRAFT RESEARCH INDEX — source verification and scholarly review required; not publication clearance",
+  "records": [
+    {
+      "research_id": "Shama'il — Human Portrait:3",
+      "category": "Physical Appearance",
+      "topic": "Overall impression",
+      "source_candidate": "Ali ibn Abi Talib RA — multiple chains; Umm Ma'bad al-Khuza'iyya (most detailed outsider description)",
+      "grade_as_recorded_requires_review": "Sahih / Hasan"
+    },
+    {
+      "research_id": "Shama'il — Human Portrait:4",
+      "category": "Physical Appearance",
+      "topic": "Height & build",
+      "source_candidate": "Ali RA; Anas ibn Malik RA; Al-Bara' ibn Azib RA",
+      "grade_as_recorded_requires_review": "Sahih (Bukhari, Muslim, Tirmidhi Shama'il)"
+    },
+    {
+      "research_id": "Shama'il — Human Portrait:5",
+      "category": "Physical Appearance",
+      "topic": "Face",
+      "source_candidate": "Al-Bara' ibn Azib RA (Bukhari); Jabir ibn Abdullah RA; Anas RA",
+      "grade_as_recorded_requires_review": "Sahih (Bukhari, Muslim)"
+    },
+    {
+      "research_id": "Shama'il — Human Portrait:6",
+      "category": "Physical Appearance",
+      "topic": "Eyes",
+      "source_candidate": "Anas ibn Malik RA; Umm Ma'bad RA; multiple narrators in Tirmidhi Shama'il",
+      "grade_as_recorded_requires_review": "Sahih / Hasan"
+    },
+    {
+      "research_id": "Shama'il — Human Portrait:7",
+      "category": "Physical Appearance",
+      "topic": "Hair",
+      "source_candidate": "Anas RA; Aishah RA; Ali RA (Tirmidhi Shama'il)",
+      "grade_as_recorded_requires_review": "Sahih"
+    },
+    {
+      "research_id": "Shama'il — Human Portrait:8",
+      "category": "Physical Appearance",
+      "topic": "Hands",
+      "source_candidate": "Jabir ibn Abdullah RA; Anas RA; multiple in Shama'il",
+      "grade_as_recorded_requires_review": "Sahih / Hasan"
+    },
+    {
+      "research_id": "Shama'il — Human Portrait:9",
+      "category": "Physical Appearance",
+      "topic": "Walk & bearing",
+      "source_candidate": "Ali RA; Abu Hurayrah RA; Aishah RA",
+      "grade_as_recorded_requires_review": "Sahih (Tirmidhi Shama'il)"
+    },
+    {
+      "research_id": "Shama'il — Human Portrait:10",
+      "category": "Physical Appearance",
+      "topic": "Voice",
+      "source_candidate": "Aishah RA; Ibn Masud RA; multiple narrators",
+      "grade_as_recorded_requires_review": "Sahih"
+    },
+    {
+      "research_id": "Shama'il — Human Portrait:11",
+      "category": "Personality",
+      "topic": "Sense of humour",
+      "source_candidate": "Anas RA (Zahir story — Ahmad, Tirmidhi); Aishah RA; multiple companions in Shama'il",
+      "grade_as_recorded_requires_review": "Hasan / Sahih"
+    },
+    {
+      "research_id": "Shama'il — Human Portrait:12",
+      "category": "Personality",
+      "topic": "With children",
+      "source_candidate": "Aishah RA (Bukhari — the race); Abdullah ibn Masud RA; multiple Shama'il narrations",
+      "grade_as_recorded_requires_review": "Sahih (Bukhari for several)"
+    },
+    {
+      "research_id": "Shama'il — Human Portrait:13",
+      "category": "Personality",
+      "topic": "With animals",
+      "source_candidate": "Anas RA (the camel — Abu Dawud); Aishah RA (the cat — various); multiple hadith",
+      "grade_as_recorded_requires_review": "Sahih / Hasan"
+    },
+    {
+      "research_id": "Shama'il — Human Portrait:14",
+      "category": "Personality",
+      "topic": "With servants & the poor",
+      "source_candidate": "Anas ibn Malik RA (Bukhari, Muslim — the 10-year service account); Aishah RA",
+      "grade_as_recorded_requires_review": "Sahih (Bukhari)"
+    },
+    {
+      "research_id": "Shama'il — Human Portrait:15",
+      "category": "Personality",
+      "topic": "Anger & forgiveness",
+      "source_candidate": "Aishah RA (Bukhari, Muslim — he never struck anyone); multiple companions",
+      "grade_as_recorded_requires_review": "Sahih (Bukhari, Muslim)"
+    },
+    {
+      "research_id": "Shama'il — Human Portrait:16",
+      "category": "Daily Life",
+      "topic": "Sleep",
+      "source_candidate": "Umar ibn Al-Khattab RA (Bukhari — the mat); Aishah RA; Mughira ibn Shu'ba RA",
+      "grade_as_recorded_requires_review": "Sahih (Bukhari, Muslim)"
+    },
+    {
+      "research_id": "Shama'il — Human Portrait:17",
+      "category": "Daily Life",
+      "topic": "Food & drink",
+      "source_candidate": "Aishah RA; Anas RA; Abu Hurayrah RA — multiple hadith in Bukhari and Muslim",
+      "grade_as_recorded_requires_review": "Sahih (Bukhari, Muslim)"
+    },
+    {
+      "research_id": "Shama'il — Human Portrait:18",
+      "category": "Daily Life",
+      "topic": "Dress",
+      "source_candidate": "Anas RA; Ali RA; Aishah RA — multiple narrators in Shama'il and Bukhari",
+      "grade_as_recorded_requires_review": "Sahih"
+    },
+    {
+      "research_id": "Shama'il — Human Portrait:19",
+      "category": "Daily Life",
+      "topic": "Personal hygiene",
+      "source_candidate": "Aishah RA; Anas RA; Abu Hurayrah RA — hadith in Bukhari, Muslim, Nasai",
+      "grade_as_recorded_requires_review": "Sahih (Bukhari, Muslim, Nasai)"
+    }
+  ]
+}

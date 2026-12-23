@@ -1,0 +1,2123 @@
+{
+  "status": "DRAFT RESEARCH INDEX — source verification and scholarly review required; not publication clearance",
+  "records": [
+    {
+      "mushaf_number": 96,
+      "inherited_revelation_index": 1,
+      "surah": "Al-Alaq",
+      "arabic_name": "العلق",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "First Revelation",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "610 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 19,
+      "theme_as_recorded": "Read in the name of your Lord — knowledge, creation, human arrogance",
+      "key_ayah_refs": [
+        "96:1"
+      ],
+      "possible_seerah_connection": "First Revelation (Event #9)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/96"
+    },
+    {
+      "mushaf_number": 68,
+      "inherited_revelation_index": 2,
+      "surah": "Al-Qalam",
+      "arabic_name": "القلم",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Early Makkah — Character",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "610 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 52,
+      "theme_as_recorded": "The pen; defence of the Prophet's character; warning to the arrogant",
+      "key_ayah_refs": [
+        "68:4"
+      ],
+      "possible_seerah_connection": "Character of the Prophet (Event #36)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/68"
+    },
+    {
+      "mushaf_number": 73,
+      "inherited_revelation_index": 3,
+      "surah": "Al-Muzzammil",
+      "arabic_name": "المزمل",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Early Makkah — Preparation",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "610 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 20,
+      "theme_as_recorded": "Night prayer; bearing a heavy word; patience with enemies",
+      "key_ayah_refs": [
+        "73:5"
+      ],
+      "possible_seerah_connection": "Three Years of Secret Call (Event #11)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/73"
+    },
+    {
+      "mushaf_number": 74,
+      "inherited_revelation_index": 4,
+      "surah": "Al-Muddaththir",
+      "arabic_name": "المدثر",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Active Mission Begins",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "610 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 56,
+      "theme_as_recorded": "Arise and warn; purify; magnify your Lord; patience",
+      "key_ayah_refs": [
+        "74:1-2"
+      ],
+      "possible_seerah_connection": "Open Preaching Begins (Event #12)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/74"
+    },
+    {
+      "mushaf_number": 1,
+      "inherited_revelation_index": 5,
+      "surah": "Al-Fatihah",
+      "arabic_name": "الفاتحة",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Opening — Complete Guide",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "610 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 7,
+      "theme_as_recorded": "Praise; the straight path; guidance; difference between the blessed and misled",
+      "key_ayah_refs": [
+        "1:6"
+      ],
+      "possible_seerah_connection": "Establishment of Prayer",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/1"
+    },
+    {
+      "mushaf_number": 111,
+      "inherited_revelation_index": 6,
+      "surah": "Al-Masad",
+      "arabic_name": "المسد",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Early Opposition",
+      "age_as_recorded": 43,
+      "ce_as_recorded": "613 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 5,
+      "theme_as_recorded": "Punishment of Abu Lahab and his wife for opposing the Prophet",
+      "key_ayah_refs": [
+        "111:1"
+      ],
+      "possible_seerah_connection": "Mount Safa Declaration (Event #12)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/111"
+    },
+    {
+      "mushaf_number": 81,
+      "inherited_revelation_index": 7,
+      "surah": "At-Takwir",
+      "arabic_name": "التكوير",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Eschatology and Soul",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.612 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 29,
+      "theme_as_recorded": "Day of Judgement — stars folding, oceans overflowing, souls matched with deeds",
+      "key_ayah_refs": [
+        "81:14"
+      ],
+      "possible_seerah_connection": "Persecution Period",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/81"
+    },
+    {
+      "mushaf_number": 87,
+      "inherited_revelation_index": 8,
+      "surah": "Al-Ala",
+      "arabic_name": "الأعلى",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Glorify and Remember",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.612 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 19,
+      "theme_as_recorded": "Glorify Allah; purify yourself; remember; fire is the end of disbelief",
+      "key_ayah_refs": [
+        "87:14-15"
+      ],
+      "possible_seerah_connection": "Early Revelation Period",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/87"
+    },
+    {
+      "mushaf_number": 88,
+      "inherited_revelation_index": 9,
+      "surah": "Al-Ghashiyah",
+      "arabic_name": "الغاشية",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Overwhelming Day / Reflection",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.612 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 26,
+      "theme_as_recorded": "Day of Judgment — two groups in torment and bliss; reflect on creation",
+      "key_ayah_refs": [
+        "88:17"
+      ],
+      "possible_seerah_connection": "Early Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/88"
+    },
+    {
+      "mushaf_number": 89,
+      "inherited_revelation_index": 10,
+      "surah": "Al-Fajr",
+      "arabic_name": "الفجر",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Dawn / Ancient Nations",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.613 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 30,
+      "theme_as_recorded": "By the dawn; examples of nations destroyed for arrogance; the satisfied soul",
+      "key_ayah_refs": [
+        "89:27-28"
+      ],
+      "possible_seerah_connection": "Persecution Period",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/89"
+    },
+    {
+      "mushaf_number": 93,
+      "inherited_revelation_index": 11,
+      "surah": "Ad-Duha",
+      "arabic_name": "الضحى",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Divine Comfort After Silence",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.613 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 11,
+      "theme_as_recorded": "Your Lord has not abandoned you; comfort after the pause in revelation; your orphan past",
+      "key_ayah_refs": [
+        "93:3-6"
+      ],
+      "possible_seerah_connection": "Death of Mother; Year of Grief",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/93"
+    },
+    {
+      "mushaf_number": 94,
+      "inherited_revelation_index": 12,
+      "surah": "Al-Inshirah",
+      "arabic_name": "الشرح",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Opening of the Chest",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.613 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 8,
+      "theme_as_recorded": "Allah expanded your chest; removed your burden; with hardship comes ease — twice",
+      "key_ayah_refs": [
+        "94:5-6"
+      ],
+      "possible_seerah_connection": "Boycott; Year of Grief",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/94"
+    },
+    {
+      "mushaf_number": 103,
+      "inherited_revelation_index": 13,
+      "surah": "Al-Asr",
+      "arabic_name": "العصر",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Time / The Four Qualities",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.613 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 3,
+      "theme_as_recorded": "By time — all mankind is in loss except those who believe, do good, enjoin truth, be patient",
+      "key_ayah_refs": [
+        "103:1-3"
+      ],
+      "possible_seerah_connection": "Early Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/103"
+    },
+    {
+      "mushaf_number": 100,
+      "inherited_revelation_index": 14,
+      "surah": "Al-Adiyat",
+      "arabic_name": "العاديات",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Human Ingratitude",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.613 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 11,
+      "theme_as_recorded": "The running horses at dawn; human ingratitude; buried treasures exposed on Judgment Day",
+      "key_ayah_refs": [
+        "100:6"
+      ],
+      "possible_seerah_connection": "Early Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/100"
+    },
+    {
+      "mushaf_number": 108,
+      "inherited_revelation_index": 15,
+      "surah": "Al-Kawthar",
+      "arabic_name": "الكوثر",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Abundance / Cutting Off",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.614 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 3,
+      "theme_as_recorded": "We have given you abundant good; pray and sacrifice; your enemy is cut off",
+      "key_ayah_refs": [
+        "108:3"
+      ],
+      "possible_seerah_connection": "Death of sons; persecutions",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/108"
+    },
+    {
+      "mushaf_number": 107,
+      "inherited_revelation_index": 16,
+      "surah": "Al-Ma'un",
+      "arabic_name": "الماعون",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "True Religion — Charity and Prayer",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.614 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 7,
+      "theme_as_recorded": "Those who deny the Deen; neglect orphans; are heedless in prayer; withhold small kindnesses",
+      "key_ayah_refs": [
+        "107:1-2"
+      ],
+      "possible_seerah_connection": "Early Makkah Social Conditions",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/107"
+    },
+    {
+      "mushaf_number": 109,
+      "inherited_revelation_index": 17,
+      "surah": "Al-Kafirun",
+      "arabic_name": "الكافرون",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Complete Separation from Polytheism",
+      "age_as_recorded": 43,
+      "ce_as_recorded": "c.615 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 6,
+      "theme_as_recorded": "I do not worship what you worship; you have your religion and I have mine",
+      "key_ayah_refs": [
+        "109:6"
+      ],
+      "possible_seerah_connection": "Quraysh Compromise Attempts",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/109"
+    },
+    {
+      "mushaf_number": 112,
+      "inherited_revelation_index": 18,
+      "surah": "Al-Ikhlas",
+      "arabic_name": "الإخلاص",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Pure Monotheism",
+      "age_as_recorded": 43,
+      "ce_as_recorded": "c.615 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 4,
+      "theme_as_recorded": "Say: He is Allah, One; the Eternal Refuge; He neither begets nor was born; none is equal to Him",
+      "key_ayah_refs": [
+        "112:1"
+      ],
+      "possible_seerah_connection": "Quraysh Theological Challenges",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/112"
+    },
+    {
+      "mushaf_number": 53,
+      "inherited_revelation_index": 19,
+      "surah": "An-Najm",
+      "arabic_name": "النجم",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Vision — Divine Revelation Confirmed",
+      "age_as_recorded": 43,
+      "ce_as_recorded": "c.615 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 62,
+      "theme_as_recorded": "The Night Journey vision; revelation not from desire; stories of earlier prophets",
+      "key_ayah_refs": [
+        "53:3-4"
+      ],
+      "possible_seerah_connection": "Night Journey (Event #21)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/53"
+    },
+    {
+      "mushaf_number": 17,
+      "inherited_revelation_index": 20,
+      "surah": "Al-Isra",
+      "arabic_name": "الإسراء",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Night Journey — Children of Israel",
+      "age_as_recorded": 51,
+      "ce_as_recorded": "621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 111,
+      "theme_as_recorded": "Night Journey from Makkah to Jerusalem; Children of Israel; ethics and values",
+      "key_ayah_refs": [
+        "17:1"
+      ],
+      "possible_seerah_connection": "Night Journey (Event #21)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/17"
+    },
+    {
+      "mushaf_number": 18,
+      "inherited_revelation_index": 21,
+      "surah": "Al-Kahf",
+      "arabic_name": "الكهف",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Four Stories — Trials of Faith, Wealth, Knowledge, Power",
+      "age_as_recorded": 51,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 110,
+      "theme_as_recorded": "People of the Cave; the man with two gardens; Moses and Khidr; Dhul-Qarnayn",
+      "key_ayah_refs": [
+        "18:10"
+      ],
+      "possible_seerah_connection": "Quraysh Theological Challenges",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/18"
+    },
+    {
+      "mushaf_number": 20,
+      "inherited_revelation_index": 22,
+      "surah": "Ta-Ha",
+      "arabic_name": "طه",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Moses; Reassurance to the Prophet",
+      "age_as_recorded": 43,
+      "ce_as_recorded": "c.615 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 135,
+      "theme_as_recorded": "Moses and the burning bush; Pharaoh's confrontation; reassurance to the Prophet",
+      "key_ayah_refs": [
+        "20:1-2"
+      ],
+      "possible_seerah_connection": "Conversion of Umar RA (Event #16)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/20"
+    },
+    {
+      "mushaf_number": 36,
+      "inherited_revelation_index": 23,
+      "surah": "Ya-Sin",
+      "arabic_name": "يس",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Heart of the Quran — Resurrection and Divine Power",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.622 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 83,
+      "theme_as_recorded": "Proof of resurrection; the three messengers sent to a city; divine signs in creation",
+      "key_ayah_refs": [
+        "36:9"
+      ],
+      "possible_seerah_connection": "The Hijra (Event #23)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/36"
+    },
+    {
+      "mushaf_number": 2,
+      "inherited_revelation_index": 24,
+      "surah": "Al-Baqarah",
+      "arabic_name": "البقرة",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "Foundation of the Islamic State",
+      "age_as_recorded": 53,
+      "ce_as_recorded": "622-623 CE",
+      "ah_as_recorded": "1-2 AH",
+      "ayah_count_as_recorded": 286,
+      "theme_as_recorded": "Legislation; the story of the cow; Israelites; Qibla change; fasting; Hajj basics",
+      "key_ayah_refs": [
+        "2:255"
+      ],
+      "possible_seerah_connection": "Madinah Community Building (Events #24-27)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/2"
+    },
+    {
+      "mushaf_number": 8,
+      "inherited_revelation_index": 25,
+      "surah": "Al-Anfal",
+      "arabic_name": "الأنفال",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "Battle of Badr — Spoils, Obedience, Victory",
+      "age_as_recorded": 55,
+      "ce_as_recorded": "624 CE",
+      "ah_as_recorded": "2 AH",
+      "ayah_count_as_recorded": 75,
+      "theme_as_recorded": "Spoils of war; obedience in battle; divine support at Badr; ethics of warfare",
+      "key_ayah_refs": [
+        "8:9"
+      ],
+      "possible_seerah_connection": "Battle of Badr (Event #28)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/8"
+    },
+    {
+      "mushaf_number": 3,
+      "inherited_revelation_index": 26,
+      "surah": "Al-Imran",
+      "arabic_name": "آل عمران",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "Uhud and the People of the Book",
+      "age_as_recorded": 56,
+      "ce_as_recorded": "625 CE",
+      "ah_as_recorded": "3 AH",
+      "ayah_count_as_recorded": 200,
+      "theme_as_recorded": "Battle of Uhud; People of the Book; Jesus and Mary; steadfastness and unity",
+      "key_ayah_refs": [
+        "3:200"
+      ],
+      "possible_seerah_connection": "Battle of Uhud (Event #29)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/3"
+    },
+    {
+      "mushaf_number": 33,
+      "inherited_revelation_index": 27,
+      "surah": "Al-Ahzab",
+      "arabic_name": "الأحزاب",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "Battle of the Trench — Social Reforms",
+      "age_as_recorded": 57,
+      "ce_as_recorded": "627 CE",
+      "ah_as_recorded": "5 AH",
+      "ayah_count_as_recorded": 73,
+      "theme_as_recorded": "Battle of the Trench; the Prophet as role model; marriage regulations; social reforms",
+      "key_ayah_refs": [
+        "33:21"
+      ],
+      "possible_seerah_connection": "Battle of the Trench (Event #30)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/33"
+    },
+    {
+      "mushaf_number": 48,
+      "inherited_revelation_index": 28,
+      "surah": "Al-Fath",
+      "arabic_name": "الفتح",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "Treaty of Hudaybiyah — The Clear Victory",
+      "age_as_recorded": 58,
+      "ce_as_recorded": "628 CE",
+      "ah_as_recorded": "6 AH",
+      "ayah_count_as_recorded": 29,
+      "theme_as_recorded": "The manifest victory; the tree pledge; the believers' qualities; future conquest promised",
+      "key_ayah_refs": [
+        "48:1"
+      ],
+      "possible_seerah_connection": "Treaty of Hudaybiyah (Event #31)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/48"
+    },
+    {
+      "mushaf_number": 5,
+      "inherited_revelation_index": 29,
+      "surah": "Al-Ma'idah",
+      "arabic_name": "المائدة",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "Completion of Religion",
+      "age_as_recorded": 63,
+      "ce_as_recorded": "632 CE",
+      "ah_as_recorded": "10 AH",
+      "ayah_count_as_recorded": 120,
+      "theme_as_recorded": "Perfection of the religion; food laws; People of the Book; Jesus; justice",
+      "key_ayah_refs": [
+        "5:3"
+      ],
+      "possible_seerah_connection": "Farewell Pilgrimage (Event #34)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/5"
+    },
+    {
+      "mushaf_number": 9,
+      "inherited_revelation_index": 30,
+      "surah": "At-Tawbah",
+      "arabic_name": "التوبة",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "Final Reckoning with Hypocrisy and Treaty-Breakers",
+      "age_as_recorded": 63,
+      "ce_as_recorded": "631 CE",
+      "ah_as_recorded": "9 AH",
+      "ayah_count_as_recorded": 129,
+      "theme_as_recorded": "Ultimatum to polytheists; hypocrisy exposed; Tabuk expedition; repentance",
+      "key_ayah_refs": [
+        "9:40"
+      ],
+      "possible_seerah_connection": "Battle of Tabuk; Hijra (Event #23)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/9"
+    },
+    {
+      "mushaf_number": 110,
+      "inherited_revelation_index": 31,
+      "surah": "An-Nasr",
+      "arabic_name": "النصر",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "Completion — The Signal of Departure",
+      "age_as_recorded": 63,
+      "ce_as_recorded": "632 CE",
+      "ah_as_recorded": "10 AH",
+      "ayah_count_as_recorded": 3,
+      "theme_as_recorded": "When comes Allah's victory; people entering Islam in multitudes; glorify and seek forgiveness",
+      "key_ayah_refs": [
+        "110:2"
+      ],
+      "possible_seerah_connection": "Conquest of Makkah (Event #33)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/110"
+    },
+    {
+      "mushaf_number": 113,
+      "inherited_revelation_index": 32,
+      "surah": "Al-Falaq",
+      "arabic_name": "الفلق",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Seeking Refuge from External Harm",
+      "age_as_recorded": 50,
+      "ce_as_recorded": "c.620 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 5,
+      "theme_as_recorded": "Seek refuge from the evil of creation, darkness, envy, and magic",
+      "key_ayah_refs": [
+        "113:1"
+      ],
+      "possible_seerah_connection": "Year of Grief Spiritual Trials",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/113"
+    },
+    {
+      "mushaf_number": 114,
+      "inherited_revelation_index": 33,
+      "surah": "An-Nas",
+      "arabic_name": "الناس",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Seeking Refuge from Internal Doubt",
+      "age_as_recorded": 50,
+      "ce_as_recorded": "c.620 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 6,
+      "theme_as_recorded": "Seek refuge from the whisperer who whispers in the hearts of mankind and jinn",
+      "key_ayah_refs": [
+        "114:4"
+      ],
+      "possible_seerah_connection": "Year of Grief Spiritual Trials",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/114"
+    },
+    {
+      "mushaf_number": 91,
+      "inherited_revelation_index": 34,
+      "surah": "Ash-Shams",
+      "arabic_name": "الشمس",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Soul — Purify or Corrupt",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.612 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 15,
+      "theme_as_recorded": "By the sun; the soul and its purification; the story of Thamud and the she-camel",
+      "key_ayah_refs": [
+        "91:9-10"
+      ],
+      "possible_seerah_connection": "Early Makkah Formation",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/91"
+    },
+    {
+      "mushaf_number": 85,
+      "inherited_revelation_index": 35,
+      "surah": "Al-Buruj",
+      "arabic_name": "البروج",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Trench of Believers — Persecution",
+      "age_as_recorded": 44,
+      "ce_as_recorded": "614 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 22,
+      "theme_as_recorded": "The People of the Trench who were burned for their faith; Allah's lordship over all",
+      "key_ayah_refs": [
+        "85:10"
+      ],
+      "possible_seerah_connection": "Persecution of Early Muslims (Event #13)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/85"
+    },
+    {
+      "mushaf_number": 95,
+      "inherited_revelation_index": 36,
+      "surah": "At-Tin",
+      "arabic_name": "التين",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Best of Creation / The Lowest",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.613 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 8,
+      "theme_as_recorded": "By the fig and olive; We created man in the best form; then reduced to the lowest",
+      "key_ayah_refs": [
+        "95:4-5"
+      ],
+      "possible_seerah_connection": "Early Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/95"
+    },
+    {
+      "mushaf_number": 106,
+      "inherited_revelation_index": 37,
+      "surah": "Quraysh",
+      "arabic_name": "قريش",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Quraysh and the Ka'bah's Blessings",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.613 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 4,
+      "theme_as_recorded": "The blessing of Quraysh's trade journeys; they should worship the Lord of the House",
+      "key_ayah_refs": [
+        "106:3"
+      ],
+      "possible_seerah_connection": "Early Makkah — Quraysh Background",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/106"
+    },
+    {
+      "mushaf_number": 101,
+      "inherited_revelation_index": 38,
+      "surah": "Al-Qari'ah",
+      "arabic_name": "القارعة",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Striking Calamity — Judgment Day",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.613 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 11,
+      "theme_as_recorded": "The striking calamity; the weighing of deeds; the blazing fire for the light-scaled",
+      "key_ayah_refs": [
+        "101:6-7"
+      ],
+      "possible_seerah_connection": "Early Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/101"
+    },
+    {
+      "mushaf_number": 75,
+      "inherited_revelation_index": 39,
+      "surah": "Al-Qiyamah",
+      "arabic_name": "القيامة",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Resurrection — Self-Witness",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.613 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 40,
+      "theme_as_recorded": "Allah swears by resurrection; the human self knows its sins; the dying soul",
+      "key_ayah_refs": [
+        "75:14-15"
+      ],
+      "possible_seerah_connection": "Early Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/75"
+    },
+    {
+      "mushaf_number": 104,
+      "inherited_revelation_index": 40,
+      "surah": "Al-Humazah",
+      "arabic_name": "الهمزة",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Backbiter and the Love of Wealth",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.614 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 9,
+      "theme_as_recorded": "Woe to every backbiter; wealth counted obsessively; the Crusher; the fire that reaches hearts",
+      "key_ayah_refs": [
+        "104:1"
+      ],
+      "possible_seerah_connection": "Early Makkah Social Corruption",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/104"
+    },
+    {
+      "mushaf_number": 77,
+      "inherited_revelation_index": 41,
+      "surah": "Al-Mursalat",
+      "arabic_name": "المرسلات",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Winds / Day of Decision",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.614 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 50,
+      "theme_as_recorded": "By the winds sent forth; the Day of Decision is fixed; woe to the deniers",
+      "key_ayah_refs": [
+        "77:15"
+      ],
+      "possible_seerah_connection": "Early Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/77"
+    },
+    {
+      "mushaf_number": 78,
+      "inherited_revelation_index": 42,
+      "surah": "An-Naba",
+      "arabic_name": "النبأ",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Great News — Resurrection Confirmed",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.614 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 40,
+      "theme_as_recorded": "The great news of resurrection; signs in creation as proof; the Day of Sorting Out",
+      "key_ayah_refs": [
+        "78:1-2"
+      ],
+      "possible_seerah_connection": "Early Makkah Quraysh Debates",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/78"
+    },
+    {
+      "mushaf_number": 79,
+      "inherited_revelation_index": 43,
+      "surah": "An-Nazi'at",
+      "arabic_name": "النازعات",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Angels / Moses and Pharaoh",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.614 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 46,
+      "theme_as_recorded": "By the angels who take souls; Moses and Pharaoh; signs of resurrection in nature; the Hour",
+      "key_ayah_refs": [
+        "79:40-41"
+      ],
+      "possible_seerah_connection": "Early Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/79"
+    },
+    {
+      "mushaf_number": 82,
+      "inherited_revelation_index": 44,
+      "surah": "Al-Infitar",
+      "arabic_name": "الانفطار",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Cleaving — The Recording Angels",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.614 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 19,
+      "theme_as_recorded": "When the sky cleaves; the recording angels; every soul will know what it sent forward",
+      "key_ayah_refs": [
+        "82:10-11"
+      ],
+      "possible_seerah_connection": "Early Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/82"
+    },
+    {
+      "mushaf_number": 84,
+      "inherited_revelation_index": 45,
+      "surah": "Al-Inshiqaq",
+      "arabic_name": "الانشقاق",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Splitting — Every Soul Toiling",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.614 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 25,
+      "theme_as_recorded": "When the sky splits; stages of human creation; the right hand receives the book; joy vs. sorrow",
+      "key_ayah_refs": [
+        "84:6"
+      ],
+      "possible_seerah_connection": "Early Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/84"
+    },
+    {
+      "mushaf_number": 86,
+      "inherited_revelation_index": 46,
+      "surah": "At-Tariq",
+      "arabic_name": "الطارق",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Night Visitor — Every Soul is Guarded",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.614 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 17,
+      "theme_as_recorded": "By the heaven and the night visitor; every soul has a guardian; the Quran is a decisive word",
+      "key_ayah_refs": [
+        "86:4"
+      ],
+      "possible_seerah_connection": "Early Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/86"
+    },
+    {
+      "mushaf_number": 90,
+      "inherited_revelation_index": 47,
+      "surah": "Al-Balad",
+      "arabic_name": "البلد",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The City / The Two Paths",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.614 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 20,
+      "theme_as_recorded": "By this city; man created in hardship; the two paths — freeing a slave, feeding the orphan, or hellfire",
+      "key_ayah_refs": [
+        "90:10"
+      ],
+      "possible_seerah_connection": "Early Makkah Social Conditions",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/90"
+    },
+    {
+      "mushaf_number": 92,
+      "inherited_revelation_index": 48,
+      "surah": "Al-Layl",
+      "arabic_name": "الليل",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Night — Two Paths of Giving",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.614 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 21,
+      "theme_as_recorded": "By the night; the two types of people — the giver vs. the miser; Allah eases the way",
+      "key_ayah_refs": [
+        "92:5-7"
+      ],
+      "possible_seerah_connection": "Abu Bakr RA's Generosity",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/92"
+    },
+    {
+      "mushaf_number": 97,
+      "inherited_revelation_index": 49,
+      "surah": "Al-Qadr",
+      "arabic_name": "القدر",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Night of Decree — Better than 1,000 Months",
+      "age_as_recorded": 40,
+      "ce_as_recorded": "c.610 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 5,
+      "theme_as_recorded": "We revealed it in the Night of Decree; better than 1,000 months; angels descend; peace until dawn",
+      "key_ayah_refs": [
+        "97:3"
+      ],
+      "possible_seerah_connection": "First Revelation Night (Event #9)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/97"
+    },
+    {
+      "mushaf_number": 98,
+      "inherited_revelation_index": 50,
+      "surah": "Al-Bayyinah",
+      "arabic_name": "البينة",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "Clear Evidence — People of the Book",
+      "age_as_recorded": 53,
+      "ce_as_recorded": "622 CE",
+      "ah_as_recorded": "1 AH",
+      "ayah_count_as_recorded": 8,
+      "theme_as_recorded": "The People of the Book who denied despite clear evidence; the best of creation; Paradise",
+      "key_ayah_refs": [
+        "98:7"
+      ],
+      "possible_seerah_connection": "Madinah — Jewish Tribe Interactions",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/98"
+    },
+    {
+      "mushaf_number": 99,
+      "inherited_revelation_index": 51,
+      "surah": "Az-Zalzalah",
+      "arabic_name": "الزلزلة",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "The Earthquake — The Smallest Deeds",
+      "age_as_recorded": 53,
+      "ce_as_recorded": "622 CE",
+      "ah_as_recorded": "1 AH",
+      "ayah_count_as_recorded": 8,
+      "theme_as_recorded": "When the earth shakes; it reports its news; people come forth divided; smallest deeds count",
+      "key_ayah_refs": [
+        "99:7-8"
+      ],
+      "possible_seerah_connection": "Madinah Community Building",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/99"
+    },
+    {
+      "mushaf_number": 57,
+      "inherited_revelation_index": 52,
+      "surah": "Al-Hadid",
+      "arabic_name": "الحديد",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "Iron — Spend in the Path of Allah",
+      "age_as_recorded": 57,
+      "ce_as_recorded": "627 CE",
+      "ah_as_recorded": "5 AH",
+      "ayah_count_as_recorded": 29,
+      "theme_as_recorded": "Everything glorifies Allah; spending before the victory; iron and its uses; the light of believers",
+      "key_ayah_refs": [
+        "57:20"
+      ],
+      "possible_seerah_connection": "Pre-Hudaybiyah Period",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/57"
+    },
+    {
+      "mushaf_number": 13,
+      "inherited_revelation_index": 53,
+      "surah": "Ar-Ra'd",
+      "arabic_name": "الرعد",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "Thunder — Truth vs. Falsehood",
+      "age_as_recorded": 54,
+      "ce_as_recorded": "623 CE",
+      "ah_as_recorded": "1-2 AH",
+      "ayah_count_as_recorded": 43,
+      "theme_as_recorded": "Thunder glorifies Allah; truth and falsehood; those who fulfill Allah's covenant; the heart finds rest",
+      "key_ayah_refs": [
+        "13:28"
+      ],
+      "possible_seerah_connection": "Early Madinah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/13"
+    },
+    {
+      "mushaf_number": 55,
+      "inherited_revelation_index": 54,
+      "surah": "Ar-Rahman",
+      "arabic_name": "الرحمن",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "The Most Merciful — Creation and Bounties",
+      "age_as_recorded": 56,
+      "ce_as_recorded": "625 CE",
+      "ah_as_recorded": "3-4 AH",
+      "ayah_count_as_recorded": 78,
+      "theme_as_recorded": "The Most Merciful taught the Quran; the repeated refrain: which favours will you deny?",
+      "key_ayah_refs": [
+        "55:13"
+      ],
+      "possible_seerah_connection": "Madinah Spiritual Growth",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/55"
+    },
+    {
+      "mushaf_number": 56,
+      "inherited_revelation_index": 55,
+      "surah": "Al-Waqi'ah",
+      "arabic_name": "الواقعة",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Event — Three Categories of People",
+      "age_as_recorded": 43,
+      "ce_as_recorded": "c.615 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 96,
+      "theme_as_recorded": "The Inevitable Event; three groups: the Forerunners, Companions of the Right, Companions of the Left",
+      "key_ayah_refs": [
+        "56:10-11"
+      ],
+      "possible_seerah_connection": "Early Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/56"
+    },
+    {
+      "mushaf_number": 26,
+      "inherited_revelation_index": 56,
+      "surah": "Ash-Shu'ara",
+      "arabic_name": "الشعراء",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Poets — Stories of Prophets and Truth",
+      "age_as_recorded": 43,
+      "ce_as_recorded": "613 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 227,
+      "theme_as_recorded": "Moses and Pharaoh; Ibrahim; Noah; Hud; Salih; Lot; Shu'ayb; the Quran's true nature",
+      "key_ayah_refs": [
+        "26:214"
+      ],
+      "possible_seerah_connection": "Mount Safa Declaration (Event #12)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/26"
+    },
+    {
+      "mushaf_number": 27,
+      "inherited_revelation_index": 57,
+      "surah": "An-Naml",
+      "arabic_name": "النمل",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Ant — Solomon; Sheba; Signs of Allah",
+      "age_as_recorded": 44,
+      "ce_as_recorded": "c.614 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 93,
+      "theme_as_recorded": "Moses and the burning bush; Solomon and the ants; the Queen of Sheba; signs of Allah",
+      "key_ayah_refs": [
+        "27:88"
+      ],
+      "possible_seerah_connection": "Early Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/27"
+    },
+    {
+      "mushaf_number": 28,
+      "inherited_revelation_index": 58,
+      "surah": "Al-Qasas",
+      "arabic_name": "القصص",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Story — Moses Complete Narrative",
+      "age_as_recorded": 50,
+      "ce_as_recorded": "c.619 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 88,
+      "theme_as_recorded": "Moses from birth to prophethood — the complete story; parallels to the Prophet; guidance is Allah's",
+      "key_ayah_refs": [
+        "28:56"
+      ],
+      "possible_seerah_connection": "Death of Abu Talib (Event #19)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/28"
+    },
+    {
+      "mushaf_number": 10,
+      "inherited_revelation_index": 59,
+      "surah": "Yunus",
+      "arabic_name": "يونس",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Jonah — Patience and the Quran's Challenge",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.620 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 109,
+      "theme_as_recorded": "The Quran's challenge to produce a surah; Jonah's story; Noah; Pharaoh's late repentance rejected",
+      "key_ayah_refs": [
+        "10:57"
+      ],
+      "possible_seerah_connection": "Later Makkah Opposition",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/10"
+    },
+    {
+      "mushaf_number": 11,
+      "inherited_revelation_index": 60,
+      "surah": "Hud",
+      "arabic_name": "هود",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Prophets — Steadfastness Under Rejection",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.620 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 123,
+      "theme_as_recorded": "Noah; Hud; Salih; Ibrahim; Lot; Shu'ayb; Moses — all rejected; stand firm as commanded",
+      "key_ayah_refs": [
+        "11:112"
+      ],
+      "possible_seerah_connection": "Year of Grief Aftermath",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/11"
+    },
+    {
+      "mushaf_number": 12,
+      "inherited_revelation_index": 61,
+      "surah": "Yusuf",
+      "arabic_name": "يوسف",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Most Beautiful of Stories",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.620 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 111,
+      "theme_as_recorded": "Joseph complete story — betrayal, slavery, prison, triumph, forgiveness",
+      "key_ayah_refs": [
+        "12:87"
+      ],
+      "possible_seerah_connection": "Year of Grief (Events #18-20)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/12"
+    },
+    {
+      "mushaf_number": 15,
+      "inherited_revelation_index": 62,
+      "surah": "Al-Hijr",
+      "arabic_name": "الحجر",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Rocky Tract — Quran's Preservation Guaranteed",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 99,
+      "theme_as_recorded": "Allah guarantees the Quran's preservation; the story of Lot; Iblis's refusal; creation of man",
+      "key_ayah_refs": [
+        "15:9"
+      ],
+      "possible_seerah_connection": "Later Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/15"
+    },
+    {
+      "mushaf_number": 6,
+      "inherited_revelation_index": 63,
+      "surah": "Al-An'am",
+      "arabic_name": "الأنعام",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Cattle — Tawhid vs. Polytheism",
+      "age_as_recorded": 53,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 165,
+      "theme_as_recorded": "Arguments against polytheism; Ibrahim's search for God; the Quran as complete guidance",
+      "key_ayah_refs": [
+        "6:103"
+      ],
+      "possible_seerah_connection": "Final Makkah Period",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/6"
+    },
+    {
+      "mushaf_number": 37,
+      "inherited_revelation_index": 64,
+      "surah": "As-Saffat",
+      "arabic_name": "الصافات",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Those Ranged in Ranks — Prophets and Iblis",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 182,
+      "theme_as_recorded": "The angels in ranks; Ibrahim and his son; Jonah; the victory of messengers",
+      "key_ayah_refs": [
+        "37:171-173"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/37"
+    },
+    {
+      "mushaf_number": 38,
+      "inherited_revelation_index": 65,
+      "surah": "Sad",
+      "arabic_name": "ص",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Letter Sad — David; Solomon; Job; Power and Trial",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 88,
+      "theme_as_recorded": "David and the litigants; Solomon's trial; Job's patience; the creation of Adam; Iblis's oath",
+      "key_ayah_refs": [
+        "38:17"
+      ],
+      "possible_seerah_connection": "Late Makkah Opposition",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/38"
+    },
+    {
+      "mushaf_number": 7,
+      "inherited_revelation_index": 66,
+      "surah": "Al-A'raf",
+      "arabic_name": "الأعراف",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Heights — Adam to Moses",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 206,
+      "theme_as_recorded": "Adam and Iblis; the seven prophets; the Heights between Paradise and Hell; Moses and Pharaoh",
+      "key_ayah_refs": [
+        "7:172"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/7"
+    },
+    {
+      "mushaf_number": 72,
+      "inherited_revelation_index": 67,
+      "surah": "Al-Jinn",
+      "arabic_name": "الجن",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Jinn Who Heard the Quran",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 28,
+      "theme_as_recorded": "A group of jinn heard the Quran and believed; they went back to warn their people",
+      "key_ayah_refs": [
+        "72:1-2"
+      ],
+      "possible_seerah_connection": "Journey to Ta'if Period (Event #20)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/72"
+    },
+    {
+      "mushaf_number": 25,
+      "inherited_revelation_index": 68,
+      "surah": "Al-Furqan",
+      "arabic_name": "الفرقان",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Criterion — Truth from Falsehood",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 77,
+      "theme_as_recorded": "The Quran as the Criterion; accusations against the Prophet; stories of rejected nations",
+      "key_ayah_refs": [
+        "25:63"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/25"
+    },
+    {
+      "mushaf_number": 35,
+      "inherited_revelation_index": 69,
+      "surah": "Fatir",
+      "arabic_name": "فاطر",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Originator — The Variety of Humanity",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 45,
+      "theme_as_recorded": "Allah the Originator; the angels; the three categories of Muslims; those who deny are like the blind",
+      "key_ayah_refs": [
+        "35:32"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/35"
+    },
+    {
+      "mushaf_number": 19,
+      "inherited_revelation_index": 70,
+      "surah": "Maryam",
+      "arabic_name": "مريم",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Mary — Jesus; Yahya; Ibrahim; Idris",
+      "age_as_recorded": 50,
+      "ce_as_recorded": "c.619 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 98,
+      "theme_as_recorded": "Zechariah's prayer; John the Baptist; Mary and the birth of Jesus; Ibrahim and his father",
+      "key_ayah_refs": [
+        "19:21"
+      ],
+      "possible_seerah_connection": "Abyssinian Migration — Negus (Event #14)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/19"
+    },
+    {
+      "mushaf_number": 14,
+      "inherited_revelation_index": 71,
+      "surah": "Ibrahim",
+      "arabic_name": "إبراهيم",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Abraham — Gratitude, Guidance, and Prayer",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 52,
+      "theme_as_recorded": "Ibrahim's prayer for Makkah; the blessing of ungrateful peoples destroyed; prayer for children",
+      "key_ayah_refs": [
+        "14:7"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/14"
+    },
+    {
+      "mushaf_number": 21,
+      "inherited_revelation_index": 72,
+      "surah": "Al-Anbiya",
+      "arabic_name": "الأنبياء",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Prophets — One Community",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 112,
+      "theme_as_recorded": "All prophets were one community; seventeen prophets named; the world's end; righteous inherit the earth",
+      "key_ayah_refs": [
+        "21:105"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/21"
+    },
+    {
+      "mushaf_number": 23,
+      "inherited_revelation_index": 73,
+      "surah": "Al-Mu'minun",
+      "arabic_name": "المؤمنون",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Believers — Qualities of the Successful",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 118,
+      "theme_as_recorded": "The qualities of the successful believers; creation of man; the prophets; the Day of Judgment",
+      "key_ayah_refs": [
+        "23:1-2"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/23"
+    },
+    {
+      "mushaf_number": 32,
+      "inherited_revelation_index": 74,
+      "surah": "As-Sajdah",
+      "arabic_name": "السجدة",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Prostration — Creation and Resurrection",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 30,
+      "theme_as_recorded": "Allah created man from clay; resurrection; the believers' night prayers; the prostration",
+      "key_ayah_refs": [
+        "32:16"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/32"
+    },
+    {
+      "mushaf_number": 67,
+      "inherited_revelation_index": 75,
+      "surah": "Al-Mulk",
+      "arabic_name": "الملك",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Dominion — Protection from the Grave",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 30,
+      "theme_as_recorded": "Blessed is He in whose hand is the dominion; the seven heavens; the deniers in hellfire",
+      "key_ayah_refs": [
+        "67:2"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/67"
+    },
+    {
+      "mushaf_number": 69,
+      "inherited_revelation_index": 76,
+      "surah": "Al-Haqqah",
+      "arabic_name": "الحاقة",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Reality — Judgment Day and the Quran",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 52,
+      "theme_as_recorded": "The Inevitable Reality; Thamud and Ad destroyed; the Resurrection in vivid detail",
+      "key_ayah_refs": [
+        "69:44-46"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/69"
+    },
+    {
+      "mushaf_number": 70,
+      "inherited_revelation_index": 77,
+      "surah": "Al-Ma'arij",
+      "arabic_name": "المعارج",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Ascending Stairways — Impatience and Prayer",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 44,
+      "theme_as_recorded": "A questioner asked about the punishment; man's impatience; the prayers maintained",
+      "key_ayah_refs": [
+        "70:19-21"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/70"
+    },
+    {
+      "mushaf_number": 71,
+      "inherited_revelation_index": 78,
+      "surah": "Nuh",
+      "arabic_name": "نوح",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Noah — Centuries of Patience",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 28,
+      "theme_as_recorded": "Noah's 950 years of da'wah; the people's rejection; his prayer against them; the flood",
+      "key_ayah_refs": [
+        "71:5-6"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/71"
+    },
+    {
+      "mushaf_number": 76,
+      "inherited_revelation_index": 79,
+      "surah": "Al-Insan",
+      "arabic_name": "الإنسان",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "Man — The Grateful Servant",
+      "age_as_recorded": 53,
+      "ce_as_recorded": "622 CE",
+      "ah_as_recorded": "1 AH",
+      "ayah_count_as_recorded": 31,
+      "theme_as_recorded": "Man was not a thing; the believers' rewards; feeding the poor for Allah's sake; patient perseverance",
+      "key_ayah_refs": [
+        "76:8-9"
+      ],
+      "possible_seerah_connection": "Early Madinah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/76"
+    },
+    {
+      "mushaf_number": 44,
+      "inherited_revelation_index": 80,
+      "surah": "Ad-Dukhan",
+      "arabic_name": "الدخان",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Smoke — Quran's Blessing Night; Pharaoh",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 59,
+      "theme_as_recorded": "By the clear book; We revealed it on a blessed night; the smoke; Pharaoh and his end",
+      "key_ayah_refs": [
+        "44:3"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/44"
+    },
+    {
+      "mushaf_number": 43,
+      "inherited_revelation_index": 81,
+      "surah": "Az-Zukhruf",
+      "arabic_name": "الزخرف",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Gold Adornments — The Real vs. the Glittering",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 89,
+      "theme_as_recorded": "Gold adornments are not the measure of honor; Ibrahim's call; Moses and Pharaoh; Jesus and monotheism",
+      "key_ayah_refs": [
+        "43:32"
+      ],
+      "possible_seerah_connection": "Late Makkah Quraysh Objections",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/43"
+    },
+    {
+      "mushaf_number": 42,
+      "inherited_revelation_index": 82,
+      "surah": "Ash-Shura",
+      "arabic_name": "الشورى",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Consultation — Revelation Across All Prophets",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 53,
+      "theme_as_recorded": "Revelation to all prophets; shura (consultation); avoid division in religion; forgive",
+      "key_ayah_refs": [
+        "42:38"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/42"
+    },
+    {
+      "mushaf_number": 45,
+      "inherited_revelation_index": 83,
+      "surah": "Al-Jathiyah",
+      "arabic_name": "الجاثية",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Kneeling — The Arrogant and the Signs",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 37,
+      "theme_as_recorded": "Signs of Allah in creation; those who take desires as god; all will kneel before Allah",
+      "key_ayah_refs": [
+        "45:23"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/45"
+    },
+    {
+      "mushaf_number": 46,
+      "inherited_revelation_index": 84,
+      "surah": "Al-Ahqaf",
+      "arabic_name": "الأحقاف",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Wind-Curved Sand Dunes — The People of Hud",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 35,
+      "theme_as_recorded": "The People of Ad; a man who respected his parents; the jinn who heard the Quran; be patient",
+      "key_ayah_refs": [
+        "46:15"
+      ],
+      "possible_seerah_connection": "Late Makkah / Ta'if (Event #20)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/46"
+    },
+    {
+      "mushaf_number": 51,
+      "inherited_revelation_index": 85,
+      "surah": "Adh-Dhariyat",
+      "arabic_name": "الذاريات",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Scattering Winds — The Guests of Ibrahim",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 60,
+      "theme_as_recorded": "By the scattering winds; Ibrahim's honoured guests; Lot's people; Pharaoh; the purpose of creation",
+      "key_ayah_refs": [
+        "51:56"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/51"
+    },
+    {
+      "mushaf_number": 52,
+      "inherited_revelation_index": 86,
+      "surah": "At-Tur",
+      "arabic_name": "الطور",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Mount — Oaths and the Day of Judgment",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 49,
+      "theme_as_recorded": "By the Mount; the written book; the Day of Judgment is coming; believers in Paradise",
+      "key_ayah_refs": [
+        "52:21"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/52"
+    },
+    {
+      "mushaf_number": 54,
+      "inherited_revelation_index": 87,
+      "surah": "Al-Qamar",
+      "arabic_name": "القمر",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Moon — The Hour is Near",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 55,
+      "theme_as_recorded": "The splitting of the moon; rejected nations; the Quran made easy for remembrance",
+      "key_ayah_refs": [
+        "54:17"
+      ],
+      "possible_seerah_connection": "Moon Splitting Miracle",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/54"
+    },
+    {
+      "mushaf_number": 29,
+      "inherited_revelation_index": 88,
+      "surah": "Al-Ankabut",
+      "arabic_name": "العنكبوت",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Spider — The Web of Worldly Tests",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.622 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 69,
+      "theme_as_recorded": "Do people think they will say 'we believe' without being tested? The spider's web; Ibrahim; Lot",
+      "key_ayah_refs": [
+        "29:2-3"
+      ],
+      "possible_seerah_connection": "Pre-Hijra (Before Event #23)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/29"
+    },
+    {
+      "mushaf_number": 30,
+      "inherited_revelation_index": 89,
+      "surah": "Ar-Rum",
+      "arabic_name": "الروم",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Romans — Defeated Then Victorious",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.619 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 60,
+      "theme_as_recorded": "The Romans were defeated; they will be victorious in a few years; signs of Allah; natural religion",
+      "key_ayah_refs": [
+        "30:2-4"
+      ],
+      "possible_seerah_connection": "Late Makkah Prophetic Proof",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/30"
+    },
+    {
+      "mushaf_number": 31,
+      "inherited_revelation_index": 90,
+      "surah": "Luqman",
+      "arabic_name": "لقمان",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Luqman's Wisdom — Advice to a Son",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 34,
+      "theme_as_recorded": "The wisdom of Luqman; his advice to his son about Allah, parents, prayer, and character",
+      "key_ayah_refs": [
+        "31:17"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/31"
+    },
+    {
+      "mushaf_number": 34,
+      "inherited_revelation_index": 91,
+      "surah": "Saba",
+      "arabic_name": "سبأ",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Sheba — Gratitude and Ingratitude",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 54,
+      "theme_as_recorded": "The people of Sheba; David and Solomon; those who disbelieve; Judgment Day",
+      "key_ayah_refs": [
+        "34:15"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/34"
+    },
+    {
+      "mushaf_number": 39,
+      "inherited_revelation_index": 92,
+      "surah": "Az-Zumar",
+      "arabic_name": "الزمر",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Groups — Sincere Worship",
+      "age_as_recorded": 58,
+      "ce_as_recorded": "628 CE",
+      "ah_as_recorded": "6 AH",
+      "ayah_count_as_recorded": 75,
+      "theme_as_recorded": "Worship Allah sincerely; Allah's universal signs; the two groups on Judgment Day; despair not of mercy",
+      "key_ayah_refs": [
+        "39:53"
+      ],
+      "possible_seerah_connection": "Post-Hudaybiyah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/39"
+    },
+    {
+      "mushaf_number": 40,
+      "inherited_revelation_index": 93,
+      "surah": "Ghafir (Al-Mu'min)",
+      "arabic_name": "غافر",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Forgiver — The Believing Man of Pharaoh's Court",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 85,
+      "theme_as_recorded": "Allah the Forgiver of sin; the believing man in Pharaoh's court; Moses; Pharaoh",
+      "key_ayah_refs": [
+        "40:28"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/40"
+    },
+    {
+      "mushaf_number": 41,
+      "inherited_revelation_index": 94,
+      "surah": "Fussilat",
+      "arabic_name": "فصلت",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Explained in Detail — The Quran's Challenge",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 54,
+      "theme_as_recorded": "A Quran with verses explained in detail; the story of Ad and Thamud; Allah's signs; prostration",
+      "key_ayah_refs": [
+        "41:53"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/41"
+    },
+    {
+      "mushaf_number": 58,
+      "inherited_revelation_index": 95,
+      "surah": "Al-Mujadila",
+      "arabic_name": "المجادلة",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "The Woman Who Pleads — Justice in Family Law",
+      "age_as_recorded": 56,
+      "ce_as_recorded": "626 CE",
+      "ah_as_recorded": "4 AH",
+      "ayah_count_as_recorded": 22,
+      "theme_as_recorded": "The woman who argued her case to Allah; the prohibition of zihar; those who conspire secretly",
+      "key_ayah_refs": [
+        "58:1"
+      ],
+      "possible_seerah_connection": "Madinah Family Law",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/58"
+    },
+    {
+      "mushaf_number": 59,
+      "inherited_revelation_index": 96,
+      "surah": "Al-Hashr",
+      "arabic_name": "الحشر",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "The Exile — Banu Nadir; Attributes of Allah",
+      "age_as_recorded": 56,
+      "ce_as_recorded": "625 CE",
+      "ah_as_recorded": "4 AH",
+      "ayah_count_as_recorded": 24,
+      "theme_as_recorded": "The exile of Banu Nadir; division of spoils; the attributes of Allah — the final verses",
+      "key_ayah_refs": [
+        "59:22-24"
+      ],
+      "possible_seerah_connection": "Expulsion of Banu Nadir",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/59"
+    },
+    {
+      "mushaf_number": 60,
+      "inherited_revelation_index": 97,
+      "surah": "Al-Mumtahanah",
+      "arabic_name": "الممتحنة",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "She Who is Examined — Loyalty and Treaties",
+      "age_as_recorded": 58,
+      "ce_as_recorded": "628 CE",
+      "ah_as_recorded": "6 AH",
+      "ayah_count_as_recorded": 13,
+      "theme_as_recorded": "Do not take disbelievers as allies; Ibrahim's example; treat just non-believers well",
+      "key_ayah_refs": [
+        "60:8"
+      ],
+      "possible_seerah_connection": "Pre-Conquest Madinah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/60"
+    },
+    {
+      "mushaf_number": 61,
+      "inherited_revelation_index": 98,
+      "surah": "As-Saf",
+      "arabic_name": "الصف",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "The Rows — Jihad and the Prophecy of Ahmad",
+      "age_as_recorded": 56,
+      "ce_as_recorded": "626 CE",
+      "ah_as_recorded": "4-5 AH",
+      "ayah_count_as_recorded": 14,
+      "theme_as_recorded": "The lined-up rows; do not say what you do not do; Jesus' prophecy of Ahmad",
+      "key_ayah_refs": [
+        "61:6"
+      ],
+      "possible_seerah_connection": "Madinah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/61"
+    },
+    {
+      "mushaf_number": 62,
+      "inherited_revelation_index": 99,
+      "surah": "Al-Jumu'ah",
+      "arabic_name": "الجمعة",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "Friday Prayer — Congregational Worship",
+      "age_as_recorded": 53,
+      "ce_as_recorded": "622 CE",
+      "ah_as_recorded": "1 AH",
+      "ayah_count_as_recorded": 11,
+      "theme_as_recorded": "The Prophet sent to the unlettered; the Jews who were given the Torah; the obligation of Friday prayer",
+      "key_ayah_refs": [
+        "62:9"
+      ],
+      "possible_seerah_connection": "Building Madinah (Event #25)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/62"
+    },
+    {
+      "mushaf_number": 63,
+      "inherited_revelation_index": 100,
+      "surah": "Al-Munafiqun",
+      "arabic_name": "المنافقون",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "The Hypocrites — Exposed",
+      "age_as_recorded": 56,
+      "ce_as_recorded": "626 CE",
+      "ah_as_recorded": "4-5 AH",
+      "ayah_count_as_recorded": 11,
+      "theme_as_recorded": "The hypocrites' character; do not let wealth distract from Allah; spend before death",
+      "key_ayah_refs": [
+        "63:4"
+      ],
+      "possible_seerah_connection": "Hypocrisy in Madinah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/63"
+    },
+    {
+      "mushaf_number": 64,
+      "inherited_revelation_index": 101,
+      "surah": "At-Taghabun",
+      "arabic_name": "التغابن",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "Mutual Disillusion — The Day of Loss and Gain",
+      "age_as_recorded": 53,
+      "ce_as_recorded": "622 CE",
+      "ah_as_recorded": "1 AH",
+      "ayah_count_as_recorded": 18,
+      "theme_as_recorded": "Everything glorifies Allah; the Day of Mutual Disillusion; be wary of family as trials; spend",
+      "key_ayah_refs": [
+        "64:14"
+      ],
+      "possible_seerah_connection": "Early Madinah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/64"
+    },
+    {
+      "mushaf_number": 65,
+      "inherited_revelation_index": 102,
+      "surah": "At-Talaq",
+      "arabic_name": "الطلاق",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "Divorce — Regulations and Trust in Allah",
+      "age_as_recorded": 56,
+      "ce_as_recorded": "c.625 CE",
+      "ah_as_recorded": "3-4 AH",
+      "ayah_count_as_recorded": 12,
+      "theme_as_recorded": "Regulations for divorce; the waiting period; fear Allah in all matters; trust in Allah for provision",
+      "key_ayah_refs": [
+        "65:3"
+      ],
+      "possible_seerah_connection": "Madinah Family Law",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/65"
+    },
+    {
+      "mushaf_number": 66,
+      "inherited_revelation_index": 103,
+      "surah": "At-Tahrim",
+      "arabic_name": "التحريم",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "Prohibition — Household Balance and Women of Faith",
+      "age_as_recorded": 56,
+      "ce_as_recorded": "c.626 CE",
+      "ah_as_recorded": "4-5 AH",
+      "ayah_count_as_recorded": 12,
+      "theme_as_recorded": "The Prophet's household; the believing women of Pharaoh and Mary as models",
+      "key_ayah_refs": [
+        "66:11-12"
+      ],
+      "possible_seerah_connection": "Madinah Household",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/66"
+    },
+    {
+      "mushaf_number": 49,
+      "inherited_revelation_index": 104,
+      "surah": "Al-Hujurat",
+      "arabic_name": "الحجرات",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "The Private Apartments — Social Ethics of the Ummah",
+      "age_as_recorded": 59,
+      "ce_as_recorded": "631 CE",
+      "ah_as_recorded": "9 AH",
+      "ayah_count_as_recorded": 18,
+      "theme_as_recorded": "Verify news; reconcile between believers; no mockery; backbiting forbidden; human equality",
+      "key_ayah_refs": [
+        "49:13"
+      ],
+      "possible_seerah_connection": "Late Madinah Social Reform",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/49"
+    },
+    {
+      "mushaf_number": 47,
+      "inherited_revelation_index": 105,
+      "surah": "Muhammad",
+      "arabic_name": "محمد",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "The Prophet's Name — Warfare and Character",
+      "age_as_recorded": 54,
+      "ce_as_recorded": "623 CE",
+      "ah_as_recorded": "1-2 AH",
+      "ayah_count_as_recorded": 38,
+      "theme_as_recorded": "Strike the necks of disbelievers in battle; the believers and their rewards; do not follow desires",
+      "key_ayah_refs": [
+        "47:19"
+      ],
+      "possible_seerah_connection": "Early Madinah Military",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/47"
+    },
+    {
+      "mushaf_number": 4,
+      "inherited_revelation_index": 106,
+      "surah": "An-Nisa",
+      "arabic_name": "النساء",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "The Women — Comprehensive Social Legislation",
+      "age_as_recorded": 55,
+      "ce_as_recorded": "624-625 CE",
+      "ah_as_recorded": "3-4 AH",
+      "ayah_count_as_recorded": 176,
+      "theme_as_recorded": "Women's rights; inheritance; marriage; orphans; hypocrites; warfare; Jesus not crucified",
+      "key_ayah_refs": [
+        "4:1"
+      ],
+      "possible_seerah_connection": "Post-Uhud (After Event #29)",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/4"
+    },
+    {
+      "mushaf_number": 16,
+      "inherited_revelation_index": 107,
+      "surah": "An-Nahl",
+      "arabic_name": "النحل",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "The Bee — Divine Bounties and Gratitude",
+      "age_as_recorded": 53,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 128,
+      "theme_as_recorded": "The bee and honey; divine bounties in nature; prohibition of dead meat; be patient",
+      "key_ayah_refs": [
+        "16:97"
+      ],
+      "possible_seerah_connection": "Late Makkah",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/16"
+    },
+    {
+      "mushaf_number": 24,
+      "inherited_revelation_index": 108,
+      "surah": "An-Nur",
+      "arabic_name": "النور",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "The Light — Modesty, Slander, and the Light Verse",
+      "age_as_recorded": 57,
+      "ce_as_recorded": "627 CE",
+      "ah_as_recorded": "5 AH",
+      "ayah_count_as_recorded": 64,
+      "theme_as_recorded": "Punishment for zina; the slander of Aishah RA refuted; modesty and dress; Ayat al-Nur",
+      "key_ayah_refs": [
+        "24:35"
+      ],
+      "possible_seerah_connection": "Slander of Aishah RA",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/24"
+    },
+    {
+      "mushaf_number": 22,
+      "inherited_revelation_index": 110,
+      "surah": "Al-Hajj",
+      "arabic_name": "الحج",
+      "makki_madani_as_recorded": "Madani",
+      "period_as_recorded": "The Pilgrimage — Hajj Rites and the Command to Fight",
+      "age_as_recorded": 53,
+      "ce_as_recorded": "622 CE",
+      "ah_as_recorded": "1-2 AH",
+      "ayah_count_as_recorded": 78,
+      "theme_as_recorded": "The Hajj rituals; permission to fight; the believers' reward; examples of destroyed nations",
+      "key_ayah_refs": [
+        "22:39"
+      ],
+      "possible_seerah_connection": "Early Madinah Military Permission",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/22"
+    },
+    {
+      "mushaf_number": 50,
+      "inherited_revelation_index": 114,
+      "surah": "Qaf",
+      "arabic_name": "ق",
+      "makki_madani_as_recorded": "Makki",
+      "period_as_recorded": "Qaf — Resurrection; Proximity of Allah",
+      "age_as_recorded": 52,
+      "ce_as_recorded": "c.621 CE",
+      "ah_as_recorded": "Before Hijra",
+      "ayah_count_as_recorded": 45,
+      "theme_as_recorded": "By Qaf and the glorious Quran; creation as proof of resurrection; the recording angels; proximity of Allah",
+      "key_ayah_refs": [
+        "50:16"
+      ],
+      "possible_seerah_connection": "Late Makkah Resurrection Debates",
+      "connection_type": "candidate, not independently verified",
+      "quran_link": "https://quran.com/50"
+    },
+    {
+      "mushaf_number": 80,
+      "surah": "Abasa",
+      "inherited_revelation_index": null,
+      "connection_type": "Missing from research workbook; canonical reference only, research pending",
+      "quran_link": "https://quran.com/80"
+    },
+    {
+      "mushaf_number": 83,
+      "surah": "Al-Mutaffifin",
+      "inherited_revelation_index": null,
+      "connection_type": "Missing from research workbook; canonical reference only, research pending",
+      "quran_link": "https://quran.com/83"
+    },
+    {
+      "mushaf_number": 102,
+      "surah": "At-Takathur",
+      "inherited_revelation_index": null,
+      "connection_type": "Missing from research workbook; canonical reference only, research pending",
+      "quran_link": "https://quran.com/102"
+    },
+    {
+      "mushaf_number": 105,
+      "surah": "Al-Fil",
+      "inherited_revelation_index": null,
+      "connection_type": "Missing from research workbook; canonical reference only, research pending",
+      "quran_link": "https://quran.com/105"
+    }
+  ]
+}

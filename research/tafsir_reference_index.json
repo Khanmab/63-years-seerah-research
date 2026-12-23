@@ -1,0 +1,148 @@
+{
+  "status": "DRAFT RESEARCH INDEX — source verification and scholarly review required; not publication clearance",
+  "records": [
+    {
+      "research_id": "Tafseer Deep Reference:3",
+      "mushaf_number": 96,
+      "surah": "Al-Alaq",
+      "seerah_context_candidate": "First Revelation — Cave Hira (610 CE)",
+      "key_ayah_refs": [
+        "96:1",
+        "96:4-5",
+        "96:9"
+      ]
+    },
+    {
+      "research_id": "Tafseer Deep Reference:4",
+      "mushaf_number": 1,
+      "surah": "Al-Fatihah",
+      "seerah_context_candidate": "Early Makkah — foundational prayer surah (recited in every unit of prayer)",
+      "key_ayah_refs": [
+        "1:1",
+        "1:5",
+        "1:6-7"
+      ]
+    },
+    {
+      "research_id": "Tafseer Deep Reference:5",
+      "mushaf_number": 2,
+      "surah": "Al-Baqarah",
+      "seerah_context_candidate": "Early Madinah — covers events from 1-3 AH including Badr and Uhud contexts",
+      "key_ayah_refs": [
+        "2:2",
+        "2:255",
+        "2:286"
+      ]
+    },
+    {
+      "research_id": "Tafseer Deep Reference:6",
+      "mushaf_number": 3,
+      "surah": "Al-Imran",
+      "seerah_context_candidate": "Post-Uhud — 3 AH / 625 CE — responding to the crisis of Uhud",
+      "key_ayah_refs": [
+        "3:103",
+        "3:140",
+        "3:159"
+      ]
+    },
+    {
+      "research_id": "Tafseer Deep Reference:7",
+      "mushaf_number": 4,
+      "surah": "An-Nisa",
+      "seerah_context_candidate": "Post-Uhud — 3-4 AH — addressing widows, orphans, and social reform after the casualties",
+      "key_ayah_refs": [
+        "4:1",
+        "4:11",
+        "4:135"
+      ]
+    },
+    {
+      "research_id": "Tafseer Deep Reference:8",
+      "mushaf_number": 18,
+      "surah": "Al-Kahf",
+      "seerah_context_candidate": "Late Makkah — revelation in response to Quraysh's questions testing the Prophet (People of the Cave, Dhul Qarnayn)",
+      "key_ayah_refs": [
+        "18:10",
+        "18:45",
+        "18:109"
+      ]
+    },
+    {
+      "research_id": "Tafseer Deep Reference:9",
+      "mushaf_number": 12,
+      "surah": "Yusuf",
+      "seerah_context_candidate": "Year of Sorrow — 619-620 CE — revealed to comfort the Prophet after losses of Khadijah and Abu Talib",
+      "key_ayah_refs": [
+        "12:3",
+        "12:87",
+        "12:100"
+      ]
+    },
+    {
+      "research_id": "Tafseer Deep Reference:10",
+      "mushaf_number": 19,
+      "surah": "Maryam",
+      "seerah_context_candidate": "Early Makkah — Abyssinian Emigration (615 CE) — recited by Ja'far ibn Abi Talib to the Negus",
+      "key_ayah_refs": [
+        "19:16-21",
+        "19:30",
+        "19:96"
+      ]
+    },
+    {
+      "research_id": "Tafseer Deep Reference:11",
+      "mushaf_number": 36,
+      "surah": "Ya-Sin",
+      "seerah_context_candidate": "Middle Makkah — Resurrection debates with Quraysh",
+      "key_ayah_refs": [
+        "36:12",
+        "36:82",
+        "36:83"
+      ]
+    },
+    {
+      "research_id": "Tafseer Deep Reference:12",
+      "mushaf_number": 55,
+      "surah": "Ar-Rahman",
+      "seerah_context_candidate": "Early revelation — possibly among the first recited publicly; repeated throughout both Makki and Madani periods",
+      "key_ayah_refs": [
+        "55:1-4",
+        "55:26-27",
+        "55:46"
+      ]
+    },
+    {
+      "research_id": "Tafseer Deep Reference:13",
+      "mushaf_number": 67,
+      "surah": "Al-Mulk",
+      "seerah_context_candidate": "Late Makkah — resurrection and accountability debates",
+      "key_ayah_refs": [
+        "67:1-2",
+        "67:15",
+        "67:22"
+      ]
+    },
+    {
+      "research_id": "Tafseer Deep Reference:14",
+      "mushaf_number": 112,
+      "surah": "Al-Ikhlas",
+      "seerah_context_candidate": "Early Makkah — response to Quraysh's questions about the nature of Allah",
+      "key_ayah_refs": [
+        "112:1",
+        "112:2",
+        "112:3-4"
+      ]
+    },
+    {
+      "research_id": "Tafseer Deep Reference:15",
+      "mushaf_number": 110,
+      "surah": "An-Nasr",
+      "seerah_context_candidate": "Farewell Pilgrimage / last days of the Prophet's life — 10 AH / 632 CE",
+      "key_ayah_refs": [
+        "110:1",
+        "110:2",
+        "110:3"
+      ]
+    }
+  ]
+}

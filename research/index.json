@@ -1,0 +1,24 @@
+{
+  "status": "Draft reference index, not certified scholarship",
+  "counts": {
+    "master-timeline.json": 36,
+    "event-map.json": 30,
+    "revelation-index.json": 114,
+    "life_phases.json": 7,
+    "companions.json": 50,
+    "geography.json": 15,
+    "shamail_character.json": 17,
+    "reported_emotional_moments.json": 13,
+    "character_lenses.json": 10,
+    "dua_topics.json": 12,
+    "miracles_and_signs.json": 15,
+    "early_witness_sources.json": 7,
+    "hadith_reference_index.json": 24,
+    "quran_prophet_story_context.json": 26,
+    "tafsir_reference_index.json": 13,
+    "additional_historical_events.json": 26,
+    "post_lifetime_context.json": 21,
+    "world_context.json": 27
+  },
+  "note": "Files are overlapping research views; counts are not unique incidents. Source locators are candidates and may vary by edition."
+}

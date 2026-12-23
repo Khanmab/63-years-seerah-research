@@ -1,0 +1,255 @@
+{
+  "status": "DRAFT RESEARCH INDEX — source verification and scholarly review required; not publication clearance",
+  "records": [
+    {
+      "research_id": "Battles & Military:3",
+      "event": "Expedition of Hamzah (Sif al-Bahr)",
+      "ah_as_recorded": "1 AH",
+      "ce_as_recorded": "623 CE",
+      "quran_refs": [],
+      "sealed_nectar_locator_candidate": "Sealed Nectar p. 225"
+    },
+    {
+      "research_id": "Battles & Military:4",
+      "event": "Expedition of Ubaydah ibn Al-Harith",
+      "ah_as_recorded": "1 AH",
+      "ce_as_recorded": "623 CE",
+      "quran_refs": [],
+      "sealed_nectar_locator_candidate": "Sealed Nectar p. 226"
+    },
+    {
+      "research_id": "Battles & Military:5",
+      "event": "Battle of Nakhla (Expedition of Abdullah ibn Jahsh)",
+      "ah_as_recorded": "2 AH",
+      "ce_as_recorded": "623 CE",
+      "quran_refs": [
+        "2:217"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar p. 227"
+    },
+    {
+      "research_id": "Battles & Military:6",
+      "event": "Battle of Badr (Al-Kubra — The Great)",
+      "ah_as_recorded": "2 AH",
+      "ce_as_recorded": "624 CE",
+      "quran_refs": [
+        "8:5-19",
+        "3:123-125",
+        "8:42-44"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 228-244"
+    },
+    {
+      "research_id": "Battles & Military:7",
+      "event": "Battle of Banu Qaynuqa",
+      "ah_as_recorded": "2 AH",
+      "ce_as_recorded": "624 CE",
+      "quran_refs": [],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 245-246"
+    },
+    {
+      "research_id": "Battles & Military:8",
+      "event": "Battle of Uhud",
+      "ah_as_recorded": "3 AH",
+      "ce_as_recorded": "625 CE",
+      "quran_refs": [
+        "3:121-175"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 247-270"
+    },
+    {
+      "research_id": "Battles & Military:9",
+      "event": "Expedition of Hamra al-Asad",
+      "ah_as_recorded": "3 AH",
+      "ce_as_recorded": "625 CE",
+      "quran_refs": [
+        "3:172-174"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 270-272"
+    },
+    {
+      "research_id": "Battles & Military:10",
+      "event": "Battle of Banu Nadir",
+      "ah_as_recorded": "4 AH",
+      "ce_as_recorded": "625 CE",
+      "quran_refs": [
+        "59:2-17"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 278-282"
+    },
+    {
+      "research_id": "Battles & Military:11",
+      "event": "Battle of Banu Mustaliq (Al-Muraysi)",
+      "ah_as_recorded": "5 AH",
+      "ce_as_recorded": "626 CE",
+      "quran_refs": [
+        "24:11-21"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 336-338"
+    },
+    {
+      "research_id": "Battles & Military:12",
+      "event": "Battle of the Trench (Al-Khandaq / Al-Ahzab)",
+      "ah_as_recorded": "5 AH",
+      "ce_as_recorded": "627 CE",
+      "quran_refs": [
+        "33:9-27"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 283-314"
+    },
+    {
+      "research_id": "Battles & Military:13",
+      "event": "Battle of Banu Quraydhah",
+      "ah_as_recorded": "5 AH",
+      "ce_as_recorded": "627 CE",
+      "quran_refs": [
+        "33:26-27"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 315-327"
+    },
+    {
+      "research_id": "Battles & Military:14",
+      "event": "Expedition of Banu Lihyan",
+      "ah_as_recorded": "6 AH",
+      "ce_as_recorded": "627 CE",
+      "quran_refs": [],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 333-334"
+    },
+    {
+      "research_id": "Battles & Military:15",
+      "event": "Treaty of Hudaybiyyah",
+      "ah_as_recorded": "6 AH",
+      "ce_as_recorded": "628 CE",
+      "quran_refs": [
+        "48:1-29"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 376-406"
+    },
+    {
+      "research_id": "Battles & Military:16",
+      "event": "Battle of Khaybar",
+      "ah_as_recorded": "7 AH",
+      "ce_as_recorded": "628 CE",
+      "quran_refs": [
+        "48:18-21"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 407-420"
+    },
+    {
+      "research_id": "Battles & Military:17",
+      "event": "Battle of Mutah",
+      "ah_as_recorded": "8 AH",
+      "ce_as_recorded": "629 CE",
+      "quran_refs": [
+        "2:207"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 428-436"
+    },
+    {
+      "research_id": "Battles & Military:18",
+      "event": "Conquest of Makkah (Al-Fath Al-Mubeen)",
+      "ah_as_recorded": "8 AH",
+      "ce_as_recorded": "630 CE",
+      "quran_refs": [
+        "110:1-3"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 440-465"
+    },
+    {
+      "research_id": "Battles & Military:19",
+      "event": "Battle of Hunayn",
+      "ah_as_recorded": "8 AH",
+      "ce_as_recorded": "630 CE",
+      "quran_refs": [
+        "9:25-27"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 462-470"
+    },
+    {
+      "research_id": "Battles & Military:20",
+      "event": "Siege of Ta'if",
+      "ah_as_recorded": "8 AH",
+      "ce_as_recorded": "630 CE",
+      "quran_refs": [],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 470-475"
+    },
+    {
+      "research_id": "Battles & Military:21",
+      "event": "Expedition of Tabuk (The Difficult Expedition)",
+      "ah_as_recorded": "9 AH",
+      "ce_as_recorded": "630 CE",
+      "quran_refs": [
+        "9:38-129"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 477-521"
+    },
+    {
+      "research_id": "Battles & Military:22",
+      "event": "Battle of Al-Abwa (Waddan)",
+      "ah_as_recorded": "1 AH",
+      "ce_as_recorded": "623 CE",
+      "quran_refs": [],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 225-226"
+    },
+    {
+      "research_id": "Battles & Military:23",
+      "event": "Expedition of Dhu Amr",
+      "ah_as_recorded": "3 AH",
+      "ce_as_recorded": "625 CE",
+      "quran_refs": [
+        "4:101-102"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 272-273"
+    },
+    {
+      "research_id": "Battles & Military:24",
+      "event": "Bir Ma'una Massacre",
+      "ah_as_recorded": "4 AH",
+      "ce_as_recorded": "625 CE",
+      "quran_refs": [
+        "2:154"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 282-285"
+    },
+    {
+      "research_id": "Battles & Military:25",
+      "event": "Campaign of Dhat Al-Riqa",
+      "ah_as_recorded": "4 AH",
+      "ce_as_recorded": "626 CE",
+      "quran_refs": [
+        "4:101-102"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 285-287"
+    },
+    {
+      "research_id": "Battles & Military:26",
+      "event": "Battle of Banu Quraydhah — Intelligence Detail",
+      "ah_as_recorded": "5 AH",
+      "ce_as_recorded": "627 CE",
+      "quran_refs": [
+        "33:26-27"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 315-327"
+    },
+    {
+      "research_id": "Battles & Military:27",
+      "event": "Expedition of Fidak",
+      "ah_as_recorded": "7 AH",
+      "ce_as_recorded": "628 CE",
+      "quran_refs": [
+        "59:6-7"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 420-421"
+    },
+    {
+      "research_id": "Battles & Military:28",
+      "event": "Conquest of the Arab Tribes — Mass Delegations (Year of Delegations)",
+      "ah_as_recorded": "9 AH",
+      "ce_as_recorded": "630-631 CE",
+      "quran_refs": [
+        "110:1-3"
+      ],
+      "sealed_nectar_locator_candidate": "Sealed Nectar pp. 521-528"
+    }
+  ]
+}

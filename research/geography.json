@@ -1,0 +1,125 @@
+{
+  "status": "DRAFT RESEARCH INDEX — source verification and scholarly review required; not publication clearance",
+  "records": [
+    {
+      "research_id": "Geographic Locations:3",
+      "historical_place": "Makkah (Mecca)",
+      "modern_place": "Makkah al-Mukarramah",
+      "modern_country": "Saudi Arabia",
+      "category": "Sacred City — Central Hub",
+      "phase": "All phases"
+    },
+    {
+      "research_id": "Geographic Locations:4",
+      "historical_place": "Cave Hira (Ghar Hira')",
+      "modern_place": "Jabal al-Noor cave",
+      "modern_country": "Saudi Arabia",
+      "category": "Sacred Site — Revelation",
+      "phase": "Phase 2"
+    },
+    {
+      "research_id": "Geographic Locations:5",
+      "historical_place": "Mount Safa",
+      "modern_place": "Al-Safa, near Kaaba",
+      "modern_country": "Saudi Arabia",
+      "category": "Da'wah Site",
+      "phase": "Phase 3"
+    },
+    {
+      "research_id": "Geographic Locations:6",
+      "historical_place": "Abyssinia (Ethiopia)",
+      "modern_place": "Aksumite Kingdom / Ethiopia",
+      "modern_country": "Ethiopia",
+      "category": "Migration Destination",
+      "phase": "Phase 3"
+    },
+    {
+      "research_id": "Geographic Locations:7",
+      "historical_place": "Cave Thawr",
+      "modern_place": "Ghar Thawr, near Makkah",
+      "modern_country": "Saudi Arabia",
+      "category": "Sacred Site — Hijra",
+      "phase": "Phase 5"
+    },
+    {
+      "research_id": "Geographic Locations:8",
+      "historical_place": "Madinah (Yathrib)",
+      "modern_place": "Al-Madinah al-Munawwarah",
+      "modern_country": "Saudi Arabia",
+      "category": "Capital — Islamic State",
+      "phase": "Phases 5-7"
+    },
+    {
+      "research_id": "Geographic Locations:9",
+      "historical_place": "Badr",
+      "modern_place": "Valley of Badr",
+      "modern_country": "Saudi Arabia",
+      "category": "Battle Site",
+      "phase": "Phase 6"
+    },
+    {
+      "research_id": "Geographic Locations:10",
+      "historical_place": "Mount Uhud",
+      "modern_place": "Jabal Uhud",
+      "modern_country": "Saudi Arabia",
+      "category": "Battle Site",
+      "phase": "Phase 6"
+    },
+    {
+      "research_id": "Geographic Locations:11",
+      "historical_place": "Al-Khandaq (Trench)",
+      "modern_place": "Madinah — northern boundary",
+      "modern_country": "Saudi Arabia",
+      "category": "Battle Site / Defense",
+      "phase": "Phase 6"
+    },
+    {
+      "research_id": "Geographic Locations:12",
+      "historical_place": "Al-Hudaybiyah",
+      "modern_place": "Near Jeddah on Makkah road",
+      "modern_country": "Saudi Arabia",
+      "category": "Treaty / Diplomatic Site",
+      "phase": "Phase 6"
+    },
+    {
+      "research_id": "Geographic Locations:13",
+      "historical_place": "Khaybar",
+      "modern_place": "Khaybar Oasis",
+      "modern_country": "Saudi Arabia",
+      "category": "Battle Site",
+      "phase": "Phase 6"
+    },
+    {
+      "research_id": "Geographic Locations:14",
+      "historical_place": "Ta'if",
+      "modern_place": "Ta'if City",
+      "modern_country": "Saudi Arabia",
+      "category": "Rejected Da'wah Site",
+      "phase": "Phase 4"
+    },
+    {
+      "research_id": "Geographic Locations:15",
+      "historical_place": "Mount Arafat (Jabal Rahmah)",
+      "modern_place": "Arafat Plain",
+      "modern_country": "Saudi Arabia",
+      "category": "Sacred Site — Completion",
+      "phase": "Phase 7"
+    },
+    {
+      "research_id": "Geographic Locations:16",
+      "historical_place": "Busra (Syria)",
+      "modern_place": "Busra ash-Sham",
+      "modern_country": "Syria",
+      "category": "Da'wah Site — International",
+      "phase": "Phase 1 & 6"
+    },
+    {
+      "research_id": "Geographic Locations:17",
+      "historical_place": "Tabuk",
+      "modern_place": "Tabuk City",
+      "modern_country": "Saudi Arabia",
+      "category": "Military Campaign Site",
+      "phase": "Phase 6"
+    }
+  ]
+}

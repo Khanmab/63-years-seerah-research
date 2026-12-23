@@ -1,0 +1,382 @@
+{
+  "status": "DRAFT RESEARCH INDEX — source verification and scholarly review required; not publication clearance",
+  "records": [
+    {
+      "year_as_recorded": "570 CE",
+      "region": "Arabia",
+      "topic": "Year of the Elephant",
+      "sources": [
+        {
+          "type": "Quran",
+          "label": "Qur'an",
+          "reference": "Al-Fil 105"
+        },
+        {
+          "type": "Seerah",
+          "label": "The Sealed Nectar"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "572 CE",
+      "region": "Byzantine Empire",
+      "topic": "Byzantine–Sassanid Rivalry Deepens",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Walter Kaegi, Heraclius (2003); Byzantium and the Early Islamic Conquests (1992)"
+        },
+        {
+          "type": "Academic History",
+          "label": "Academic history — needs source"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "602 CE",
+      "region": "Sassanid Persia",
+      "topic": "Emperor Maurice Assassinated",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Walter Kaegi, Heraclius (2003); Byzantium and the Early Islamic Conquests (1992)"
+        },
+        {
+          "type": "Quran",
+          "label": "Qur'an",
+          "reference": "Ar-Rum 30:2-4"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "610 CE",
+      "region": "Byzantine Empire",
+      "topic": "Heraclius Becomes Emperor",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Walter Kaegi, Heraclius (2003); Byzantium and the Early Islamic Conquests (1992)"
+        },
+        {
+          "type": "Hadith",
+          "label": "Sahih Al-Bukhari",
+          "reference": "Heraclius narration — citation pending"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "614 CE",
+      "region": "Sassanid Persia",
+      "topic": "Jerusalem Falls to Persia",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Walter Kaegi, Heraclius (2003); Byzantium and the Early Islamic Conquests (1992)"
+        },
+        {
+          "type": "Quran",
+          "label": "Qur'an",
+          "reference": "Ar-Rum 30:2-4"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "618 CE",
+      "region": "China",
+      "topic": "Tang Dynasty Founded",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Academic history — needs source"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "622 CE",
+      "region": "Byzantine Empire",
+      "topic": "Heraclius's Counter-Offensive",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Walter Kaegi, Heraclius (2003); Byzantium and the Early Islamic Conquests (1992)"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "626 CE",
+      "region": "Byzantine Empire",
+      "topic": "Siege of Constantinople Fails",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Walter Kaegi, Heraclius (2003); Byzantium and the Early Islamic Conquests (1992)"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "628 CE",
+      "region": "Sassanid Persia",
+      "topic": "Khosrow II Killed",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Walter Kaegi, Heraclius (2003); Byzantium and the Early Islamic Conquests (1992)"
+        },
+        {
+          "type": "Seerah",
+          "label": "The Sealed Nectar"
+        },
+        {
+          "type": "Hadith",
+          "label": "Sahih Al-Bukhari",
+          "reference": "Citation pending"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "629 CE",
+      "region": "Byzantine Empire",
+      "topic": "Heraclius Recovers Jerusalem",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Walter Kaegi, Heraclius (2003); Byzantium and the Early Islamic Conquests (1992)"
+        },
+        {
+          "type": "Quran",
+          "label": "Qur'an",
+          "reference": "Ar-Rum 30:4"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "630 CE",
+      "region": "Sassanid Persia",
+      "topic": "Sassanid Empire in Free Fall",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Hugh Kennedy, The Great Arab Conquests (2007)"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "632 CE",
+      "region": "Africa",
+      "topic": "A World Transformed",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Hugh Kennedy, The Great Arab Conquests (2007)"
+        },
+        {
+          "type": "Academic History",
+          "label": "Walter Kaegi, Heraclius (2003); Byzantium and the Early Islamic Conquests (1992)"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "633 CE",
+      "region": "Arabia",
+      "topic": "Compilation of the Qur'an Begins",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Mustafa Al-Azami, The History of the Quranic Text (2003)"
+        },
+        {
+          "type": "Hadith",
+          "label": "Sahih Al-Bukhari",
+          "reference": "Compilation narrations — citation pending"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "636 CE",
+      "region": "Byzantine Empire",
+      "topic": "Battle of Yarmouk",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Hugh Kennedy, The Great Arab Conquests (2007)"
+        },
+        {
+          "type": "Academic History",
+          "label": "Walter Kaegi, Heraclius (2003); Byzantium and the Early Islamic Conquests (1992)"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "637 CE",
+      "region": "Sassanid Persia",
+      "topic": "Battle of Qadisiyyah",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Hugh Kennedy, The Great Arab Conquests (2007)"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "638 CE",
+      "region": "Mediterranean",
+      "topic": "Jerusalem Enters Muslim Rule",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Hugh Kennedy, The Great Arab Conquests (2007)"
+        },
+        {
+          "type": "Academic History",
+          "label": "Academic history — needs source"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "641 CE",
+      "region": "Africa",
+      "topic": "Egypt Comes Under Muslim Rule",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Hugh Kennedy, The Great Arab Conquests (2007)"
+        },
+        {
+          "type": "Academic History",
+          "label": "Fred Donner, Muhammad and the Believers (2010)"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "642 CE",
+      "region": "Sassanid Persia",
+      "topic": "Battle of Nahavand",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Hugh Kennedy, The Great Arab Conquests (2007)"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "644 CE",
+      "region": "Arabia",
+      "topic": "Caliphate of Umar Ends",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Hugh Kennedy, The Great Arab Conquests (2007)"
+        },
+        {
+          "type": "Academic History",
+          "label": "Fred Donner, Muhammad and the Believers (2010)"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "650 CE",
+      "region": "Arabia",
+      "topic": "Standardised Qur'anic Text",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Mustafa Al-Azami, The History of the Quranic Text (2003)"
+        },
+        {
+          "type": "Hadith",
+          "label": "Sahih Al-Bukhari",
+          "reference": "Uthmani codex narrations — citation pending"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "651 CE",
+      "region": "Central Asia",
+      "topic": "Sassanid Yazdegerd III Killed",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Hugh Kennedy, The Great Arab Conquests (2007)"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "651 CE",
+      "region": "China",
+      "topic": "First Muslim Embassy to Tang China",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Academic history — needs source"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "655 CE",
+      "region": "Mediterranean",
+      "topic": "Battle of the Masts",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Hugh Kennedy, The Great Arab Conquests (2007)"
+        },
+        {
+          "type": "Academic History",
+          "label": "Academic history — needs source"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "661 CE",
+      "region": "Arabia",
+      "topic": "Umayyad Caliphate Established",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Fred Donner, Muhammad and the Believers (2010)"
+        },
+        {
+          "type": "Academic History",
+          "label": "Academic history — needs source"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "670s CE",
+      "region": "India",
+      "topic": "Early Contact with the Indian Subcontinent",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Academic history — needs source"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "680 CE",
+      "region": "Arabia",
+      "topic": "Karbala",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Academic history — needs source"
+        }
+      ]
+    },
+    {
+      "year_as_recorded": "711 CE",
+      "region": "Mediterranean",
+      "topic": "Muslim Forces Enter Iberia",
+      "sources": [
+        {
+          "type": "Academic History",
+          "label": "Hugh Kennedy, The Great Arab Conquests (2007)"
+        },
+        {
+          "type": "Academic History",
+          "label": "Academic history — needs source"
+        }
+      ]
+    }
+  ]
+}

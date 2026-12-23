@@ -1,0 +1,82 @@
+{
+  "status": "DRAFT RESEARCH INDEX — source verification and scholarly review required; not publication clearance",
+  "records": [
+    {
+      "research_id": "Life Phases Overview:3",
+      "phase_id": 1,
+      "name": "Before Prophethood — Formation of Character",
+      "age_range_candidate": "0-40",
+      "ce_range_candidate": "570-610 CE",
+      "period": "Before Hijra",
+      "place": "Makkah / Arabia / Syria",
+      "learning_theme": "Character before the Call — the 40 years of preparation",
+      "surah_context": "Contextual — Ad-Duha 93:6"
+    },
+    {
+      "research_id": "Life Phases Overview:4",
+      "phase_id": 2,
+      "name": "Revelation — The Secret Call",
+      "age_range_candidate": "40-43",
+      "ce_range_candidate": "610-613 CE",
+      "period": "Before Hijra",
+      "place": "Makkah — Cave Hira, House of Khadijah, House of Al-Arqam",
+      "learning_theme": "First revelation; quiet formation of the first Muslim community in secret",
+      "surah_context": "Al-Alaq 96; Al-Qalam 68; Al-Muzzammil 73; Al-Muddaththir 74"
+    },
+    {
+      "research_id": "Life Phases Overview:5",
+      "phase_id": 3,
+      "name": "The Open Call — Persecution",
+      "age_range_candidate": "43-50",
+      "ce_range_candidate": "613-620 CE",
+      "period": "Before Hijra",
+      "place": "Makkah — Mount Safa, streets, Abyssinia",
+      "learning_theme": "Public proclamation; tribal opposition; torture of weak believers; first migration",
+      "surah_context": "Al-Masad 111; Al-Buruj 85; Al-Kahf 18; Ta-Ha 20"
+    },
+    {
+      "research_id": "Life Phases Overview:6",
+      "phase_id": 4,
+      "name": "Year of Grief — Divine Comfort",
+      "age_range_candidate": "50-51",
+      "ce_range_candidate": "620-621 CE",
+      "period": "Before Hijra",
+      "place": "Makkah → Ta'if → Heaven (Mi'raj)",
+      "learning_theme": "Greatest human losses; Ta'if rejection; divine comfort through Isra' wal Mi'raj",
+      "surah_context": "Ad-Duha 93; Al-Inshirah 94; Al-Isra' 17:1; An-Najm 53"
+    },
+    {
+      "research_id": "Life Phases Overview:7",
+      "phase_id": 5,
+      "name": "The Hijra — Migration & New Beginning",
+      "age_range_candidate": "52-53",
+      "ce_range_candidate": "622 CE",
+      "period": "Year 1 AH",
+      "place": "Makkah → Cave Thawr → Quba → Madinah",
+      "learning_theme": "The turning point of history; trust in Allah under existential threat",
+      "surah_context": "At-Tawbah 9:40; Ya-Sin 36:9"
+    },
+    {
+      "research_id": "Life Phases Overview:8",
+      "phase_id": 6,
+      "name": "Madinah — Building the Islamic State",
+      "age_range_candidate": "53-63",
+      "ce_range_candidate": "622-632 CE",
+      "period": "1-10 AH",
+      "place": "Madinah — and all of Arabia",
+      "learning_theme": "Community building; battles; treaties; diplomacy; letters to world rulers; expansion",
+      "surah_context": "Al-Baqarah 2; Al-Imran 3; Al-Anfal 8; Al-Ahzab 33; Al-Fath 48; Al-Ma'idah 5"
+    },
+    {
+      "research_id": "Life Phases Overview:9",
+      "phase_id": 7,
+      "name": "Completion — The Final Year & Farewell",
+      "age_range_candidate": "63",
+      "ce_range_candidate": "632 CE",
+      "period": "10-11 AH",
+      "place": "Arafat → Makkah → Madinah",
+      "learning_theme": "Mission complete; farewell to the Ummah; passing to Allah",
+      "surah_context": "Al-Ma'idah 5:3; An-Nasr 110; Al-Imran 3:144"
+    }
+  ]
+}
