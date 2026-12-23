@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#EEE8DC">
+  <meta name="description" content="An interactive chronological journey through 32 major moments of the Prophet Muhammad’s ﷺ life. Print a memory, follow its connections, and keep the lesson.">
+  <title>Sīrah Press — Every era leaves a trace</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-state="ready" class="is-loading">
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-label="Preparing the Sīrah Press">
+    <div class="loader-card">
+      <div class="loader-scene" aria-hidden="true">
+        <div class="loader-machine"><span class="loader-brand">سيرة</span><span class="loader-led"></span><span class="loader-slot"></span></div>
+        <div class="loader-paper"><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="loader-copy"><strong>Threading the journey</strong><span>SĪRAH PRESS · MEMORY ARCHIVE</span></div>
+      <div class="loader-progress" aria-hidden="true"><i></i></div>
+    </div>
+  </div>
+
+  <div class="app" id="app" aria-busy="true">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Sīrah Press home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 44" fill="none">
+            <path d="M11 3h18v29l-4.5-3.2L20 32l-4.5-3.2L11 32V3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="m20 9 1.7 4.3L26 15l-4.3 1.7L20 21l-1.7-4.3L14 15l4.3-1.7L20 9Z" fill="currentColor"/>
+            <path d="M15 25h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-type">Sīrah Press<small id="brandSub">MEMORY ARCHIVE · VOL. 02</small></span>
+      </a>
+      <div class="top-actions">
+        <button class="text-btn" id="sourcesBtn" type="button" data-i18n="sources">Sources</button>
+        <button class="text-btn" id="helpBtn" type="button" data-i18n="help">How to explore</button>
+        <button class="icon-btn" id="soundBtn" type="button" aria-label="Turn sound on" aria-pressed="false">
+          <svg id="soundIcon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9.5h4l5-4v13l-5-4H4v-5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m17 9 4 6m0-6-4 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero" aria-labelledby="heroTitle">
+      <svg class="hero-landscape" viewBox="0 0 1440 310" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="duneFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9BBA0" stop-opacity=".42"/><stop offset="1" stop-color="#C9BBA0" stop-opacity="0"/></linearGradient>
+          <radialGradient id="sunGlow"><stop offset="0" stop-color="#C06A4E" stop-opacity=".24"/><stop offset="1" stop-color="#C06A4E" stop-opacity="0"/></radialGradient>
+        </defs>
+        <circle cx="1180" cy="90" r="150" fill="url(#sunGlow)"/>
+        <circle cx="1180" cy="90" r="37" fill="none" stroke="#A65B45" stroke-opacity=".28"/>
+        <circle cx="1180" cy="90" r="28" fill="#A65B45" fill-opacity=".09"/>
+        <path d="M0 240C180 165 310 270 520 214c220-59 335-13 500 24 190 43 292-47 420-34v106H0Z" fill="url(#duneFade)"/>
+        <path d="M0 268c198-69 326 12 533-14 214-27 362-65 559-4 112 35 228 35 348-2v62H0Z" fill="#B8AA8E" fill-opacity=".13"/>
+        <g fill="#756A52" fill-opacity=".45">
+          <path d="m170 73 2 6 6 2-6 2-2 6-2-6-6-2 6-2 2-6Z"/>
+          <path d="m1040 48 1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5L1040 48Z"/>
+          <circle cx="920" cy="116" r="1.8"/><circle cx="1310" cy="146" r="1.5"/><circle cx="320" cy="126" r="1.4"/>
+        </g>
+      </svg>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span><b id="heroEyebrow">A living journey through the Sīrah</b></p>
+        <h1 id="heroTitle">Every era leaves a trace.</h1>
+        <p class="hero-lede" id="heroLede">Choose a moment. Turn the press. Let a story emerge—then keep the lesson it leaves behind.</p>
+        <div class="hero-actions">
+          <button class="primary-btn" id="startJourneyBtn" type="button"><span>Begin the journey</span><span aria-hidden="true">→</span></button>
+          <button class="secondary-btn" id="exploreFreelyBtn" type="button">Explore freely</button>
+        </div>
+      </div>
+      <div class="journey-progress" id="journeyProgress" style="--progress:0deg" role="img" aria-label="0 of 32 memories kept">
+        <div class="progress-ring"><div><strong id="progressCount">0</strong><span id="progressTotal">of 32</span></div></div>
+        <p><span data-i18n="memoriesCarried">Memories</span><br><span data-i18n="carried">carried</span></p>
+      </div>
+    </section>
+
+    <nav class="chapter-ribbon" id="chapterRibbon" aria-label="Phases of the journey"></nav>
+
+    <section class="journey-bar" id="journeyBar" aria-label="Continuous journey controls" hidden>
+      <div class="journey-bar-mode"><span class="journey-mode-dot" aria-hidden="true"></span><strong data-i18n="journeyMode">Journey mode</strong></div>
+      <div class="journey-bar-position">
+        <span id="journeyPosition">Memory 1 of 32</span>
+        <span id="journeyPhase">Formation</span>
+        <div class="journey-progress-track" aria-hidden="true"><i id="journeyProgressBar"></i></div>
+      </div>
+      <div class="journey-bar-actions">
+        <label class="auto-advance"><input type="checkbox" id="journeyAutoAdvance" checked><span data-i18n="autoAdvance">Continue after keeping</span></label>
+        <button class="icon-btn" id="journeyVoiceBtn" type="button" aria-label="Listen to this memory" title="Listen to this memory">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Z" stroke="currentColor" stroke-width="1.6"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <button class="journey-nav-btn" id="journeyPrevBtn" type="button" data-i18n="previous">Previous</button>
+        <button class="journey-nav-btn is-primary" id="journeyNextBtn" type="button" data-i18n="next">Next</button>
+        <button class="text-btn" id="journeyExitBtn" type="button" data-i18n="exitJourney">Exit journey</button>
+      </div>
+    </section>
+
+    <main class="workbench">
+      <aside class="memory-rail" aria-label="Choose a historical incident">
+        <div class="rail-controls">
+          <section class="lens-panel" aria-labelledby="lensTitle">
+            <div class="section-heading"><span class="section-kicker">01</span><h2 id="lensTitle" data-i18n="characterLens">Character lens</h2></div>
+            <p class="section-intro" data-i18n="lensIntro">Re-thread the journey through a virtue.</p>
+            <div class="trait-filters" id="traitFilters" role="group" aria-label="Filter memories by character trait"></div>
+            <p class="trait-note" id="traitNote">The whole journey, in chronological order.</p>
+          </section>
+
+          <section class="connection-panel" aria-labelledby="connectionTitle">
+            <div class="section-heading"><span class="section-kicker">02</span><h2 id="connectionTitle" data-i18n="threadFinder">Story threads</h2></div>
+            <div class="connection-selects">
+              <label><span data-i18n="threadFinder">Story threads</span><select id="threadFilter" aria-label="Filter by story thread"></select></label>
+              <label><span data-i18n="people">People</span><select id="peopleFilter" aria-label="Filter by person"></select></label>
+              <label><span data-i18n="quran">Qur’an</span><select id="quranFilter" aria-label="Filter by Qur’anic surah"></select></label>
+            </div>
+            <div class="active-filters" id="activeFilters" aria-live="polite"></div>
+          </section>
+        </div>
+
+        <section class="memory-spool" aria-labelledby="spoolTitle">
+          <div class="spool-head"><div><span class="section-kicker">03</span><h2 id="spoolTitle" data-i18n="memoryRibbon">Memory ribbon</h2></div><span id="memoryCount" aria-live="polite">32 memories</span></div>
+          <div class="memory-list" id="memoryList"></div>
+        </section>
+
+        <button class="next-memory" id="nextMemoryBtn" type="button"><span data-i18n="continueJourney">Continue the journey</span><span aria-hidden="true">→</span></button>
+      </aside>
+
+      <section class="machine-zone" aria-label="Sīrah Memory Press and printed story">
+        <div class="desk-note" aria-hidden="true"><span>A note on the desk</span><p>“And indeed, you are of a great moral character.”</p><small>QUR’AN 68:4</small></div>
+        <div class="paper-stack" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="desk-seal" aria-hidden="true"><span>SĪRAH</span><strong>سيرة</strong><span>PRESS</span></div>
+
+        <div class="machine" id="machine">
+          <div class="machine-side" aria-hidden="true"></div>
+          <div class="machine-shell">
+            <i class="screw screw-tl" aria-hidden="true"></i><i class="screw screw-tr" aria-hidden="true"></i>
+            <i class="screw screw-bl" aria-hidden="true"></i><i class="screw screw-br" aria-hidden="true"></i>
+            <div class="machine-brand"><strong>Sīrah Press</strong><span>مطبعة السيرة</span></div>
+            <div class="status-light" aria-hidden="true"></div>
+
+            <div class="machine-panel">
+              <div class="panel-display" aria-live="polite">
+                <span class="display-state" id="displayState">Ready</span>
+                <span class="display-memory" id="displayMemory">MEMORY 01 / 32</span>
+              </div>
+              <div class="selected-display">
+                <span id="displayEra">FORMATION · BEFORE THE REVELATION</span>
+                <strong id="displayTitle">The world before the light</strong>
+                <small id="displayPlace">Arabian Peninsula · Before 570 CE</small>
+              </div>
+              <div class="depth-control">
+                <span class="control-label" data-i18n="readingDepth">Reading depth</span>
+                <div class="depth-options" role="group" aria-label="Choose reading depth">
+                  <button type="button" data-depth="essence" aria-pressed="false">Essence</button>
+                  <button type="button" data-depth="story" aria-pressed="true">Story</button>
+                  <button type="button" data-depth="reflection" aria-pressed="false">Reflection</button>
+                </div>
+              </div>
+              <div class="machine-readout"><span id="displayTrait">Wisdom · Patience</span><span id="displayArabic">جزيرة العرب</span></div>
+            </div>
+
+            <div class="action-zone">
+              <button class="print-btn" id="printBtn" type="button"><span id="printBtnText">Print this memory</span><small id="printBtnHint">TURN THE PRESS</small></button>
+              <span class="action-hint" id="actionHint" aria-live="polite">Choose a depth, then print the story.</span>
+            </div>
+            <div class="paper-slot" aria-hidden="true"><div class="roller"></div></div>
+            <div class="machine-footer" aria-hidden="true"><span>LOCAL MEMORY WORKSHOP</span><span class="vents"><i></i><i></i><i></i><i></i></span><span>NO. 002</span></div>
+          </div>
+        </div>
+
+        <div class="paper-anchor" id="paperAnchor">
+          <div class="paper-feed" id="paperFeed">
+            <div class="tear-strip" id="tearStrip">
+              <div class="tear-grip" id="tearGrip" role="button" tabindex="0" aria-label="Drag right to tear the printed memory">
+                <span id="tearGripText">Hold the perforation · drag right to tear</span>
+                <span class="tear-seam" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="tear-gap" aria-hidden="true"></div>
+            <div class="tear-front" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="paper-roll" id="paperRoll">
+              <article class="receipt" id="proofPaper" aria-label="Printed memory preview"></article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="folio-zone" aria-label="Your collected memories">
+        <div class="folio" id="folioTarget">
+          <div class="folio-clip" aria-hidden="true"></div>
+          <div class="folio-head">
+            <div><span data-i18n="folio">Your keepsake folio</span><small data-i18n="folioSub">Memories you have carried</small></div>
+            <strong id="folioCount">0</strong>
+          </div>
+          <div class="folio-scroll" id="folioScroll" tabindex="0" aria-label="Collected memories, scrollable">
+            <div class="folio-empty" id="folioEmpty">
+              <div class="empty-emblem" aria-hidden="true">✦</div>
+              <strong>A place for what stays.</strong>
+              <p>Print a memory, tear the receipt, and place it here.</p>
+            </div>
+            <div class="folio-list" id="folioList"></div>
+          </div>
+          <div class="folio-footer"><span id="folioProgressText">0 of 32 memories</span><button id="clearFolioBtn" type="button" data-i18n="resetFolio">Reset folio</button></div>
+        </div>
+        <section class="trait-stamps" aria-labelledby="stampsTitle">
+          <div class="stamps-head"><span class="section-kicker">04</span><h2 id="stampsTitle" data-i18n="characterMarks">Character marks</h2></div>
+          <p data-i18n="stampsIntro">Each kept memory leaves a mark.</p>
+          <div class="stamp-grid" id="traitStamps"></div>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <div><span class="footer-star" aria-hidden="true">✦</span><p>Made for reflection, not spectacle. No faces, no invented dialogue—only the journey and its lessons.</p></div>
+      <button type="button" id="footerSourcesBtn" data-i18n="sourceNote">Read the source note</button>
+    </footer>
+  </div>
+
+  <dialog id="storyDialog" class="story-dialog" aria-labelledby="storyTitle">
+    <div class="dialog-head">
+      <div><span class="dialog-kicker" id="storyKicker">MEMORY 01</span><h2 id="storyTitle">The world before the light</h2><p id="storyMeta">Arabian Peninsula · Before 570 CE</p></div>
+      <button class="close-btn" type="button" data-close="storyDialog" aria-label="Close full story">×</button>
+    </div>
+    <div class="dialog-body" id="storyBody"></div>
+    <div class="dialog-actions">
+      <button class="secondary-btn" id="storyRemoveBtn" type="button" hidden>Remove from folio</button>
+      <button class="secondary-btn" id="storyListenBtn" type="button">Listen</button>
+      <button class="primary-btn" id="storyPrintBtn" type="button">Print this memory</button>
+    </div>
+  </dialog>
+
+  <dialog id="helpDialog" aria-labelledby="helpTitle">
+    <div class="dialog-head">
+      <div><span class="dialog-kicker">A SMALL GUIDE</span><h2 id="helpTitle" data-i18n="helpTitle">How to explore</h2><p id="helpIntro" data-i18n="helpIntro">The press is designed to be touched, tried, and carried.</p></div>
+      <button class="close-btn" type="button" data-close="helpDialog" aria-label="Close help">×</button>
+    </div>
+    <div class="dialog-body">
+      <ol class="help-list">
+        <li><strong data-i18n="helpJourneyTitle">Travel continuously</strong><span data-i18n="helpJourney">Begin the journey for a continuous chronological path. The next memory appears after you keep a receipt.</span></li>
+        <li><strong data-i18n="helpFiltersTitle">Follow the connections</strong><span data-i18n="helpFilters">Explore freely with phases, story threads, people, character lenses and Qur’anic references. Every connection opens another part of the journey.</span></li>
+        <li><strong data-i18n="helpDepthTitle">Choose a reading depth</strong><span data-i18n="helpDepth">Essence is brief; Story adds context; Reflection adds a character thread and a question to carry.</span></li>
+        <li><strong data-i18n="helpPrintTitle">Print the memory</strong><span data-i18n="helpPrint">The receipt emerges from the press.</span></li>
+        <li><strong data-i18n="helpTearTitle">Tear and keep</strong><span data-i18n="helpTear">Drag the perforation, then place the receipt in your folio. Buttons offer the same flow for keyboard users.</span></li>
+        <li><strong data-i18n="helpStoryTitle">Reopen a memory</strong><span data-i18n="helpStory">Open any kept memory to revisit its full story, connections and source.</span></li>
+      </ol>
+      <p class="dialog-note" data-i18n="localOnly">Your folio is saved only in this browser. Nothing is uploaded.</p>
+    </div>
+  </dialog>
+
+  <dialog id="sourcesDialog" aria-labelledby="sourcesTitle">
+    <div class="dialog-head">
+      <div><span class="dialog-kicker">SOURCE NOTE</span><h2 id="sourcesTitle" data-i18n="sourceNote">Grounded in the journey</h2><p data-i18n="sourceIntro">A transparent foundation for the stories.</p></div>
+      <button class="close-btn" type="button" data-close="sourcesDialog" aria-label="Close source note">×</button>
+    </div>
+    <div class="dialog-body">
+      <div class="source-card">
+        <span data-i18n="primarySource">PRIMARY SOURCE</span>
+        <h3>Ar-Raheeq Al-Makhtum — The Sealed Nectar</h3>
+        <p>By Saifur Rahman Al-Mubarakpuri. The incident summaries are adapted from the English text. Page references use the page numbers of the supplied 324-page PDF.</p>
+      </div>
+      <div class="source-card">
+        <span>RESEARCH MAP</span>
+        <h3>63 Years Seerah Research</h3>
+        <p>The consolidated research repository was used to identify additional incidents, people, character lenses and source candidates. Its own warning is retained: the material is a draft research index, not publication-cleared scholarship.</p>
+      </div>
+      <div class="source-card">
+        <span>QUR’ANIC REFERENCES</span>
+        <h3 data-i18n="quranNoteTitle">Related passages, not invented quotations</h3>
+        <p>Each connection is labelled as a direct event reference, context, ethical theme or item under review. The site does not present paraphrased summaries as direct translations.</p>
+      </div>
+      <div class="source-card">
+        <span>VISUAL & NARRATIVE CARE</span>
+        <h3 data-i18n="visualNoteTitle">No faces. No depiction. No invented dialogue.</h3>
+        <p>The Prophet Muhammad ﷺ is never visually depicted. Historical moments are described in third-person summary, without reconstructed conversations or physical portrayal.</p>
+      </div>
+      <div class="research-note">
+        <strong data-i18n="researchStatus">Research note</strong>
+        <p data-i18n="researchStatusCopy">This expanded edition uses the consolidated research as a source map. Chronology is qualified where disputed, and Qur’anic connections are labelled by relationship type.</p>
+        <small data-i18n="comparison">Original edition preserved separately</small>
+      </div>
+      <div id="sourceIndex" class="source-index"></div>
+    </div>
+  </dialog>
+
+  <dialog id="journeyCompleteDialog" aria-labelledby="journeyCompleteTitle">
+    <div class="dialog-head">
+      <div><span class="dialog-kicker">32 / 32</span><h2 id="journeyCompleteTitle" data-i18n="journeyComplete">Journey complete</h2><p id="journeyCompleteCopy" data-i18n="journeyCompleteCopy">You have travelled through all 32 memories. Your folio holds the lessons you chose to keep.</p></div>
+      <button class="close-btn" type="button" data-close="journeyCompleteDialog" aria-label="Close">×</button>
+    </div>
+    <div class="dialog-actions">
+      <button class="secondary-btn" id="journeyRestartBtn" type="button" data-i18n="restartJourney">Begin again</button>
+      <button class="primary-btn" id="journeyViewFolioBtn" type="button" data-i18n="viewFolio">View folio</button>
+    </div>
+  </dialog>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="tearDebris" class="tear-debris" aria-hidden="true"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
