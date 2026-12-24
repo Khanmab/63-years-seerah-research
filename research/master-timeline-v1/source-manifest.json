@@ -1,0 +1,137 @@
+{
+  "source_commit": "a68048b50e89cfd4343f62486c1e1715b52dde19",
+  "files": [
+    {
+      "path": "research/additional_historical_events.json",
+      "git_blob_sha": "0d6f7e84b4ba152c4ccf2466007d36ad311ba590",
+      "sha256": "53562fe2949b1cc487af528e98e4e2925d06b97454a756bd095bf48760891c82",
+      "records": 26
+    },
+    {
+      "path": "research/character_lenses.json",
+      "git_blob_sha": "a25bdde5d0cebb03106b08e5c9a2d85650a844f4",
+      "sha256": "fcb532990cca12dbb6da6c918946a61ad7d99c9ed34f1e4b49a2a86a5207b5f7",
+      "records": 10
+    },
+    {
+      "path": "research/companions.json",
+      "git_blob_sha": "52b84898a8098eb0db01c0cb2b2fa4109e05d5b2",
+      "sha256": "1410524f34dcc15de806b72525601c2f4cc176be5dc79a40076428ef007fd2d6",
+      "records": 50
+    },
+    {
+      "path": "research/dua_topics.json",
+      "git_blob_sha": "d889ef03d91b691f7855ae7db5c898c8f264d0e0",
+      "sha256": "9b76712ca0471abe6412c189b5ed3bd46f57f690a05c36268c6cb8834f062341",
+      "records": 12
+    },
+    {
+      "path": "research/early_witness_sources.json",
+      "git_blob_sha": "254cedd64e8da98f727c97b9343eff100296b786",
+      "sha256": "81be0cc517ce5096e77ef7290485faa60dec80e82b8e7bc3c1b2f0523201e795",
+      "records": 7
+    },
+    {
+      "path": "research/event-map.json",
+      "git_blob_sha": "124686ee896cf2df6553ecd3133696c51c82e4e9",
+      "sha256": "a2e27c9e032d7b4ee0aaade96a86e6cd06110f73a5b3089fc92d08661f438441",
+      "records": 30
+    },
+    {
+      "path": "research/geography.json",
+      "git_blob_sha": "8279b33ec8caad1638bcd931143614b6a10a83d1",
+      "sha256": "7a7024bc7a94458f813c91cf8e45896da2d887f3fa57eb22ca22c1cb403d82e4",
+      "records": 15
+    },
+    {
+      "path": "research/hadith_reference_index.json",
+      "git_blob_sha": "08799591193dbf16f11a0b75df95c23e785d713c",
+      "sha256": "fa28b8e2d51b77f3b77581ce365cd8aa6c5cd6acb684740ec85d34fd2bf2bc46",
+      "records": 24
+    },
+    {
+      "path": "research/life_phases.json",
+      "git_blob_sha": "ff0f112eb520f7cc88ac8a98d12f67b8c92c4f99",
+      "sha256": "c5a8e97649ce67c47841d3a363901c73066298e1954a2eedbfd261bdb558c1ab",
+      "records": 7
+    },
+    {
+      "path": "research/master-timeline.json",
+      "git_blob_sha": "84a6a5ccc38d234c0aeddd6f28b7216b54712bcb",
+      "sha256": "7059368c970fea7e452241da13e40bf98b7a26d145c8f65193a2a9b1a40bcf56",
+      "records": 36
+    },
+    {
+      "path": "research/miracles_and_signs.json",
+      "git_blob_sha": "6bcf481abb51fb071bd08c17788721f3f3112b90",
+      "sha256": "4a1e1f9412d5e37f657c6287ab2aa945ab55c2512d7a860aa961999985285dd5",
+      "records": 15
+    },
+    {
+      "path": "research/post_lifetime_context.json",
+      "git_blob_sha": "097f632e371c848880fd5522828d007dabdcfa25",
+      "sha256": "9a1697d37276e2d86e43c3b072b62e4eab032a6c29aa3eabd45b835522b4c893",
+      "records": 21
+    },
+    {
+      "path": "research/quran_prophet_story_context.json",
+      "git_blob_sha": "db765b4adea463c99a5ed58945e4953ae0451002",
+      "sha256": "40579550f693725b4900f86103b9d14286f184e436955b29ff60d9aa54caf218",
+      "records": 26
+    },
+    {
+      "path": "research/reported_emotional_moments.json",
+      "git_blob_sha": "f26b12b8ad034d859e60881bedf72938eb31aa36",
+      "sha256": "7769fc7b653c82414cfa93fdbd259acfacf32122547fc5cc2a62b94a8959720d",
+      "records": 13
+    },
+    {
+      "path": "research/revelation-index.json",
+      "git_blob_sha": "82cefb7c56ce62b66173d54baed15b4c735a5bf5",
+      "sha256": "84c8b9a9aca0e4872b58c2d67cbb52c2b0c32b1262fa92197aa7cf022ba7399f",
+      "records": 114
+    },
+    {
+      "path": "research/shamail_character.json",
+      "git_blob_sha": "1d34e9b8e3e0afc749359fdba2835dc28a664b7d",
+      "sha256": "4ab6511570e6f6b05885b567da3fbaa888df441b3f09f989e772354499c67baf",
+      "records": 17
+    },
+    {
+      "path": "research/tafsir_reference_index.json",
+      "git_blob_sha": "d0c7ce9264e53bb36c5541d61f01a92d5ca96562",
+      "sha256": "a3af2db3c3d0270d4c7d4cc15e18cba4b88a96c9ca5e25c65a1dd8e8698cdcff",
+      "records": 13
+    },
+    {
+      "path": "research/world_context.json",
+      "git_blob_sha": "b4530e0d288a9aa808c8940b12f4fa2b4c80d7d5",
+      "sha256": "6f7f45e2a1eddb586633b5d60e8558471e9c7d3ea326a3b0559aec706264a66f",
+      "records": 27
+    },
+    {
+      "path": "research/yasir-qadhi-full-series/lecture-evidence-register.json",
+      "git_blob_sha": "0f0474ce1f43d21e109d4c855b22bbb05f69fef0",
+      "sha256": "8520dea882f14ffdc8300c1e8e247b9457add1dc54acb31e9f943cda27b43718",
+      "records": 104
+    },
+    {
+      "path": "reviews/v2.1/expansion-candidates.json",
+      "git_blob_sha": "8dd6a20b496e9559bf02a45d5be5fcb548235ed3",
+      "sha256": "4d14bdcd40bf5cf2ff9f0e33198411ebc3c40ab3a573c00d278c3b83e284c599",
+      "records": 5
+    },
+    {
+      "path": "reviews/v2.1/incident-audit.json",
+      "git_blob_sha": "c5b8cbea95db0588be99e2f033c8cb34c59a50b7",
+      "sha256": "620819687b5822ebb4597842308e59905064217eaaf52305f92e3760627d4de2",
+      "records": 32
+    },
+    {
+      "path": "reviews/v2.1/quran-connection-audit.json",
+      "git_blob_sha": "c14e1839debd522340a783e0c45dd2343370939d",
+      "sha256": "7f1fbf577a9f9955bcf366f225a03d4e61c4c73a961924fab06902b4c4b35f56",
+      "records": 63
+    }
+  ]
+}

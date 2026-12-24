@@ -1,0 +1,3014 @@
+{
+  "status": "106 distinct learning entries including context, grouped events, reflections and held research; not 106 independently verified historical incidents",
+  "records": [
+    {
+      "id": "I001",
+      "parent_milestone_id": "M01",
+      "sequence_within_milestone": 1,
+      "title": "Arabian society and religious traditions",
+      "description": "Introduce varied religious traditions, clan affiliation, trade and pilgrimage without stereotyping.",
+      "person_ids": [],
+      "layer_ids": [
+        "life",
+        "community",
+        "places"
+      ],
+      "source_ids": [
+        "E001",
+        "V01",
+        "YQ003",
+        "YQ004"
+      ],
+      "track_type": "context",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Before birth",
+      "parent_period_label": "Before c. 570 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I002",
+      "parent_milestone_id": "M01",
+      "sequence_within_milestone": 2,
+      "title": "The Byzantine and Persian world",
+      "description": "Place Arabia within a wider regional setting; world events are parallel context, not events in his life.",
+      "person_ids": [],
+      "layer_ids": [
+        "life",
+        "places"
+      ],
+      "source_ids": [
+        "MT001",
+        "W02"
+      ],
+      "track_type": "context",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Before birth",
+      "parent_period_label": "Before c. 570 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I003",
+      "parent_milestone_id": "M02",
+      "sequence_within_milestone": 1,
+      "title": "Banu Hashim and genealogy",
+      "description": "Introduce the immediate family tradition; longer ancestry has differing levels of certainty.",
+      "person_ids": [
+        "P037"
+      ],
+      "layer_ids": [
+        "family",
+        "people"
+      ],
+      "source_ids": [
+        "E002",
+        "YQ005"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Before birth",
+      "parent_period_label": "Before / around c. 570 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I004",
+      "parent_milestone_id": "M02",
+      "sequence_within_milestone": 2,
+      "title": "Zamzam and the sanctuary",
+      "description": "Present traditional sanctuary history and its relation to Makkah as inherited background.",
+      "person_ids": [
+        "P037"
+      ],
+      "layer_ids": [
+        "places",
+        "quran"
+      ],
+      "source_ids": [
+        "YQ005",
+        "MI03"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Before birth",
+      "parent_period_label": "Before / around c. 570 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I005",
+      "parent_milestone_id": "M02",
+      "sequence_within_milestone": 3,
+      "title": "The Year of the Elephant",
+      "description": "Separate the Qur'anic reference from the traditional association with the birth period; precise dating contested.",
+      "person_ids": [
+        "P037"
+      ],
+      "layer_ids": [
+        "life",
+        "quran",
+        "places"
+      ],
+      "source_ids": [
+        "MT002",
+        "E002",
+        "YQ006"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Before birth",
+      "parent_period_label": "Before / around c. 570 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I006",
+      "parent_milestone_id": "M02",
+      "sequence_within_milestone": 4,
+      "title": "Abdullah and Aminah",
+      "description": "Family background and traditional account of his father's death before birth.",
+      "person_ids": [
+        "P038",
+        "P051"
+      ],
+      "layer_ids": [
+        "family",
+        "people"
+      ],
+      "source_ids": [
+        "E002",
+        "MT002",
+        "V02",
+        "YQ005",
+        "YQ006"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Before birth",
+      "parent_period_label": "Before / around c. 570 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I007",
+      "parent_milestone_id": "M03",
+      "sequence_within_milestone": 1,
+      "title": "Birth in Makkah",
+      "description": "Introduce the birth and family setting; exact date remains disputed.",
+      "person_ids": [
+        "P037",
+        "P038",
+        "P051",
+        "P015"
+      ],
+      "layer_ids": [
+        "life",
+        "family",
+        "people"
+      ],
+      "source_ids": [
+        "MT002",
+        "V02",
+        "YQ006"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Age 0",
+      "parent_period_label": "c. 570–571 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I008",
+      "parent_milestone_id": "M04",
+      "sequence_within_milestone": 1,
+      "title": "Infancy and care of Barakah",
+      "description": "Introduce Barakah's lifelong family connection; exact earliest encounter not dated.",
+      "person_ids": [
+        "P015",
+        "P038"
+      ],
+      "layer_ids": [
+        "family",
+        "people",
+        "character"
+      ],
+      "source_ids": [
+        "CP15",
+        "V02"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 0–5",
+      "parent_period_label": "Childhood",
+      "suggested_character_lenses_from_parent": [
+        "care",
+        "kindness"
+      ]
+    },
+    {
+      "id": "I009",
+      "parent_milestone_id": "M04",
+      "sequence_within_milestone": 2,
+      "title": "Halimah and foster care",
+      "description": "Traditional foster-care account; avoid weak miracle embellishment.",
+      "person_ids": [
+        "P052",
+        "P038"
+      ],
+      "layer_ids": [
+        "family",
+        "people",
+        "places"
+      ],
+      "source_ids": [
+        "MT003",
+        "E003",
+        "YQ007"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 0–5",
+      "parent_period_label": "Childhood",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I010",
+      "parent_milestone_id": "M05",
+      "sequence_within_milestone": 1,
+      "title": "Loss of Aminah",
+      "description": "Traditional childhood bereavement and the continued care of family.",
+      "person_ids": [
+        "P038",
+        "P015"
+      ],
+      "layer_ids": [
+        "life",
+        "family",
+        "character"
+      ],
+      "source_ids": [
+        "MT004",
+        "E003",
+        "YQ007"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 6–8",
+      "parent_period_label": "Childhood",
+      "suggested_character_lenses_from_parent": [
+        "resilience",
+        "care",
+        "grief"
+      ]
+    },
+    {
+      "id": "I011",
+      "parent_milestone_id": "M05",
+      "sequence_within_milestone": 2,
+      "title": "Care of Abd al-Muttalib",
+      "description": "Grandfather's guardianship after the loss of his mother.",
+      "person_ids": [
+        "P037"
+      ],
+      "layer_ids": [
+        "family",
+        "people"
+      ],
+      "source_ids": [
+        "MT004",
+        "MT005",
+        "YQ007"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 6–8",
+      "parent_period_label": "Childhood",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I012",
+      "parent_milestone_id": "M05",
+      "sequence_within_milestone": 3,
+      "title": "Abu Talib's guardianship",
+      "description": "Transfer of care after the grandfather's death; familial support continues into adulthood.",
+      "person_ids": [
+        "P036"
+      ],
+      "layer_ids": [
+        "family",
+        "people",
+        "character"
+      ],
+      "source_ids": [
+        "MT005",
+        "E003",
+        "YQ007"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 6–8",
+      "parent_period_label": "Childhood",
+      "suggested_character_lenses_from_parent": [
+        "resilience",
+        "care",
+        "grief"
+      ]
+    },
+    {
+      "id": "I013",
+      "parent_milestone_id": "M06",
+      "sequence_within_milestone": 1,
+      "title": "Youth and shepherding",
+      "description": "Reported work and livelihood as a lesson on responsibility.",
+      "person_ids": [
+        "P036"
+      ],
+      "layer_ids": [
+        "life",
+        "character"
+      ],
+      "source_ids": [
+        "E004",
+        "YQ008"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Youth",
+      "parent_period_label": "Before marriage",
+      "suggested_character_lenses_from_parent": [
+        "integrity",
+        "justice",
+        "responsibility"
+      ]
+    },
+    {
+      "id": "I014",
+      "parent_milestone_id": "M06",
+      "sequence_within_milestone": 2,
+      "title": "Early travel traditions",
+      "description": "Surviving reports about youth and travel differ; Bahira details require independent authentication.",
+      "person_ids": [
+        "P036"
+      ],
+      "layer_ids": [
+        "life",
+        "places"
+      ],
+      "source_ids": [
+        "MT006",
+        "YQ008",
+        "YQ009"
+      ],
+      "track_type": "research_only",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "research_only",
+      "parent_age_label": "Youth",
+      "parent_period_label": "Before marriage",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I015",
+      "parent_milestone_id": "M06",
+      "sequence_within_milestone": 3,
+      "title": "Hilf al-Fudul",
+      "description": "Traditional justice-pact participation; date and legal implications require review.",
+      "person_ids": [],
+      "layer_ids": [
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "E004",
+        "V03",
+        "YQ008"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Youth",
+      "parent_period_label": "Before marriage",
+      "suggested_character_lenses_from_parent": [
+        "integrity",
+        "justice",
+        "responsibility"
+      ]
+    },
+    {
+      "id": "I016",
+      "parent_milestone_id": "M07",
+      "sequence_within_milestone": 1,
+      "title": "Trade and marriage to Khadijah",
+      "description": "Present the traditional marriage at about age 25 without invented dialogue or weak travel stories.",
+      "person_ids": [
+        "P011"
+      ],
+      "layer_ids": [
+        "family",
+        "people",
+        "character"
+      ],
+      "source_ids": [
+        "MT007",
+        "E004",
+        "V03",
+        "YQ009"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 25–35",
+      "parent_period_label": "c. 595 CE onward",
+      "suggested_character_lenses_from_parent": [
+        "trustworthiness",
+        "family_care"
+      ]
+    },
+    {
+      "id": "I017",
+      "parent_milestone_id": "M07",
+      "sequence_within_milestone": 2,
+      "title": "Children and household",
+      "description": "Introduce Qasim, Zaynab, Ruqayyah, Umm Kulthum, Fatimah and Abdullah; individual birth dates not assigned.",
+      "person_ids": [
+        "P011",
+        "P013",
+        "P055",
+        "P056",
+        "P057",
+        "P058",
+        "P059"
+      ],
+      "layer_ids": [
+        "family",
+        "people"
+      ],
+      "source_ids": [
+        "V03",
+        "YQ009",
+        "CP13"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 25–35",
+      "parent_period_label": "c. 595 CE onward",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I018",
+      "parent_milestone_id": "M07",
+      "sequence_within_milestone": 3,
+      "title": "Zayd joins the household",
+      "description": "Separate the earlier family relationship from later Qur'anic naming legislation.",
+      "person_ids": [
+        "P033"
+      ],
+      "layer_ids": [
+        "family",
+        "people",
+        "character"
+      ],
+      "source_ids": [
+        "YQ010",
+        "X01",
+        "CP33"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 25–35",
+      "parent_period_label": "c. 595 CE onward",
+      "suggested_character_lenses_from_parent": [
+        "trustworthiness",
+        "family_care"
+      ]
+    },
+    {
+      "id": "I019",
+      "parent_milestone_id": "M07",
+      "sequence_within_milestone": 4,
+      "title": "Ali's family relationship",
+      "description": "Cousin and later household member; earliest relationship not precisely dated.",
+      "person_ids": [
+        "P004",
+        "P036"
+      ],
+      "layer_ids": [
+        "family",
+        "people"
+      ],
+      "source_ids": [
+        "CP04",
+        "V03"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 25–35",
+      "parent_period_label": "c. 595 CE onward",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I020",
+      "parent_milestone_id": "M08",
+      "sequence_within_milestone": 1,
+      "title": "Rebuilding the Ka'bah",
+      "description": "Introduce the traditional reconstruction of the sanctuary.",
+      "person_ids": [],
+      "layer_ids": [
+        "places",
+        "community"
+      ],
+      "source_ids": [
+        "MT008",
+        "V04",
+        "YQ009"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Around age 35",
+      "parent_period_label": "c. 605 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I021",
+      "parent_milestone_id": "M08",
+      "sequence_within_milestone": 2,
+      "title": "Arbitration of the Black Stone",
+      "description": "Teach the attributed example of fairness and trust; 4:58 is an ethical link, not a direct event reference.",
+      "person_ids": [],
+      "layer_ids": [
+        "community",
+        "character",
+        "quran"
+      ],
+      "source_ids": [
+        "MT008",
+        "V04",
+        "YQ009"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Around age 35",
+      "parent_period_label": "c. 605 CE",
+      "suggested_character_lenses_from_parent": [
+        "fairness",
+        "wisdom"
+      ]
+    },
+    {
+      "id": "I022",
+      "parent_milestone_id": "M09",
+      "sequence_within_milestone": 1,
+      "title": "Retreat at Hira",
+      "description": "Traditional account of spiritual retreat before revelation.",
+      "person_ids": [
+        "P011"
+      ],
+      "layer_ids": [
+        "life",
+        "places",
+        "character"
+      ],
+      "source_ids": [
+        "E005",
+        "V05",
+        "YQ010"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Around age 40",
+      "parent_period_label": "c. 610 CE",
+      "suggested_character_lenses_from_parent": [
+        "trust",
+        "awe",
+        "support"
+      ]
+    },
+    {
+      "id": "I023",
+      "parent_milestone_id": "M09",
+      "sequence_within_milestone": 2,
+      "title": "First revelation",
+      "description": "The opening of al-Alaq is associated with the first revelation in the traditional account.",
+      "person_ids": [
+        "P011",
+        "P053"
+      ],
+      "layer_ids": [
+        "life",
+        "quran",
+        "people"
+      ],
+      "source_ids": [
+        "MT009",
+        "E005",
+        "V05",
+        "YQ010",
+        "H003"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Around age 40",
+      "parent_period_label": "c. 610 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I024",
+      "parent_milestone_id": "M09",
+      "sequence_within_milestone": 3,
+      "title": "Khadijah's support and Waraqah",
+      "description": "Distinguish the household support and the early report of consultation with Waraqah.",
+      "person_ids": [
+        "P011",
+        "P053"
+      ],
+      "layer_ids": [
+        "family",
+        "people",
+        "character"
+      ],
+      "source_ids": [
+        "MT010",
+        "V05",
+        "YQ010"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Around age 40",
+      "parent_period_label": "c. 610 CE",
+      "suggested_character_lenses_from_parent": [
+        "trust",
+        "awe",
+        "support"
+      ]
+    },
+    {
+      "id": "I025",
+      "parent_milestone_id": "M09",
+      "sequence_within_milestone": 4,
+      "title": "Pause and renewal of revelation",
+      "description": "Connect the return of revelation to al-Muddaththir in attributed reports; exact pause length disputed.",
+      "person_ids": [],
+      "layer_ids": [
+        "life",
+        "quran"
+      ],
+      "source_ids": [
+        "E006",
+        "V06",
+        "YQ011"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Around age 40",
+      "parent_period_label": "c. 610 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I026",
+      "parent_milestone_id": "M10",
+      "sequence_within_milestone": 1,
+      "title": "First believers in the household",
+      "description": "Khadijah, Ali and Zayd appear in accounts of the earliest believing household.",
+      "person_ids": [
+        "P011",
+        "P004",
+        "P033"
+      ],
+      "layer_ids": [
+        "family",
+        "people",
+        "community"
+      ],
+      "source_ids": [
+        "MT010",
+        "MT011",
+        "E007",
+        "V07",
+        "YQ012"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 40–43",
+      "parent_period_label": "c. 610–613 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I027",
+      "parent_milestone_id": "M10",
+      "sequence_within_milestone": 2,
+      "title": "Abu Bakr and early believing friends",
+      "description": "Personal relationship predates conversion; connect early outreach and community formation without fixed ranking.",
+      "person_ids": [
+        "P001",
+        "P003",
+        "P005",
+        "P006",
+        "P007",
+        "P008",
+        "P009",
+        "P010"
+      ],
+      "layer_ids": [
+        "people",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "MT011",
+        "E007",
+        "V07",
+        "YQ012",
+        "CP01",
+        "CP03",
+        "CP05",
+        "CP06",
+        "CP07",
+        "CP08",
+        "CP09",
+        "CP10"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 40–43",
+      "parent_period_label": "c. 610–613 CE",
+      "suggested_character_lenses_from_parent": [
+        "knowledge",
+        "trustworthiness"
+      ]
+    },
+    {
+      "id": "I028",
+      "parent_milestone_id": "M10",
+      "sequence_within_milestone": 3,
+      "title": "Early teaching and Dar al-Arqam",
+      "description": "Introductory learning and early community support; timing of individual participation remains uncertain.",
+      "person_ids": [
+        "P019",
+        "P028",
+        "P039",
+        "P041",
+        "P054"
+      ],
+      "layer_ids": [
+        "people",
+        "quran",
+        "community"
+      ],
+      "source_ids": [
+        "E007",
+        "V07",
+        "YQ012",
+        "YQ013"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 40–43",
+      "parent_period_label": "c. 610–613 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I029",
+      "parent_milestone_id": "M11",
+      "sequence_within_milestone": 1,
+      "title": "Invitation to relatives and public call",
+      "description": "Traditional transition to open invitation at Safa; precise date approximate.",
+      "person_ids": [
+        "P036",
+        "P030"
+      ],
+      "layer_ids": [
+        "life",
+        "people",
+        "community"
+      ],
+      "source_ids": [
+        "MT012",
+        "E008",
+        "V08",
+        "YQ012",
+        "YQ013"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 43–45",
+      "parent_period_label": "c. 613–615 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I030",
+      "parent_milestone_id": "M11",
+      "sequence_within_milestone": 2,
+      "title": "Opposition and proposed compromises",
+      "description": "Frame pressures on the community and principles of conviction; surah association is a candidate.",
+      "person_ids": [
+        "P036",
+        "P049"
+      ],
+      "layer_ids": [
+        "people",
+        "quran",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "E009",
+        "V09",
+        "YQ013"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 43–45",
+      "parent_period_label": "c. 613–615 CE",
+      "suggested_character_lenses_from_parent": [
+        "courage",
+        "patience",
+        "dignity"
+      ]
+    },
+    {
+      "id": "I031",
+      "parent_milestone_id": "M11",
+      "sequence_within_milestone": 3,
+      "title": "Bilal and vulnerable believers",
+      "description": "Non-graphic account of persecution and dignity of early believers.",
+      "person_ids": [
+        "P016",
+        "P017",
+        "P018",
+        "P020",
+        "P028",
+        "P041"
+      ],
+      "layer_ids": [
+        "people",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "MT013",
+        "E010",
+        "V09",
+        "YQ014"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 43–45",
+      "parent_period_label": "c. 613–615 CE",
+      "suggested_character_lenses_from_parent": [
+        "courage",
+        "patience",
+        "dignity"
+      ]
+    },
+    {
+      "id": "I032",
+      "parent_milestone_id": "M11",
+      "sequence_within_milestone": 4,
+      "title": "Debated early Makkan reports",
+      "description": "Lecture 16 examines source transmission and authenticity disputes; exclude contested story from mainstream display.",
+      "person_ids": [],
+      "layer_ids": [
+        "quran",
+        "life"
+      ],
+      "source_ids": [
+        "YQ016"
+      ],
+      "track_type": "research_only",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "research_only",
+      "parent_age_label": "Ages 43–45",
+      "parent_period_label": "c. 613–615 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I033",
+      "parent_milestone_id": "M12",
+      "sequence_within_milestone": 1,
+      "title": "First Abyssinian migration",
+      "description": "Early refuge for some followers; distinguish participants from later migration.",
+      "person_ids": [
+        "P003",
+        "P056",
+        "P014"
+      ],
+      "layer_ids": [
+        "places",
+        "people",
+        "diplomacy"
+      ],
+      "source_ids": [
+        "MT014",
+        "E011",
+        "V10",
+        "YQ015"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 45–47",
+      "parent_period_label": "From c. 615 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I034",
+      "parent_milestone_id": "M12",
+      "sequence_within_milestone": 2,
+      "title": "Ja'far and later migration",
+      "description": "Distinguish a subsequent migration and accounts of refuge in Abyssinia.",
+      "person_ids": [
+        "P031",
+        "P014",
+        "P060",
+        "P075"
+      ],
+      "layer_ids": [
+        "places",
+        "people",
+        "diplomacy"
+      ],
+      "source_ids": [
+        "E011",
+        "V10",
+        "YQ017"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 45–47",
+      "parent_period_label": "From c. 615 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I035",
+      "parent_milestone_id": "M12",
+      "sequence_within_milestone": 3,
+      "title": "Audience with Najashi and Maryam",
+      "description": "Reported recitation in an audience; historical use of Maryam is not an assertion of its revelation occasion.",
+      "person_ids": [
+        "P031",
+        "P060"
+      ],
+      "layer_ids": [
+        "quran",
+        "people",
+        "diplomacy"
+      ],
+      "source_ids": [
+        "V10",
+        "YQ017"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 45–47",
+      "parent_period_label": "From c. 615 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I036",
+      "parent_milestone_id": "M13",
+      "sequence_within_milestone": 1,
+      "title": "Hamzah accepts Islam",
+      "description": "Separate earlier uncle relationship from conversion and growing community support.",
+      "person_ids": [
+        "P030"
+      ],
+      "layer_ids": [
+        "people",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "MT015",
+        "E012",
+        "V11",
+        "YQ018"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 45–47",
+      "parent_period_label": "c. 615–617 CE",
+      "suggested_character_lenses_from_parent": [
+        "courage",
+        "commitment"
+      ]
+    },
+    {
+      "id": "I037",
+      "parent_milestone_id": "M13",
+      "sequence_within_milestone": 2,
+      "title": "Umar accepts Islam",
+      "description": "Separate conversion from earlier contacts; dates and narrative variants need checking.",
+      "person_ids": [
+        "P002"
+      ],
+      "layer_ids": [
+        "people",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "MT016",
+        "E012",
+        "V11",
+        "YQ018"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 45–47",
+      "parent_period_label": "c. 615–617 CE",
+      "suggested_character_lenses_from_parent": [
+        "courage",
+        "commitment"
+      ]
+    },
+    {
+      "id": "I038",
+      "parent_milestone_id": "M14",
+      "sequence_within_milestone": 1,
+      "title": "Boycott of Banu Hashim",
+      "description": "Community hardship and endurance; do not collapse individual experiences into invented scenes.",
+      "person_ids": [
+        "P011",
+        "P036",
+        "P030"
+      ],
+      "layer_ids": [
+        "family",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "MT017",
+        "E013",
+        "V12",
+        "YQ018"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 47–50",
+      "parent_period_label": "c. 617–619 CE",
+      "suggested_character_lenses_from_parent": [
+        "patience",
+        "solidarity"
+      ]
+    },
+    {
+      "id": "I039",
+      "parent_milestone_id": "M14",
+      "sequence_within_milestone": 2,
+      "title": "End of the boycott",
+      "description": "Transition from social isolation to renewed hardship; precise dates provisional.",
+      "person_ids": [
+        "P011",
+        "P036"
+      ],
+      "layer_ids": [
+        "life",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "MT017",
+        "E013",
+        "V12"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 47–50",
+      "parent_period_label": "c. 617–619 CE",
+      "suggested_character_lenses_from_parent": [
+        "patience",
+        "solidarity"
+      ]
+    },
+    {
+      "id": "I040",
+      "parent_milestone_id": "M15",
+      "sequence_within_milestone": 1,
+      "title": "Khadijah's passing",
+      "description": "Remember her role in household and early mission; dates vary.",
+      "person_ids": [
+        "P011",
+        "P013"
+      ],
+      "layer_ids": [
+        "family",
+        "people",
+        "character"
+      ],
+      "source_ids": [
+        "MT018",
+        "E014",
+        "V13",
+        "YQ019"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 49–50",
+      "parent_period_label": "c. 619–620 CE",
+      "suggested_character_lenses_from_parent": [
+        "grief",
+        "love",
+        "support"
+      ]
+    },
+    {
+      "id": "I041",
+      "parent_milestone_id": "M15",
+      "sequence_within_milestone": 2,
+      "title": "Abu Talib's passing",
+      "description": "Familial protection and bereavement; sectarian theological conclusions remain outside the main narrative.",
+      "person_ids": [
+        "P036"
+      ],
+      "layer_ids": [
+        "family",
+        "people",
+        "character"
+      ],
+      "source_ids": [
+        "MT019",
+        "E014",
+        "V13",
+        "YQ019"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 49–50",
+      "parent_period_label": "c. 619–620 CE",
+      "suggested_character_lenses_from_parent": [
+        "grief",
+        "love",
+        "support"
+      ]
+    },
+    {
+      "id": "I042",
+      "parent_milestone_id": "M16",
+      "sequence_within_milestone": 1,
+      "title": "Journey to Ta'if",
+      "description": "The search for a receptive community and traditional account of rejection; no violent detail.",
+      "person_ids": [
+        "P033"
+      ],
+      "layer_ids": [
+        "life",
+        "places",
+        "diplomacy"
+      ],
+      "source_ids": [
+        "MT020",
+        "E015",
+        "V14",
+        "YQ020"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 50–51",
+      "parent_period_label": "After Year of Grief",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I043",
+      "parent_milestone_id": "M16",
+      "sequence_within_milestone": 2,
+      "title": "Mercy and hope after rejection",
+      "description": "Attributed reflections and later Qur'anic context candidates; verify individual reports.",
+      "person_ids": [
+        "P033"
+      ],
+      "layer_ids": [
+        "quran",
+        "character"
+      ],
+      "source_ids": [
+        "E015",
+        "V14",
+        "YQ020",
+        "D03",
+        "D09"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 50–51",
+      "parent_period_label": "After Year of Grief",
+      "suggested_character_lenses_from_parent": [
+        "mercy",
+        "hope",
+        "patience"
+      ]
+    },
+    {
+      "id": "I044",
+      "parent_milestone_id": "M17",
+      "sequence_within_milestone": 1,
+      "title": "Night Journey",
+      "description": "Explain the reported sacred journey and distinguish 17:1 from related exegetical links.",
+      "person_ids": [],
+      "layer_ids": [
+        "life",
+        "quran",
+        "places"
+      ],
+      "source_ids": [
+        "MT021",
+        "E016",
+        "V15",
+        "YQ021"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Before Hijrah",
+      "parent_period_label": "Exact date disputed",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I045",
+      "parent_milestone_id": "M17",
+      "sequence_within_milestone": 2,
+      "title": "Ascension and prayer",
+      "description": "Prayer and theological meaning through transmitted accounts; no depiction of unseen realms or exact date claim.",
+      "person_ids": [],
+      "layer_ids": [
+        "quran",
+        "character"
+      ],
+      "source_ids": [
+        "E016",
+        "V15",
+        "YQ022",
+        "YQ023"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Before Hijrah",
+      "parent_period_label": "Exact date disputed",
+      "suggested_character_lenses_from_parent": [
+        "devotion",
+        "awe"
+      ]
+    },
+    {
+      "id": "I046",
+      "parent_milestone_id": "M18",
+      "sequence_within_milestone": 1,
+      "title": "First Yathrib contacts",
+      "description": "A small initial audience and a growing community; distinguish conversion and direct meeting.",
+      "person_ids": [
+        "P061"
+      ],
+      "layer_ids": [
+        "people",
+        "places",
+        "community"
+      ],
+      "source_ids": [
+        "E017",
+        "V16",
+        "YQ024"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 51–53",
+      "parent_period_label": "c. 620–622 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I047",
+      "parent_milestone_id": "M18",
+      "sequence_within_milestone": 2,
+      "title": "First Aqabah covenant",
+      "description": "First commitment, distinct from the later covenant.",
+      "person_ids": [
+        "P061"
+      ],
+      "layer_ids": [
+        "people",
+        "community",
+        "diplomacy"
+      ],
+      "source_ids": [
+        "E017",
+        "V16",
+        "YQ025"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 51–53",
+      "parent_period_label": "c. 620–622 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I048",
+      "parent_milestone_id": "M18",
+      "sequence_within_milestone": 3,
+      "title": "Mus'ab teaches in Yathrib",
+      "description": "Teaching and community development; Sa'd and Usayd encounter Islam through Mus'ab, not necessarily the Prophet ﷺ at this time.",
+      "person_ids": [
+        "P019",
+        "P021",
+        "P034",
+        "P061"
+      ],
+      "layer_ids": [
+        "people",
+        "community",
+        "places"
+      ],
+      "source_ids": [
+        "V16",
+        "YQ024",
+        "YQ025",
+        "CP19",
+        "CP21",
+        "CP34"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 51–53",
+      "parent_period_label": "c. 620–622 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I049",
+      "parent_milestone_id": "M18",
+      "sequence_within_milestone": 4,
+      "title": "Second Aqabah covenant",
+      "description": "Later alliance and mutual obligations; participant details require primary sources.",
+      "person_ids": [
+        "P022",
+        "P023",
+        "P024",
+        "P032",
+        "P046",
+        "P047"
+      ],
+      "layer_ids": [
+        "people",
+        "community",
+        "diplomacy"
+      ],
+      "source_ids": [
+        "MT022",
+        "E017",
+        "V16",
+        "YQ025"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 51–53",
+      "parent_period_label": "c. 620–622 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I050",
+      "parent_milestone_id": "M19",
+      "sequence_within_milestone": 1,
+      "title": "Emigration of families",
+      "description": "Individual migration testimonies and the role of the Ansar; no assumption that all families migrated together.",
+      "person_ids": [
+        "P014",
+        "P007",
+        "P041"
+      ],
+      "layer_ids": [
+        "family",
+        "people",
+        "places"
+      ],
+      "source_ids": [
+        "E018",
+        "V17",
+        "YQ026"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Around age 53",
+      "parent_period_label": "622 CE / 1 AH",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I051",
+      "parent_milestone_id": "M19",
+      "sequence_within_milestone": 2,
+      "title": "Hijrah and companionship",
+      "description": "Abu Bakr's companion role, Ali and Asma's traditional associations; preserve report-level qualification.",
+      "person_ids": [
+        "P001",
+        "P004",
+        "P062"
+      ],
+      "layer_ids": [
+        "people",
+        "places",
+        "quran"
+      ],
+      "source_ids": [
+        "MT023",
+        "E018",
+        "V17",
+        "YQ027",
+        "H006"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Around age 53",
+      "parent_period_label": "622 CE / 1 AH",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I052",
+      "parent_milestone_id": "M19",
+      "sequence_within_milestone": 3,
+      "title": "Arrival in Madinah and welcome",
+      "description": "Migration as a turning point; Abu Ayyub's hosting and the Ansar's hospitality.",
+      "person_ids": [
+        "P023",
+        "P048",
+        "P040"
+      ],
+      "layer_ids": [
+        "people",
+        "places",
+        "community"
+      ],
+      "source_ids": [
+        "MT024",
+        "V17",
+        "YQ028",
+        "CP23"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Around age 53",
+      "parent_period_label": "622 CE / 1 AH",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I053",
+      "parent_milestone_id": "M20",
+      "sequence_within_milestone": 1,
+      "title": "Mosque at Quba",
+      "description": "Distinguish founding of Quba from completion of the later mosque; 9:108–110 identifications differ.",
+      "person_ids": [
+        "P023",
+        "P040"
+      ],
+      "layer_ids": [
+        "places",
+        "community",
+        "quran"
+      ],
+      "source_ids": [
+        "MT025",
+        "V18",
+        "YQ031"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 53–54",
+      "parent_period_label": "1 AH / c. 622–623 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I054",
+      "parent_milestone_id": "M20",
+      "sequence_within_milestone": 2,
+      "title": "Masjid al-Nabawi",
+      "description": "Mosque as a place of worship, teaching and welcome; avoid exact architecture without evidence.",
+      "person_ids": [
+        "P048"
+      ],
+      "layer_ids": [
+        "places",
+        "community"
+      ],
+      "source_ids": [
+        "MT025",
+        "E019",
+        "V18",
+        "YQ030",
+        "YQ031"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 53–54",
+      "parent_period_label": "1 AH / c. 622–623 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I055",
+      "parent_milestone_id": "M20",
+      "sequence_within_milestone": 3,
+      "title": "Brotherhood of Muhajirun and Ansar",
+      "description": "Mutual support, including the reported link between Abd al-Rahman and generosity in the community.",
+      "person_ids": [
+        "P007",
+        "P021",
+        "P022",
+        "P023"
+      ],
+      "layer_ids": [
+        "people",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "MT026",
+        "E019",
+        "V18",
+        "YQ032"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 53–54",
+      "parent_period_label": "1 AH / c. 622–623 CE",
+      "suggested_character_lenses_from_parent": [
+        "brotherhood",
+        "justice",
+        "generosity",
+        "service"
+      ]
+    },
+    {
+      "id": "I056",
+      "parent_milestone_id": "M20",
+      "sequence_within_milestone": 4,
+      "title": "Suffa and learning",
+      "description": "Research the learning and welfare community; selected lecture passages focus on emigrant needs, not certification of every detail.",
+      "person_ids": [],
+      "layer_ids": [
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "YQ032"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 53–54",
+      "parent_period_label": "1 AH / c. 622–623 CE",
+      "suggested_character_lenses_from_parent": [
+        "brotherhood",
+        "justice",
+        "generosity",
+        "service"
+      ]
+    },
+    {
+      "id": "I057",
+      "parent_milestone_id": "M20",
+      "sequence_within_milestone": 5,
+      "title": "Madinah charter",
+      "description": "Introduce treaty and communal governance, noting provenance and differing scholarly interpretations.",
+      "person_ids": [],
+      "layer_ids": [
+        "community",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "MT027",
+        "V19",
+        "YQ033"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 53–54",
+      "parent_period_label": "1 AH / c. 622–623 CE",
+      "suggested_character_lenses_from_parent": [
+        "brotherhood",
+        "justice",
+        "generosity",
+        "service"
+      ]
+    },
+    {
+      "id": "I058",
+      "parent_milestone_id": "M20",
+      "sequence_within_milestone": 6,
+      "title": "New community and knowledge roles",
+      "description": "Anas, Zayd ibn Thabit, Ubayy and other Ansar appear in learning, service and transmission research; role dates may vary.",
+      "person_ids": [
+        "P048",
+        "P029",
+        "P024",
+        "P025",
+        "P035",
+        "P047"
+      ],
+      "layer_ids": [
+        "people",
+        "community"
+      ],
+      "source_ids": [
+        "CP24",
+        "CP25",
+        "CP29",
+        "CP35",
+        "CP47",
+        "CP48",
+        "V18"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 53–54",
+      "parent_period_label": "1 AH / c. 622–623 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I059",
+      "parent_milestone_id": "M21",
+      "sequence_within_milestone": 1,
+      "title": "Change of prayer direction",
+      "description": "Historical transition and discussion in al-Baqarah; distinguish ritual chronology and legal debates.",
+      "person_ids": [],
+      "layer_ids": [
+        "quran",
+        "community"
+      ],
+      "source_ids": [
+        "E020",
+        "V20",
+        "YQ034",
+        "H021"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 54–55",
+      "parent_period_label": "2 AH / c. 624 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I060",
+      "parent_milestone_id": "M21",
+      "sequence_within_milestone": 2,
+      "title": "Ramadan fasting",
+      "description": "Development of early Madinan worship; references to be individually verified.",
+      "person_ids": [],
+      "layer_ids": [
+        "quran",
+        "community"
+      ],
+      "source_ids": [
+        "YQ035"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 54–55",
+      "parent_period_label": "2 AH / c. 624 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I061",
+      "parent_milestone_id": "M21",
+      "sequence_within_milestone": 3,
+      "title": "Badr",
+      "description": "Broad historical context and connection to al-Anfal; no battle operations or casualty details.",
+      "person_ids": [
+        "P001",
+        "P004",
+        "P030"
+      ],
+      "layer_ids": [
+        "life",
+        "people",
+        "quran",
+        "places",
+        "diplomacy"
+      ],
+      "source_ids": [
+        "MT028",
+        "E021",
+        "V21",
+        "YQ036",
+        "YQ037",
+        "YQ038"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 54–55",
+      "parent_period_label": "2 AH / c. 624 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I062",
+      "parent_milestone_id": "M21",
+      "sequence_within_milestone": 4,
+      "title": "Badr reflections",
+      "description": "Reliance and effort, prayer and mercy as attributed reflections, separate from narrative facts.",
+      "person_ids": [],
+      "layer_ids": [
+        "quran",
+        "character"
+      ],
+      "source_ids": [
+        "V21",
+        "YQ039",
+        "YQ040",
+        "YQ041",
+        "YQ042"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 54–55",
+      "parent_period_label": "2 AH / c. 624 CE",
+      "suggested_character_lenses_from_parent": [
+        "devotion",
+        "tawakkul",
+        "effort"
+      ]
+    },
+    {
+      "id": "I063",
+      "parent_milestone_id": "M21",
+      "sequence_within_milestone": 5,
+      "title": "Early treaty and community challenges",
+      "description": "Post-Badr period and ethical questions concerning agreements; conflict-specific details kept in the source shelf.",
+      "person_ids": [],
+      "layer_ids": [
+        "community",
+        "diplomacy"
+      ],
+      "source_ids": [
+        "YQ043",
+        "B05"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 54–55",
+      "parent_period_label": "2 AH / c. 624 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I064",
+      "parent_milestone_id": "M22",
+      "sequence_within_milestone": 1,
+      "title": "Uhud",
+      "description": "Broad context and Qur'anic connection to Ali Imran; focus on setbacks, not a battle simulation.",
+      "person_ids": [
+        "P030",
+        "P019"
+      ],
+      "layer_ids": [
+        "life",
+        "people",
+        "places",
+        "quran",
+        "diplomacy"
+      ],
+      "source_ids": [
+        "MT029",
+        "E022",
+        "V22",
+        "YQ046",
+        "YQ047"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 55–57",
+      "parent_period_label": "3–4 AH / c. 625–626 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I065",
+      "parent_milestone_id": "M22",
+      "sequence_within_milestone": 2,
+      "title": "Remembrance of Hamzah and Mus'ab",
+      "description": "Commemorate their roles and loss with dignity; authenticate individual narratives without graphic detail.",
+      "person_ids": [
+        "P030",
+        "P019"
+      ],
+      "layer_ids": [
+        "people",
+        "character"
+      ],
+      "source_ids": [
+        "V22",
+        "YQ048"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 55–57",
+      "parent_period_label": "3–4 AH / c. 625–626 CE",
+      "suggested_character_lenses_from_parent": [
+        "resilience",
+        "grief",
+        "humility"
+      ]
+    },
+    {
+      "id": "I066",
+      "parent_milestone_id": "M22",
+      "sequence_within_milestone": 3,
+      "title": "Lessons of Uhud",
+      "description": "Compare the attributed moral reflections from al-Anfal and Ali Imran without tactical comparison.",
+      "person_ids": [],
+      "layer_ids": [
+        "quran",
+        "character"
+      ],
+      "source_ids": [
+        "YQ049",
+        "YQ050",
+        "V22"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 55–57",
+      "parent_period_label": "3–4 AH / c. 625–626 CE",
+      "suggested_character_lenses_from_parent": [
+        "resilience",
+        "grief",
+        "humility"
+      ]
+    },
+    {
+      "id": "I067",
+      "parent_milestone_id": "M22",
+      "sequence_within_milestone": 4,
+      "title": "Al-Raji and Bir Ma'una",
+      "description": "Sensitive historical losses; source-history and remembrance shelf only, no harm mechanics.",
+      "person_ids": [],
+      "layer_ids": [
+        "life",
+        "character"
+      ],
+      "source_ids": [
+        "YQ051",
+        "B22"
+      ],
+      "track_type": "research_only",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "research_only",
+      "parent_age_label": "Ages 55–57",
+      "parent_period_label": "3–4 AH / c. 625–626 CE",
+      "suggested_character_lenses_from_parent": [
+        "resilience",
+        "grief",
+        "humility"
+      ]
+    },
+    {
+      "id": "I068",
+      "parent_milestone_id": "M22",
+      "sequence_within_milestone": 5,
+      "title": "Contested intercommunity reports",
+      "description": "Preserve research about Ka'b ibn al-Ashraf and related episodes only as historical-source review; omit reenactment.",
+      "person_ids": [],
+      "layer_ids": [
+        "diplomacy"
+      ],
+      "source_ids": [
+        "YQ044"
+      ],
+      "track_type": "research_only",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "research_only",
+      "parent_age_label": "Ages 55–57",
+      "parent_period_label": "3–4 AH / c. 625–626 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I069",
+      "parent_milestone_id": "M23",
+      "sequence_within_milestone": 1,
+      "title": "Mothers of the Believers",
+      "description": "Family chronology, biographies and source-specific qualification; no generalized private motives.",
+      "person_ids": [
+        "P012",
+        "P014",
+        "P063",
+        "P064",
+        "P073",
+        "P074",
+        "P077",
+        "P078"
+      ],
+      "layer_ids": [
+        "family",
+        "people"
+      ],
+      "source_ids": [
+        "YQ052",
+        "YQ069"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 56–58",
+      "parent_period_label": "4–6 AH; sequence disputed",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I070",
+      "parent_milestone_id": "M23",
+      "sequence_within_milestone": 2,
+      "title": "Banu Nadir context",
+      "description": "Historical context of al-Hashr and distribution; independent review, no collective blame or operational details.",
+      "person_ids": [],
+      "layer_ids": [
+        "quran",
+        "community",
+        "diplomacy"
+      ],
+      "source_ids": [
+        "YQ053",
+        "B08"
+      ],
+      "track_type": "research_only",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "research_only",
+      "parent_age_label": "Ages 56–58",
+      "parent_period_label": "4–6 AH; sequence disputed",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I071",
+      "parent_milestone_id": "M23",
+      "sequence_within_milestone": 3,
+      "title": "Juwayriyah and household context",
+      "description": "Her biography appears in the related historical account; sensitive captivity and family material requires specialist review.",
+      "person_ids": [
+        "P064"
+      ],
+      "layer_ids": [
+        "family",
+        "people"
+      ],
+      "source_ids": [
+        "YQ054",
+        "B09"
+      ],
+      "track_type": "research_only",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "research_only",
+      "parent_age_label": "Ages 56–58",
+      "parent_period_label": "4–6 AH; sequence disputed",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I072",
+      "parent_milestone_id": "M23",
+      "sequence_within_milestone": 4,
+      "title": "Slander and Aishah's testimony",
+      "description": "Responsible speech and source testimony; avoid reproducing the allegation or inventing dialogue.",
+      "person_ids": [
+        "P012"
+      ],
+      "layer_ids": [
+        "family",
+        "people",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "E023",
+        "V23",
+        "YQ055"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 56–58",
+      "parent_period_label": "4–6 AH; sequence disputed",
+      "suggested_character_lenses_from_parent": [
+        "truthfulness",
+        "justice",
+        "restraint",
+        "family_care"
+      ]
+    },
+    {
+      "id": "I073",
+      "parent_milestone_id": "M23",
+      "sequence_within_milestone": 5,
+      "title": "Vindication and Surah al-Nur",
+      "description": "Connect transmitted account and Qur'anic passage, while distinguishing precise source claims.",
+      "person_ids": [
+        "P012"
+      ],
+      "layer_ids": [
+        "quran",
+        "character"
+      ],
+      "source_ids": [
+        "V23",
+        "YQ056"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 56–58",
+      "parent_period_label": "4–6 AH; sequence disputed",
+      "suggested_character_lenses_from_parent": [
+        "truthfulness",
+        "justice",
+        "restraint",
+        "family_care"
+      ]
+    },
+    {
+      "id": "I074",
+      "parent_milestone_id": "M23",
+      "sequence_within_milestone": 6,
+      "title": "Zayd, Zaynab and family legislation",
+      "description": "Keep later legislative context separate from Zayd's household entry; contested reports research-only.",
+      "person_ids": [
+        "P033",
+        "P063"
+      ],
+      "layer_ids": [
+        "family",
+        "quran",
+        "people"
+      ],
+      "source_ids": [
+        "YQ069"
+      ],
+      "track_type": "research_only",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "research_only",
+      "parent_age_label": "Ages 56–58",
+      "parent_period_label": "4–6 AH; sequence disputed",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I075",
+      "parent_milestone_id": "M24",
+      "sequence_within_milestone": 1,
+      "title": "Al-Ahzab",
+      "description": "Historical community challenge, non-operational context and Qur'anic source links.",
+      "person_ids": [
+        "P040",
+        "P021"
+      ],
+      "layer_ids": [
+        "life",
+        "places",
+        "people",
+        "quran",
+        "diplomacy"
+      ],
+      "source_ids": [
+        "MT030",
+        "E024",
+        "V24",
+        "YQ057",
+        "YQ058"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 57–58",
+      "parent_period_label": "5 AH / c. 627 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I076",
+      "parent_milestone_id": "M24",
+      "sequence_within_milestone": 2,
+      "title": "Consultation and diverse experience",
+      "description": "Salman as a person of diverse background; emphasize learning and contribution rather than military methods.",
+      "person_ids": [
+        "P040"
+      ],
+      "layer_ids": [
+        "people",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "YQ057",
+        "CP40"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 57–58",
+      "parent_period_label": "5 AH / c. 627 CE",
+      "suggested_character_lenses_from_parent": [
+        "consultation",
+        "patience",
+        "responsible_speech"
+      ]
+    },
+    {
+      "id": "I077",
+      "parent_milestone_id": "M24",
+      "sequence_within_milestone": 3,
+      "title": "Responsible communication",
+      "description": "Attributed warning against spreading sensitive news and sensationalism; connect to speech ethics.",
+      "person_ids": [],
+      "layer_ids": [
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "YQ059"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 57–58",
+      "parent_period_label": "5 AH / c. 627 CE",
+      "suggested_character_lenses_from_parent": [
+        "consultation",
+        "patience",
+        "responsible_speech"
+      ]
+    },
+    {
+      "id": "I078",
+      "parent_milestone_id": "M24",
+      "sequence_within_milestone": 4,
+      "title": "Prayer and source variants",
+      "description": "Supplication traditions and linguistic research leads from this period; verify before publication.",
+      "person_ids": [],
+      "layer_ids": [
+        "quran",
+        "character"
+      ],
+      "source_ids": [
+        "YQ060"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 57–58",
+      "parent_period_label": "5 AH / c. 627 CE",
+      "suggested_character_lenses_from_parent": [
+        "consultation",
+        "patience",
+        "responsible_speech"
+      ]
+    },
+    {
+      "id": "I079",
+      "parent_milestone_id": "M24",
+      "sequence_within_milestone": 5,
+      "title": "Banu Qurayzah and adjacent episodes",
+      "description": "Research-only history with competing source interpretations, no violent detail or generalized accusations.",
+      "person_ids": [],
+      "layer_ids": [
+        "diplomacy"
+      ],
+      "source_ids": [
+        "YQ061",
+        "YQ062",
+        "B11",
+        "B24"
+      ],
+      "track_type": "research_only",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "research_only",
+      "parent_age_label": "Ages 57–58",
+      "parent_period_label": "5 AH / c. 627 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I080",
+      "parent_milestone_id": "M25",
+      "sequence_within_milestone": 1,
+      "title": "Purpose of Hudaybiyyah",
+      "description": "Peaceful pilgrimage intention and negotiation context; treat legal reflections as attributed.",
+      "person_ids": [],
+      "layer_ids": [
+        "places",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "E025",
+        "V25",
+        "YQ063",
+        "YQ064"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 58–59",
+      "parent_period_label": "6 AH / c. 628 CE",
+      "suggested_character_lenses_from_parent": [
+        "wisdom",
+        "patience",
+        "consultation",
+        "integrity"
+      ]
+    },
+    {
+      "id": "I081",
+      "parent_milestone_id": "M25",
+      "sequence_within_milestone": 2,
+      "title": "Representation and agreement",
+      "description": "Uthman's reported role and negotiation with Suhayl; treaty-source review.",
+      "person_ids": [
+        "P003",
+        "P065"
+      ],
+      "layer_ids": [
+        "people",
+        "diplomacy"
+      ],
+      "source_ids": [
+        "YQ065",
+        "V25"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 58–59",
+      "parent_period_label": "6 AH / c. 628 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I082",
+      "parent_milestone_id": "M25",
+      "sequence_within_milestone": 3,
+      "title": "Umm Salamah's counsel",
+      "description": "Consultation within the family in a difficult moment; verify specific advice, no dramatized speech.",
+      "person_ids": [
+        "P014"
+      ],
+      "layer_ids": [
+        "family",
+        "people",
+        "character"
+      ],
+      "source_ids": [
+        "YQ066",
+        "V25"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 58–59",
+      "parent_period_label": "6 AH / c. 628 CE",
+      "suggested_character_lenses_from_parent": [
+        "wisdom",
+        "patience",
+        "consultation",
+        "integrity"
+      ]
+    },
+    {
+      "id": "I083",
+      "parent_milestone_id": "M25",
+      "sequence_within_milestone": 4,
+      "title": "Treaty implementation and al-Fath",
+      "description": "Patience and long-term benefit, relationship to al-Fath and distinct migration questions.",
+      "person_ids": [],
+      "layer_ids": [
+        "quran",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "MT031",
+        "V25",
+        "YQ067"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 58–59",
+      "parent_period_label": "6 AH / c. 628 CE",
+      "suggested_character_lenses_from_parent": [
+        "wisdom",
+        "patience",
+        "consultation",
+        "integrity"
+      ]
+    },
+    {
+      "id": "I084",
+      "parent_milestone_id": "M26",
+      "sequence_within_milestone": 1,
+      "title": "Letters and emissaries",
+      "description": "Different audiences and reported correspondence; original texts and precise dates require separate review.",
+      "person_ids": [
+        "P066",
+        "P060"
+      ],
+      "layer_ids": [
+        "people",
+        "places",
+        "diplomacy"
+      ],
+      "source_ids": [
+        "MT032",
+        "E026",
+        "V26",
+        "YQ071"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 59–60",
+      "parent_period_label": "Late 6–7 AH / c. 628–629 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I085",
+      "parent_milestone_id": "M26",
+      "sequence_within_milestone": 2,
+      "title": "Khaybar",
+      "description": "Historical period and related mercy, patience and community-context research; sensitive history non-operational.",
+      "person_ids": [],
+      "layer_ids": [
+        "life",
+        "places",
+        "diplomacy"
+      ],
+      "source_ids": [
+        "E027",
+        "V27",
+        "YQ068",
+        "YQ070"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 59–60",
+      "parent_period_label": "Late 6–7 AH / c. 628–629 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I086",
+      "parent_milestone_id": "M26",
+      "sequence_within_milestone": 3,
+      "title": "Abu Hurayrah joins and Ja'far returns",
+      "description": "Distinguish new arrival from returning companions; transmission and knowledge as later roles.",
+      "person_ids": [
+        "P027",
+        "P031",
+        "P072"
+      ],
+      "layer_ids": [
+        "people",
+        "community"
+      ],
+      "source_ids": [
+        "YQ070",
+        "CP27",
+        "CP31"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 59–60",
+      "parent_period_label": "Late 6–7 AH / c. 628–629 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I087",
+      "parent_milestone_id": "M26",
+      "sequence_within_milestone": 4,
+      "title": "Umrah al-Qada",
+      "description": "Pilgrimage after Hudaybiyyah; distinguish intended and completed pilgrimage.",
+      "person_ids": [],
+      "layer_ids": [
+        "life",
+        "places",
+        "quran"
+      ],
+      "source_ids": [
+        "YQ072"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 59–60",
+      "parent_period_label": "Late 6–7 AH / c. 628–629 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I088",
+      "parent_milestone_id": "M27",
+      "sequence_within_milestone": 1,
+      "title": "Mu'tah and remembrance",
+      "description": "Historical context and loss of Zayd, Ja'far and Abdullah ibn Rawahah; dignity and care for families.",
+      "person_ids": [
+        "P033",
+        "P031",
+        "P032"
+      ],
+      "layer_ids": [
+        "people",
+        "family",
+        "character"
+      ],
+      "source_ids": [
+        "YQ073",
+        "YQ074",
+        "B15"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 60–61",
+      "parent_period_label": "8 AH / c. 629–630 CE",
+      "suggested_character_lenses_from_parent": [
+        "mercy",
+        "stewardship",
+        "humility",
+        "unity"
+      ]
+    },
+    {
+      "id": "I089",
+      "parent_milestone_id": "M27",
+      "sequence_within_milestone": 2,
+      "title": "Leadership and unity",
+      "description": "Qadhi draws lessons about relinquishing status for unity; verify individual report.",
+      "person_ids": [],
+      "layer_ids": [
+        "people",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "YQ075"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 60–61",
+      "parent_period_label": "8 AH / c. 629–630 CE",
+      "suggested_character_lenses_from_parent": [
+        "mercy",
+        "stewardship",
+        "humility",
+        "unity"
+      ]
+    },
+    {
+      "id": "I090",
+      "parent_milestone_id": "M27",
+      "sequence_within_milestone": 3,
+      "title": "Later acceptance of Islam",
+      "description": "Khalid and Amr's late-Madinan acceptance; exact encounter dates not assumed.",
+      "person_ids": [
+        "P026",
+        "P067"
+      ],
+      "layer_ids": [
+        "people",
+        "character"
+      ],
+      "source_ids": [
+        "CP26",
+        "YQ072",
+        "V28"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 60–61",
+      "parent_period_label": "8 AH / c. 629–630 CE",
+      "suggested_character_lenses_from_parent": [
+        "mercy",
+        "stewardship",
+        "humility",
+        "unity"
+      ]
+    },
+    {
+      "id": "I091",
+      "parent_milestone_id": "M27",
+      "sequence_within_milestone": 4,
+      "title": "Conquest of Makkah",
+      "description": "Broad historical transition, sanctuary and amnesty themes, avoiding details of violent exceptions.",
+      "person_ids": [
+        "P049",
+        "P044",
+        "P026",
+        "P076"
+      ],
+      "layer_ids": [
+        "life",
+        "places",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "MT033",
+        "E028",
+        "V28",
+        "YQ076",
+        "YQ077",
+        "YQ078",
+        "YQ079",
+        "YQ080",
+        "YQ081"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 60–61",
+      "parent_period_label": "8 AH / c. 629–630 CE",
+      "suggested_character_lenses_from_parent": [
+        "mercy",
+        "stewardship",
+        "humility",
+        "unity"
+      ]
+    },
+    {
+      "id": "I092",
+      "parent_milestone_id": "M27",
+      "sequence_within_milestone": 5,
+      "title": "Ka'bah stewardship and return",
+      "description": "Sacred place, responsibility and the keys account; distinguish source report from interpretation.",
+      "person_ids": [],
+      "layer_ids": [
+        "places",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "V28",
+        "YQ079",
+        "YQ080",
+        "YQ081"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 60–61",
+      "parent_period_label": "8 AH / c. 629–630 CE",
+      "suggested_character_lenses_from_parent": [
+        "mercy",
+        "stewardship",
+        "humility",
+        "unity"
+      ]
+    },
+    {
+      "id": "I093",
+      "parent_milestone_id": "M27",
+      "sequence_within_milestone": 6,
+      "title": "Hunayn and later Ta'if",
+      "description": "Broad historical context and related verses in al-Tawbah; connect to earlier mercy and Ta'if without depicting conflict.",
+      "person_ids": [],
+      "layer_ids": [
+        "life",
+        "quran",
+        "places",
+        "character"
+      ],
+      "source_ids": [
+        "V29",
+        "YQ082",
+        "YQ083",
+        "YQ086",
+        "B17",
+        "B18"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 60–61",
+      "parent_period_label": "8 AH / c. 629–630 CE",
+      "suggested_character_lenses_from_parent": [
+        "mercy",
+        "stewardship",
+        "humility",
+        "unity"
+      ]
+    },
+    {
+      "id": "I094",
+      "parent_milestone_id": "M27",
+      "sequence_within_milestone": 7,
+      "title": "Ka'b ibn Zuhayr and reconciliation",
+      "description": "Poetry and speech in biography; no reproduced poem or invented verses.",
+      "person_ids": [
+        "P043"
+      ],
+      "layer_ids": [
+        "people",
+        "character"
+      ],
+      "source_ids": [
+        "YQ084",
+        "CP43"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 60–61",
+      "parent_period_label": "8 AH / c. 629–630 CE",
+      "suggested_character_lenses_from_parent": [
+        "mercy",
+        "stewardship",
+        "humility",
+        "unity"
+      ]
+    },
+    {
+      "id": "I095",
+      "parent_milestone_id": "M28",
+      "sequence_within_milestone": 1,
+      "title": "Tabuk and time of difficulty",
+      "description": "Broad historical context and solidarity; 9:117 candidate; avoid operational details.",
+      "person_ids": [],
+      "layer_ids": [
+        "life",
+        "places",
+        "quran",
+        "character"
+      ],
+      "source_ids": [
+        "E029",
+        "V30",
+        "YQ087"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 61–63",
+      "parent_period_label": "9–10 AH / c. 630–632 CE",
+      "suggested_character_lenses_from_parent": [
+        "truthfulness",
+        "repentance",
+        "generosity",
+        "education",
+        "grief"
+      ]
+    },
+    {
+      "id": "I096",
+      "parent_milestone_id": "M28",
+      "sequence_within_milestone": 2,
+      "title": "Ka'b ibn Malik's account",
+      "description": "Truthfulness, procrastination, accountability and repentance through first-person report; 9:118 source-check.",
+      "person_ids": [
+        "P068"
+      ],
+      "layer_ids": [
+        "people",
+        "quran",
+        "character"
+      ],
+      "source_ids": [
+        "YQ088",
+        "YQ089",
+        "V30"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 61–63",
+      "parent_period_label": "9–10 AH / c. 630–632 CE",
+      "suggested_character_lenses_from_parent": [
+        "truthfulness",
+        "repentance",
+        "generosity",
+        "education",
+        "grief"
+      ]
+    },
+    {
+      "id": "I097",
+      "parent_milestone_id": "M28",
+      "sequence_within_milestone": 3,
+      "title": "Generosity and dignity",
+      "description": "Attributed lessons on not belittling small contributions and non-monetary service.",
+      "person_ids": [],
+      "layer_ids": [
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "YQ090",
+        "YQ091",
+        "YQ092",
+        "YQ093"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 61–63",
+      "parent_period_label": "9–10 AH / c. 630–632 CE",
+      "suggested_character_lenses_from_parent": [
+        "truthfulness",
+        "repentance",
+        "generosity",
+        "education",
+        "grief"
+      ]
+    },
+    {
+      "id": "I098",
+      "parent_milestone_id": "M28",
+      "sequence_within_milestone": 4,
+      "title": "Delegations and learning to teach",
+      "description": "Visitors learning essentials to take home; distinct delegations spread over multiple years.",
+      "person_ids": [
+        "P025",
+        "P069"
+      ],
+      "layer_ids": [
+        "people",
+        "community",
+        "diplomacy"
+      ],
+      "source_ids": [
+        "YQ094",
+        "YQ095"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 61–63",
+      "parent_period_label": "9–10 AH / c. 630–632 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I099",
+      "parent_milestone_id": "M28",
+      "sequence_within_milestone": 5,
+      "title": "Najran and other delegations",
+      "description": "Interfaith encounter and regional context; avoid generalizations or exact disputed geography.",
+      "person_ids": [],
+      "layer_ids": [
+        "people",
+        "community",
+        "diplomacy"
+      ],
+      "source_ids": [
+        "YQ096"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 61–63",
+      "parent_period_label": "9–10 AH / c. 630–632 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I100",
+      "parent_milestone_id": "M28",
+      "sequence_within_milestone": 6,
+      "title": "Abu Bakr leads pilgrimage",
+      "description": "Pilgrimage preparation and historical al-Tawbah context; sensitive interpretive topics reserved for review.",
+      "person_ids": [
+        "P001",
+        "P004",
+        "P027"
+      ],
+      "layer_ids": [
+        "people",
+        "quran",
+        "places"
+      ],
+      "source_ids": [
+        "YQ099"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 61–63",
+      "parent_period_label": "9–10 AH / c. 630–632 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I101",
+      "parent_milestone_id": "M28",
+      "sequence_within_milestone": 7,
+      "title": "Ibrahim's passing and eclipse reports",
+      "description": "Family bereavement and independent report checking; no causal conflation or dramatization.",
+      "person_ids": [
+        "P070",
+        "P071"
+      ],
+      "layer_ids": [
+        "family",
+        "people",
+        "character"
+      ],
+      "source_ids": [
+        "YQ097",
+        "EM02",
+        "EM10"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 61–63",
+      "parent_period_label": "9–10 AH / c. 630–632 CE",
+      "suggested_character_lenses_from_parent": [
+        "truthfulness",
+        "repentance",
+        "generosity",
+        "education",
+        "grief"
+      ]
+    },
+    {
+      "id": "I102",
+      "parent_milestone_id": "M28",
+      "sequence_within_milestone": 8,
+      "title": "Household life and simplicity",
+      "description": "Attributed discussion of household choices and simplicity; avoid overgeneralizing legal or gender expectations.",
+      "person_ids": [
+        "P012",
+        "P014",
+        "P063"
+      ],
+      "layer_ids": [
+        "family",
+        "character"
+      ],
+      "source_ids": [
+        "YQ098"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Ages 61–63",
+      "parent_period_label": "9–10 AH / c. 630–632 CE",
+      "suggested_character_lenses_from_parent": [
+        "truthfulness",
+        "repentance",
+        "generosity",
+        "education",
+        "grief"
+      ]
+    },
+    {
+      "id": "I103",
+      "parent_milestone_id": "M29",
+      "sequence_within_milestone": 1,
+      "title": "Farewell Pilgrimage",
+      "description": "Pilgrimage practices and sacred places in the final year; sources differ on particular legal dating.",
+      "person_ids": [],
+      "layer_ids": [
+        "life",
+        "quran",
+        "places",
+        "community"
+      ],
+      "source_ids": [
+        "MT034",
+        "E030",
+        "V31",
+        "YQ100"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Around age 63",
+      "parent_period_label": "10 AH / 632 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I104",
+      "parent_milestone_id": "M29",
+      "sequence_within_milestone": 2,
+      "title": "Farewell teachings",
+      "description": "Review individual teachings concerning dignity, responsibility and worship before quoting or combining them.",
+      "person_ids": [],
+      "layer_ids": [
+        "quran",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "MT034",
+        "V31",
+        "YQ100",
+        "H018"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Around age 63",
+      "parent_period_label": "10 AH / 632 CE",
+      "suggested_character_lenses_from_parent": [
+        "responsibility",
+        "devotion",
+        "humility"
+      ]
+    },
+    {
+      "id": "I105",
+      "parent_milestone_id": "M30",
+      "sequence_within_milestone": 1,
+      "title": "Final illness and prayer leadership",
+      "description": "Family care and accounts of Abu Bakr leading prayer; preserve report variants.",
+      "person_ids": [
+        "P001",
+        "P012"
+      ],
+      "layer_ids": [
+        "life",
+        "family",
+        "people"
+      ],
+      "source_ids": [
+        "MT035",
+        "V32",
+        "YQ101"
+      ],
+      "track_type": "qualified",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Age 63",
+      "parent_period_label": "11 AH / 632 CE",
+      "suggested_character_lenses_from_parent": []
+    },
+    {
+      "id": "I106",
+      "parent_milestone_id": "M30",
+      "sequence_within_milestone": 2,
+      "title": "Passing in Madinah",
+      "description": "Close the life journey respectfully with family and community remembrance; succession is not part of his lifetime.",
+      "person_ids": [
+        "P001",
+        "P004",
+        "P012",
+        "P013"
+      ],
+      "layer_ids": [
+        "life",
+        "family",
+        "people",
+        "character"
+      ],
+      "source_ids": [
+        "MT035",
+        "E030",
+        "V32",
+        "YQ101"
+      ],
+      "track_type": "candidate",
+      "period_ref": "parent milestone broad period; individual date unverified",
+      "approval_status": "awaiting_primary_source_and_editorial_review",
+      "parent_age_label": "Age 63",
+      "parent_period_label": "11 AH / 632 CE",
+      "suggested_character_lenses_from_parent": [
+        "remembrance",
+        "grief",
+        "care"
+      ]
+    }
+  ]
+}

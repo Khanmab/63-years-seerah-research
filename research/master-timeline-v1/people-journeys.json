@@ -1,0 +1,3673 @@
+{
+  "status": "All 50 original profiles plus explicitly labelled contextual people; no fabricated first meeting dates; relationship stages are candidate associations",
+  "records": [
+    {
+      "id": "P001",
+      "name": "Abu Bakr As-Siddiq (RA)",
+      "category": "companion",
+      "source_profile_id": "CP01",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Friendship predates early conversion; exact first meeting unknown.",
+      "journey": [
+        {
+          "milestone_id": "M10",
+          "relationship_event_type": "early_belief",
+          "associated_incident_ids": [
+            "I027"
+          ],
+          "source_ids": [
+            "CP01",
+            "CP03",
+            "CP05",
+            "CP06",
+            "CP07",
+            "CP08",
+            "CP09",
+            "CP10",
+            "E007",
+            "MT011",
+            "V07",
+            "YQ012"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 40–43",
+          "period_label": "c. 610–613 CE"
+        },
+        {
+          "milestone_id": "M19",
+          "relationship_event_type": "companionship",
+          "associated_incident_ids": [
+            "I051"
+          ],
+          "source_ids": [
+            "CP01",
+            "E018",
+            "H006",
+            "MT023",
+            "V17",
+            "YQ027"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Around age 53",
+          "period_label": "622 CE / 1 AH"
+        },
+        {
+          "milestone_id": "M28",
+          "relationship_event_type": "pilgrimage_leadership",
+          "associated_incident_ids": [
+            "I100"
+          ],
+          "source_ids": [
+            "CP01",
+            "YQ099"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 61–63",
+          "period_label": "9–10 AH / c. 630–632 CE"
+        },
+        {
+          "milestone_id": "M30",
+          "relationship_event_type": "prayer_leadership",
+          "associated_incident_ids": [
+            "I105",
+            "I106"
+          ],
+          "source_ids": [
+            "CP01",
+            "E030",
+            "MT035",
+            "V32",
+            "YQ101"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Age 63",
+          "period_label": "11 AH / 632 CE"
+        }
+      ],
+      "unmatched_incident_links": [
+        "I061"
+      ],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P002",
+      "name": "Umar ibn Al-Khattab (RA)",
+      "category": "companion",
+      "source_profile_id": "CP02",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Earlier acquaintance not dated; later family connection to Hafsah belongs to household pathway.",
+      "journey": [
+        {
+          "milestone_id": "M13",
+          "relationship_event_type": "acceptance_of_islam",
+          "associated_incident_ids": [
+            "I037"
+          ],
+          "source_ids": [
+            "CP02",
+            "E012",
+            "MT016",
+            "V11",
+            "YQ018"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 45–47",
+          "period_label": "c. 615–617 CE"
+        },
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "community_membership",
+          "associated_incident_ids": [],
+          "source_ids": [
+            "CP02"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        },
+        {
+          "milestone_id": "M28",
+          "relationship_event_type": "community_role",
+          "associated_incident_ids": [],
+          "source_ids": [
+            "CP02"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 61–63",
+          "period_label": "9–10 AH / c. 630–632 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P003",
+      "name": "Uthman ibn Affan (RA)",
+      "category": "companion",
+      "source_profile_id": "CP03",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Early belief and migration accounts precede treaty role; not a first-meeting date.",
+      "journey": [
+        {
+          "milestone_id": "M10",
+          "relationship_event_type": "early_belief",
+          "associated_incident_ids": [
+            "I027"
+          ],
+          "source_ids": [
+            "CP01",
+            "CP03",
+            "CP05",
+            "CP06",
+            "CP07",
+            "CP08",
+            "CP09",
+            "CP10",
+            "E007",
+            "MT011",
+            "V07",
+            "YQ012"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 40–43",
+          "period_label": "c. 610–613 CE"
+        },
+        {
+          "milestone_id": "M12",
+          "relationship_event_type": "migration",
+          "associated_incident_ids": [
+            "I033"
+          ],
+          "source_ids": [
+            "CP03",
+            "E011",
+            "MT014",
+            "V10",
+            "YQ015"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 45–47",
+          "period_label": "From c. 615 CE"
+        },
+        {
+          "milestone_id": "M25",
+          "relationship_event_type": "representation",
+          "associated_incident_ids": [
+            "I081"
+          ],
+          "source_ids": [
+            "CP03",
+            "V25",
+            "YQ065"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 58–59",
+          "period_label": "6 AH / c. 628 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P004",
+      "name": "Ali ibn Abi Talib (RA)",
+      "category": "companion",
+      "source_profile_id": "CP04",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Cousin and household relationship predates Islam; exact dates unknown.",
+      "journey": [
+        {
+          "milestone_id": "M07",
+          "relationship_event_type": "family_household",
+          "associated_incident_ids": [
+            "I019"
+          ],
+          "source_ids": [
+            "CP04",
+            "V03"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 25–35",
+          "period_label": "c. 595 CE onward"
+        },
+        {
+          "milestone_id": "M10",
+          "relationship_event_type": "early_belief",
+          "associated_incident_ids": [
+            "I026"
+          ],
+          "source_ids": [
+            "CP04",
+            "E007",
+            "MT010",
+            "MT011",
+            "V07",
+            "YQ012"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 40–43",
+          "period_label": "c. 610–613 CE"
+        },
+        {
+          "milestone_id": "M19",
+          "relationship_event_type": "migration_context",
+          "associated_incident_ids": [
+            "I051"
+          ],
+          "source_ids": [
+            "CP04",
+            "E018",
+            "H006",
+            "MT023",
+            "V17",
+            "YQ027"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Around age 53",
+          "period_label": "622 CE / 1 AH"
+        },
+        {
+          "milestone_id": "M21",
+          "relationship_event_type": "community_role",
+          "associated_incident_ids": [
+            "I061"
+          ],
+          "source_ids": [
+            "CP04",
+            "E021",
+            "MT028",
+            "V21",
+            "YQ036",
+            "YQ037",
+            "YQ038"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 54–55",
+          "period_label": "2 AH / c. 624 CE"
+        },
+        {
+          "milestone_id": "M28",
+          "relationship_event_type": "pilgrimage_context",
+          "associated_incident_ids": [
+            "I100"
+          ],
+          "source_ids": [
+            "CP04",
+            "YQ099"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 61–63",
+          "period_label": "9–10 AH / c. 630–632 CE"
+        },
+        {
+          "milestone_id": "M30",
+          "relationship_event_type": "family_remembrance",
+          "associated_incident_ids": [
+            "I106"
+          ],
+          "source_ids": [
+            "CP04",
+            "E030",
+            "MT035",
+            "V32",
+            "YQ101"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Age 63",
+          "period_label": "11 AH / 632 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P005",
+      "name": "Talha ibn Ubaydullah (RA)",
+      "category": "companion",
+      "source_profile_id": "CP05",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "First encounter unknown; early-convert entry refers to acceptance.",
+      "journey": [
+        {
+          "milestone_id": "M10",
+          "relationship_event_type": "early_belief",
+          "associated_incident_ids": [
+            "I027"
+          ],
+          "source_ids": [
+            "CP01",
+            "CP03",
+            "CP05",
+            "CP06",
+            "CP07",
+            "CP08",
+            "CP09",
+            "CP10",
+            "E007",
+            "MT011",
+            "V07",
+            "YQ012"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 40–43",
+          "period_label": "c. 610–613 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P006",
+      "name": "Az-Zubayr ibn Al-Awwam (RA)",
+      "category": "companion",
+      "source_profile_id": "CP06",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "First encounter unknown; early-convert account is a candidate.",
+      "journey": [
+        {
+          "milestone_id": "M10",
+          "relationship_event_type": "early_belief",
+          "associated_incident_ids": [
+            "I027"
+          ],
+          "source_ids": [
+            "CP01",
+            "CP03",
+            "CP05",
+            "CP06",
+            "CP07",
+            "CP08",
+            "CP09",
+            "CP10",
+            "E007",
+            "MT011",
+            "V07",
+            "YQ012"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 40–43",
+          "period_label": "c. 610–613 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P007",
+      "name": "Abd ar-Rahman ibn Awf (RA)",
+      "category": "companion",
+      "source_profile_id": "CP07",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Early belief and Madinan support distinguish phases.",
+      "journey": [
+        {
+          "milestone_id": "M10",
+          "relationship_event_type": "early_belief",
+          "associated_incident_ids": [
+            "I027"
+          ],
+          "source_ids": [
+            "CP01",
+            "CP03",
+            "CP05",
+            "CP06",
+            "CP07",
+            "CP08",
+            "CP09",
+            "CP10",
+            "E007",
+            "MT011",
+            "V07",
+            "YQ012"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 40–43",
+          "period_label": "c. 610–613 CE"
+        },
+        {
+          "milestone_id": "M19",
+          "relationship_event_type": "migration_context",
+          "associated_incident_ids": [
+            "I050"
+          ],
+          "source_ids": [
+            "CP07",
+            "E018",
+            "V17",
+            "YQ026"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Around age 53",
+          "period_label": "622 CE / 1 AH"
+        },
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "brotherhood",
+          "associated_incident_ids": [
+            "I055"
+          ],
+          "source_ids": [
+            "CP07",
+            "E019",
+            "MT026",
+            "V18",
+            "YQ032"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P008",
+      "name": "Sa'd ibn Abi Waqqas (RA)",
+      "category": "companion",
+      "source_profile_id": "CP08",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "First encounter unknown; early convert.",
+      "journey": [
+        {
+          "milestone_id": "M10",
+          "relationship_event_type": "early_belief",
+          "associated_incident_ids": [
+            "I027"
+          ],
+          "source_ids": [
+            "CP01",
+            "CP03",
+            "CP05",
+            "CP06",
+            "CP07",
+            "CP08",
+            "CP09",
+            "CP10",
+            "E007",
+            "MT011",
+            "V07",
+            "YQ012"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 40–43",
+          "period_label": "c. 610–613 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P009",
+      "name": "Sa'id ibn Zayd (RA)",
+      "category": "companion",
+      "source_profile_id": "CP09",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "First encounter unknown; early convert.",
+      "journey": [
+        {
+          "milestone_id": "M10",
+          "relationship_event_type": "early_belief",
+          "associated_incident_ids": [
+            "I027"
+          ],
+          "source_ids": [
+            "CP01",
+            "CP03",
+            "CP05",
+            "CP06",
+            "CP07",
+            "CP08",
+            "CP09",
+            "CP10",
+            "E007",
+            "MT011",
+            "V07",
+            "YQ012"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 40–43",
+          "period_label": "c. 610–613 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P010",
+      "name": "Abu Ubaidah ibn Al-Jarrah (RA)",
+      "category": "companion",
+      "source_profile_id": "CP10",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "First encounter unknown; early convert.",
+      "journey": [
+        {
+          "milestone_id": "M10",
+          "relationship_event_type": "early_belief",
+          "associated_incident_ids": [
+            "I027"
+          ],
+          "source_ids": [
+            "CP01",
+            "CP03",
+            "CP05",
+            "CP06",
+            "CP07",
+            "CP08",
+            "CP09",
+            "CP10",
+            "E007",
+            "MT011",
+            "V07",
+            "YQ012"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 40–43",
+          "period_label": "c. 610–613 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P011",
+      "name": "Khadijah bint Khuwaylid (RA)",
+      "category": "companion_and_family",
+      "source_profile_id": "CP11",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Marriage age is conventional, first encounter unknown.",
+      "journey": [
+        {
+          "milestone_id": "M07",
+          "relationship_event_type": "marriage",
+          "associated_incident_ids": [
+            "I016",
+            "I017"
+          ],
+          "source_ids": [
+            "CP11",
+            "CP13",
+            "E004",
+            "MT007",
+            "V03",
+            "YQ009"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 25–35",
+          "period_label": "c. 595 CE onward"
+        },
+        {
+          "milestone_id": "M09",
+          "relationship_event_type": "first_revelation_support",
+          "associated_incident_ids": [
+            "I022",
+            "I023",
+            "I024"
+          ],
+          "source_ids": [
+            "CP11",
+            "E005",
+            "H003",
+            "MT009",
+            "MT010",
+            "V05",
+            "YQ010"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Around age 40",
+          "period_label": "c. 610 CE"
+        },
+        {
+          "milestone_id": "M10",
+          "relationship_event_type": "early_belief",
+          "associated_incident_ids": [
+            "I026"
+          ],
+          "source_ids": [
+            "CP11",
+            "E007",
+            "MT010",
+            "MT011",
+            "V07",
+            "YQ012"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 40–43",
+          "period_label": "c. 610–613 CE"
+        },
+        {
+          "milestone_id": "M14",
+          "relationship_event_type": "hardship",
+          "associated_incident_ids": [
+            "I038",
+            "I039"
+          ],
+          "source_ids": [
+            "CP11",
+            "E013",
+            "MT017",
+            "V12",
+            "YQ018"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 47–50",
+          "period_label": "c. 617–619 CE"
+        },
+        {
+          "milestone_id": "M15",
+          "relationship_event_type": "passing",
+          "associated_incident_ids": [
+            "I040"
+          ],
+          "source_ids": [
+            "CP11",
+            "E014",
+            "MT018",
+            "V13",
+            "YQ019"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 49–50",
+          "period_label": "c. 619–620 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P012",
+      "name": "Aishah bint Abi Bakr (RA)",
+      "category": "companion_and_family",
+      "source_profile_id": "CP12",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Household relationship began earlier, around Hijrah period; no exact meeting age. Qur'anic event links verified independently before use.",
+      "journey": [
+        {
+          "milestone_id": "M23",
+          "relationship_event_type": "household_testimony",
+          "associated_incident_ids": [
+            "I069",
+            "I072",
+            "I073"
+          ],
+          "source_ids": [
+            "CP12",
+            "E023",
+            "V23",
+            "YQ052",
+            "YQ055",
+            "YQ056",
+            "YQ069"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 56–58",
+          "period_label": "4–6 AH; sequence disputed"
+        },
+        {
+          "milestone_id": "M30",
+          "relationship_event_type": "family_care",
+          "associated_incident_ids": [
+            "I105",
+            "I106"
+          ],
+          "source_ids": [
+            "CP12",
+            "E030",
+            "MT035",
+            "V32",
+            "YQ101"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Age 63",
+          "period_label": "11 AH / 632 CE"
+        }
+      ],
+      "unmatched_incident_links": [
+        "I102"
+      ],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P013",
+      "name": "Fatimah Az-Zahra (RA)",
+      "category": "companion_and_family",
+      "source_profile_id": "CP13",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Daughter; no exact birth-age assignment.",
+      "journey": [
+        {
+          "milestone_id": "M07",
+          "relationship_event_type": "family_relationship",
+          "associated_incident_ids": [
+            "I017"
+          ],
+          "source_ids": [
+            "CP13",
+            "V03",
+            "YQ009"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 25–35",
+          "period_label": "c. 595 CE onward"
+        },
+        {
+          "milestone_id": "M15",
+          "relationship_event_type": "family_bereavement",
+          "associated_incident_ids": [
+            "I040"
+          ],
+          "source_ids": [
+            "CP13",
+            "E014",
+            "MT018",
+            "V13",
+            "YQ019"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 49–50",
+          "period_label": "c. 619–620 CE"
+        },
+        {
+          "milestone_id": "M30",
+          "relationship_event_type": "family_remembrance",
+          "associated_incident_ids": [
+            "I106"
+          ],
+          "source_ids": [
+            "CP13",
+            "E030",
+            "MT035",
+            "V32",
+            "YQ101"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Age 63",
+          "period_label": "11 AH / 632 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P014",
+      "name": "Umm Salamah (RA)",
+      "category": "companion_and_family",
+      "source_profile_id": "CP14",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Early conversion and later marriage to the Prophet ﷺ are distinct; exact first encounter unknown.",
+      "journey": [
+        {
+          "milestone_id": "M12",
+          "relationship_event_type": "refuge",
+          "associated_incident_ids": [
+            "I033",
+            "I034"
+          ],
+          "source_ids": [
+            "CP14",
+            "E011",
+            "MT014",
+            "V10",
+            "YQ015",
+            "YQ017"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 45–47",
+          "period_label": "From c. 615 CE"
+        },
+        {
+          "milestone_id": "M19",
+          "relationship_event_type": "migration",
+          "associated_incident_ids": [
+            "I050"
+          ],
+          "source_ids": [
+            "CP14",
+            "E018",
+            "V17",
+            "YQ026"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Around age 53",
+          "period_label": "622 CE / 1 AH"
+        },
+        {
+          "milestone_id": "M23",
+          "relationship_event_type": "household_context",
+          "associated_incident_ids": [
+            "I069"
+          ],
+          "source_ids": [
+            "CP14",
+            "YQ052",
+            "YQ069"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 56–58",
+          "period_label": "4–6 AH; sequence disputed"
+        },
+        {
+          "milestone_id": "M25",
+          "relationship_event_type": "counsel",
+          "associated_incident_ids": [
+            "I082"
+          ],
+          "source_ids": [
+            "CP14",
+            "V25",
+            "YQ066"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 58–59",
+          "period_label": "6 AH / c. 628 CE"
+        }
+      ],
+      "unmatched_incident_links": [
+        "I102"
+      ],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P015",
+      "name": "Umm Ayman / Barakah (RA)",
+      "category": "companion_and_family",
+      "source_profile_id": "CP15",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Childhood caregiver; not a dated first meeting. Exact conversion date unknown.",
+      "journey": [
+        {
+          "milestone_id": "M03",
+          "relationship_event_type": "family_context",
+          "associated_incident_ids": [
+            "I007"
+          ],
+          "source_ids": [
+            "CP15",
+            "MT002",
+            "V02",
+            "YQ006"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Age 0",
+          "period_label": "c. 570–571 CE"
+        },
+        {
+          "milestone_id": "M04",
+          "relationship_event_type": "childhood_care",
+          "associated_incident_ids": [
+            "I008"
+          ],
+          "source_ids": [
+            "CP15",
+            "V02"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 0–5",
+          "period_label": "Childhood"
+        },
+        {
+          "milestone_id": "M05",
+          "relationship_event_type": "continued_care",
+          "associated_incident_ids": [
+            "I010"
+          ],
+          "source_ids": [
+            "CP15",
+            "E003",
+            "MT004",
+            "YQ007"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 6–8",
+          "period_label": "Childhood"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P016",
+      "name": "Bilal ibn Rabah (RA)",
+      "category": "companion",
+      "source_profile_id": "CP16",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Earliest conversion period broadly known; role as muezzin a separate Madinan research lead.",
+      "journey": [
+        {
+          "milestone_id": "M11",
+          "relationship_event_type": "early_belief_and_persecution",
+          "associated_incident_ids": [
+            "I031"
+          ],
+          "source_ids": [
+            "CP16",
+            "E010",
+            "MT013",
+            "V09",
+            "YQ014"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 43–45",
+          "period_label": "c. 613–615 CE"
+        },
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "community_role",
+          "associated_incident_ids": [],
+          "source_ids": [
+            "CP16"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P017",
+      "name": "Ammar ibn Yasir (RA)",
+      "category": "companion",
+      "source_profile_id": "CP17",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "First meeting unknown.",
+      "journey": [
+        {
+          "milestone_id": "M11",
+          "relationship_event_type": "early_belief_and_persecution",
+          "associated_incident_ids": [
+            "I031"
+          ],
+          "source_ids": [
+            "CP17",
+            "E010",
+            "MT013",
+            "V09",
+            "YQ014"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 43–45",
+          "period_label": "c. 613–615 CE"
+        },
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "community_role",
+          "associated_incident_ids": [],
+          "source_ids": [
+            "CP17"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P018",
+      "name": "Sumayyah bint Khayyat (RA)",
+      "category": "companion",
+      "source_profile_id": "CP18",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Early community and remembrance; exact encounter unknown, no graphic detail.",
+      "journey": [
+        {
+          "milestone_id": "M11",
+          "relationship_event_type": "early_belief_and_persecution",
+          "associated_incident_ids": [
+            "I031"
+          ],
+          "source_ids": [
+            "CP18",
+            "E010",
+            "MT013",
+            "V09",
+            "YQ014"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 43–45",
+          "period_label": "c. 613–615 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P019",
+      "name": "Mus'ab ibn Umayr (RA)",
+      "category": "companion",
+      "source_profile_id": "CP19",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "First conversion precedes teaching and later remembrance.",
+      "journey": [
+        {
+          "milestone_id": "M10",
+          "relationship_event_type": "early_belief",
+          "associated_incident_ids": [
+            "I028"
+          ],
+          "source_ids": [
+            "CP19",
+            "E007",
+            "V07",
+            "YQ012",
+            "YQ013"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 40–43",
+          "period_label": "c. 610–613 CE"
+        },
+        {
+          "milestone_id": "M18",
+          "relationship_event_type": "teacher_in_yathrib",
+          "associated_incident_ids": [
+            "I048"
+          ],
+          "source_ids": [
+            "CP19",
+            "CP21",
+            "CP34",
+            "V16",
+            "YQ024",
+            "YQ025"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 51–53",
+          "period_label": "c. 620–622 CE"
+        },
+        {
+          "milestone_id": "M22",
+          "relationship_event_type": "remembrance",
+          "associated_incident_ids": [
+            "I064",
+            "I065"
+          ],
+          "source_ids": [
+            "CP19",
+            "E022",
+            "MT029",
+            "V22",
+            "YQ046",
+            "YQ047",
+            "YQ048"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 55–57",
+          "period_label": "3–4 AH / c. 625–626 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P020",
+      "name": "Khabab ibn Al-Aratt (RA)",
+      "category": "companion",
+      "source_profile_id": "CP20",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "First meeting unknown.",
+      "journey": [
+        {
+          "milestone_id": "M11",
+          "relationship_event_type": "early_belief_and_persecution",
+          "associated_incident_ids": [
+            "I031"
+          ],
+          "source_ids": [
+            "CP20",
+            "E010",
+            "MT013",
+            "V09",
+            "YQ014"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 43–45",
+          "period_label": "c. 613–615 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P021",
+      "name": "Sa'd ibn Mu'adh (RA)",
+      "category": "companion",
+      "source_profile_id": "CP21",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Belief through Mus'ab does not establish direct first encounter. Later role and sensitive reports require verification.",
+      "journey": [
+        {
+          "milestone_id": "M18",
+          "relationship_event_type": "belief_through_musab",
+          "associated_incident_ids": [
+            "I048"
+          ],
+          "source_ids": [
+            "CP19",
+            "CP21",
+            "CP34",
+            "V16",
+            "YQ024",
+            "YQ025"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 51–53",
+          "period_label": "c. 620–622 CE"
+        },
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "ansar_leadership",
+          "associated_incident_ids": [
+            "I055"
+          ],
+          "source_ids": [
+            "CP21",
+            "E019",
+            "MT026",
+            "V18",
+            "YQ032"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        },
+        {
+          "milestone_id": "M24",
+          "relationship_event_type": "community_context",
+          "associated_incident_ids": [
+            "I075"
+          ],
+          "source_ids": [
+            "CP21",
+            "E024",
+            "MT030",
+            "V24",
+            "YQ057",
+            "YQ058"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 57–58",
+          "period_label": "5 AH / c. 627 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P022",
+      "name": "Sa'd ibn Ubadah (RA)",
+      "category": "companion",
+      "source_profile_id": "CP22",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Exact participation and first meeting require verification.",
+      "journey": [
+        {
+          "milestone_id": "M18",
+          "relationship_event_type": "aqabah_context",
+          "associated_incident_ids": [
+            "I049"
+          ],
+          "source_ids": [
+            "CP22",
+            "E017",
+            "MT022",
+            "V16",
+            "YQ025"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 51–53",
+          "period_label": "c. 620–622 CE"
+        },
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "ansar_role",
+          "associated_incident_ids": [
+            "I055"
+          ],
+          "source_ids": [
+            "CP22",
+            "E019",
+            "MT026",
+            "V18",
+            "YQ032"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P023",
+      "name": "Abu Ayyub Al-Ansari (RA)",
+      "category": "companion",
+      "source_profile_id": "CP23",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Hosting marks a distinct relationship; first meeting not fixed.",
+      "journey": [
+        {
+          "milestone_id": "M18",
+          "relationship_event_type": "aqabah_context",
+          "associated_incident_ids": [
+            "I049"
+          ],
+          "source_ids": [
+            "CP23",
+            "E017",
+            "MT022",
+            "V16",
+            "YQ025"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 51–53",
+          "period_label": "c. 620–622 CE"
+        },
+        {
+          "milestone_id": "M19",
+          "relationship_event_type": "welcoming_host",
+          "associated_incident_ids": [
+            "I052"
+          ],
+          "source_ids": [
+            "CP23",
+            "MT024",
+            "V17",
+            "YQ028"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Around age 53",
+          "period_label": "622 CE / 1 AH"
+        },
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "community_role",
+          "associated_incident_ids": [
+            "I053",
+            "I055"
+          ],
+          "source_ids": [
+            "CP23",
+            "E019",
+            "MT025",
+            "MT026",
+            "V18",
+            "YQ031",
+            "YQ032"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P024",
+      "name": "Ubay ibn Ka'b (RA)",
+      "category": "companion",
+      "source_profile_id": "CP24",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Aqabah participation and scribal milestones need source confirmation.",
+      "journey": [
+        {
+          "milestone_id": "M18",
+          "relationship_event_type": "early_ansar_context",
+          "associated_incident_ids": [
+            "I049"
+          ],
+          "source_ids": [
+            "CP24",
+            "E017",
+            "MT022",
+            "V16",
+            "YQ025"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 51–53",
+          "period_label": "c. 620–622 CE"
+        },
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "quran_learning_and_transmission",
+          "associated_incident_ids": [
+            "I058"
+          ],
+          "source_ids": [
+            "CP24",
+            "CP25",
+            "CP29",
+            "CP35",
+            "CP47",
+            "CP48",
+            "V18"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P025",
+      "name": "Mu'adh ibn Jabal (RA)",
+      "category": "companion",
+      "source_profile_id": "CP25",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Exact first encounter and appointment dates not established here.",
+      "journey": [
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "early_madinan_learning",
+          "associated_incident_ids": [
+            "I058"
+          ],
+          "source_ids": [
+            "CP24",
+            "CP25",
+            "CP29",
+            "CP35",
+            "CP47",
+            "CP48",
+            "V18"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        },
+        {
+          "milestone_id": "M28",
+          "relationship_event_type": "teaching_context",
+          "associated_incident_ids": [
+            "I098"
+          ],
+          "source_ids": [
+            "CP25",
+            "YQ094",
+            "YQ095"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 61–63",
+          "period_label": "9–10 AH / c. 630–632 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P026",
+      "name": "Khalid ibn Al-Walid (RA)",
+      "category": "companion",
+      "source_profile_id": "CP26",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Late-Madinan conversion; no inference about earlier encounters.",
+      "journey": [
+        {
+          "milestone_id": "M27",
+          "relationship_event_type": "late_acceptance_of_islam",
+          "associated_incident_ids": [
+            "I090",
+            "I091"
+          ],
+          "source_ids": [
+            "CP26",
+            "E028",
+            "MT033",
+            "V28",
+            "YQ072",
+            "YQ076",
+            "YQ077",
+            "YQ078",
+            "YQ079",
+            "YQ080",
+            "YQ081"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 60–61",
+          "period_label": "8 AH / c. 629–630 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P027",
+      "name": "Abu Hurayrah (RA)",
+      "category": "companion",
+      "source_profile_id": "CP27",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Arrival linked to Khaybar period; later transmission separate from meeting.",
+      "journey": [
+        {
+          "milestone_id": "M26",
+          "relationship_event_type": "arrival",
+          "associated_incident_ids": [
+            "I086"
+          ],
+          "source_ids": [
+            "CP27",
+            "CP31",
+            "YQ070"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 59–60",
+          "period_label": "Late 6–7 AH / c. 628–629 CE"
+        },
+        {
+          "milestone_id": "M28",
+          "relationship_event_type": "pilgrimage_context",
+          "associated_incident_ids": [
+            "I100"
+          ],
+          "source_ids": [
+            "CP27",
+            "YQ099"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 61–63",
+          "period_label": "9–10 AH / c. 630–632 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P028",
+      "name": "Abdullah ibn Mas'ud (RA)",
+      "category": "companion",
+      "source_profile_id": "CP28",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Early acceptance distinct from narration role; exact encounter unknown.",
+      "journey": [
+        {
+          "milestone_id": "M10",
+          "relationship_event_type": "early_belief",
+          "associated_incident_ids": [
+            "I028"
+          ],
+          "source_ids": [
+            "CP28",
+            "E007",
+            "V07",
+            "YQ012",
+            "YQ013"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 40–43",
+          "period_label": "c. 610–613 CE"
+        },
+        {
+          "milestone_id": "M11",
+          "relationship_event_type": "public_recitation",
+          "associated_incident_ids": [
+            "I031"
+          ],
+          "source_ids": [
+            "CP28",
+            "E010",
+            "MT013",
+            "V09",
+            "YQ014"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 43–45",
+          "period_label": "c. 613–615 CE"
+        },
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "transmission_context",
+          "associated_incident_ids": [],
+          "source_ids": [
+            "CP28"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P029",
+      "name": "Zayd ibn Thabit (RA)",
+      "category": "companion",
+      "source_profile_id": "CP29",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Madinan formative connection; timing of role requires specific sources.",
+      "journey": [
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "learning_and_scribal_role",
+          "associated_incident_ids": [
+            "I058"
+          ],
+          "source_ids": [
+            "CP24",
+            "CP25",
+            "CP29",
+            "CP35",
+            "CP47",
+            "CP48",
+            "V18"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P030",
+      "name": "Hamzah ibn Abd Al-Muttalib (RA)",
+      "category": "companion_and_family",
+      "source_profile_id": "CP30",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Uncle relationship predates conversion; exact conversion chronology disputed.",
+      "journey": [
+        {
+          "milestone_id": "M11",
+          "relationship_event_type": "family_context",
+          "associated_incident_ids": [
+            "I029"
+          ],
+          "source_ids": [
+            "CP30",
+            "E008",
+            "MT012",
+            "V08",
+            "YQ012",
+            "YQ013"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 43–45",
+          "period_label": "c. 613–615 CE"
+        },
+        {
+          "milestone_id": "M13",
+          "relationship_event_type": "acceptance_of_islam",
+          "associated_incident_ids": [
+            "I036"
+          ],
+          "source_ids": [
+            "CP30",
+            "E012",
+            "MT015",
+            "V11",
+            "YQ018"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 45–47",
+          "period_label": "c. 615–617 CE"
+        },
+        {
+          "milestone_id": "M21",
+          "relationship_event_type": "community_role",
+          "associated_incident_ids": [
+            "I061"
+          ],
+          "source_ids": [
+            "CP30",
+            "E021",
+            "MT028",
+            "V21",
+            "YQ036",
+            "YQ037",
+            "YQ038"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 54–55",
+          "period_label": "2 AH / c. 624 CE"
+        },
+        {
+          "milestone_id": "M22",
+          "relationship_event_type": "remembrance",
+          "associated_incident_ids": [
+            "I064",
+            "I065"
+          ],
+          "source_ids": [
+            "CP30",
+            "E022",
+            "MT029",
+            "V22",
+            "YQ046",
+            "YQ047",
+            "YQ048"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 55–57",
+          "period_label": "3–4 AH / c. 625–626 CE"
+        }
+      ],
+      "unmatched_incident_links": [
+        "I038"
+      ],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P031",
+      "name": "Ja'far ibn Abi Talib (RA)",
+      "category": "companion_and_family",
+      "source_profile_id": "CP31",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Earlier cousin/early-belief relationship precedes migration and return.",
+      "journey": [
+        {
+          "milestone_id": "M12",
+          "relationship_event_type": "refuge_and_audience",
+          "associated_incident_ids": [
+            "I034",
+            "I035"
+          ],
+          "source_ids": [
+            "CP31",
+            "E011",
+            "V10",
+            "YQ017"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 45–47",
+          "period_label": "From c. 615 CE"
+        },
+        {
+          "milestone_id": "M26",
+          "relationship_event_type": "return",
+          "associated_incident_ids": [
+            "I086"
+          ],
+          "source_ids": [
+            "CP27",
+            "CP31",
+            "YQ070"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 59–60",
+          "period_label": "Late 6–7 AH / c. 628–629 CE"
+        },
+        {
+          "milestone_id": "M27",
+          "relationship_event_type": "remembrance",
+          "associated_incident_ids": [
+            "I088"
+          ],
+          "source_ids": [
+            "B15",
+            "CP31",
+            "YQ073",
+            "YQ074"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 60–61",
+          "period_label": "8 AH / c. 629–630 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P032",
+      "name": "Abdullah ibn Rawahah (RA)",
+      "category": "companion",
+      "source_profile_id": "CP32",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "First meeting not confirmed; later contribution and passing separate.",
+      "journey": [
+        {
+          "milestone_id": "M18",
+          "relationship_event_type": "aqabah_context",
+          "associated_incident_ids": [
+            "I049"
+          ],
+          "source_ids": [
+            "CP32",
+            "E017",
+            "MT022",
+            "V16",
+            "YQ025"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 51–53",
+          "period_label": "c. 620–622 CE"
+        },
+        {
+          "milestone_id": "M27",
+          "relationship_event_type": "remembrance",
+          "associated_incident_ids": [
+            "I088"
+          ],
+          "source_ids": [
+            "B15",
+            "CP32",
+            "YQ073",
+            "YQ074"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 60–61",
+          "period_label": "8 AH / c. 629–630 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P033",
+      "name": "Zayd ibn Harithah (RA)",
+      "category": "companion_and_family",
+      "source_profile_id": "CP33",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Relationship, belief and later legislation are distinct; no invented private motives.",
+      "journey": [
+        {
+          "milestone_id": "M07",
+          "relationship_event_type": "household_relationship",
+          "associated_incident_ids": [
+            "I018"
+          ],
+          "source_ids": [
+            "CP33",
+            "X01",
+            "YQ010"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 25–35",
+          "period_label": "c. 595 CE onward"
+        },
+        {
+          "milestone_id": "M10",
+          "relationship_event_type": "early_belief",
+          "associated_incident_ids": [
+            "I026"
+          ],
+          "source_ids": [
+            "CP33",
+            "E007",
+            "MT010",
+            "MT011",
+            "V07",
+            "YQ012"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 40–43",
+          "period_label": "c. 610–613 CE"
+        },
+        {
+          "milestone_id": "M16",
+          "relationship_event_type": "taif_context",
+          "associated_incident_ids": [
+            "I042",
+            "I043"
+          ],
+          "source_ids": [
+            "CP33",
+            "D03",
+            "D09",
+            "E015",
+            "MT020",
+            "V14",
+            "YQ020"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 50–51",
+          "period_label": "After Year of Grief"
+        },
+        {
+          "milestone_id": "M23",
+          "relationship_event_type": "later_family_legislation",
+          "associated_incident_ids": [
+            "I074"
+          ],
+          "source_ids": [
+            "CP33",
+            "YQ069"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 56–58",
+          "period_label": "4–6 AH; sequence disputed"
+        },
+        {
+          "milestone_id": "M27",
+          "relationship_event_type": "remembrance",
+          "associated_incident_ids": [
+            "I088"
+          ],
+          "source_ids": [
+            "B15",
+            "CP33",
+            "YQ073",
+            "YQ074"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 60–61",
+          "period_label": "8 AH / c. 629–630 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P034",
+      "name": "Usayd ibn Hudayr (RA)",
+      "category": "companion",
+      "source_profile_id": "CP34",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "First direct encounter uncertain.",
+      "journey": [
+        {
+          "milestone_id": "M18",
+          "relationship_event_type": "belief_through_musab",
+          "associated_incident_ids": [
+            "I048"
+          ],
+          "source_ids": [
+            "CP19",
+            "CP21",
+            "CP34",
+            "V16",
+            "YQ024",
+            "YQ025"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 51–53",
+          "period_label": "c. 620–622 CE"
+        },
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "ansar_role",
+          "associated_incident_ids": [],
+          "source_ids": [
+            "CP34"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P035",
+      "name": "Al-Bara ibn Azib (RA)",
+      "category": "companion",
+      "source_profile_id": "CP35",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "First meeting not established; later narrations are not first-meeting proof.",
+      "journey": [
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "early_madinan_context",
+          "associated_incident_ids": [
+            "I058"
+          ],
+          "source_ids": [
+            "CP24",
+            "CP25",
+            "CP29",
+            "CP35",
+            "CP47",
+            "CP48",
+            "V18"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P036",
+      "name": "Abu Talib ibn Abd Al-Muttalib",
+      "category": "family_not_companion_profile",
+      "source_profile_id": "CP36",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Uncle and protector; theological assertions about his belief remain disputed and research-only.",
+      "journey": [
+        {
+          "milestone_id": "M05",
+          "relationship_event_type": "guardian",
+          "associated_incident_ids": [
+            "I012"
+          ],
+          "source_ids": [
+            "CP36",
+            "E003",
+            "MT005",
+            "YQ007"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 6–8",
+          "period_label": "Childhood"
+        },
+        {
+          "milestone_id": "M11",
+          "relationship_event_type": "familial_protection",
+          "associated_incident_ids": [
+            "I029",
+            "I030"
+          ],
+          "source_ids": [
+            "CP36",
+            "E008",
+            "E009",
+            "MT012",
+            "V08",
+            "V09",
+            "YQ012",
+            "YQ013"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 43–45",
+          "period_label": "c. 613–615 CE"
+        },
+        {
+          "milestone_id": "M14",
+          "relationship_event_type": "family_hardship",
+          "associated_incident_ids": [
+            "I038",
+            "I039"
+          ],
+          "source_ids": [
+            "CP36",
+            "E013",
+            "MT017",
+            "V12",
+            "YQ018"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 47–50",
+          "period_label": "c. 617–619 CE"
+        },
+        {
+          "milestone_id": "M15",
+          "relationship_event_type": "passing",
+          "associated_incident_ids": [
+            "I041"
+          ],
+          "source_ids": [
+            "CP36",
+            "E014",
+            "MT019",
+            "V13",
+            "YQ019"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 49–50",
+          "period_label": "c. 619–620 CE"
+        }
+      ],
+      "unmatched_incident_links": [
+        "I013",
+        "I014",
+        "I019"
+      ],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P037",
+      "name": "Abd Al-Muttalib ibn Hashim",
+      "category": "family_before_prophethood",
+      "source_profile_id": "CP37",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Grandfather; not categorized as companion.",
+      "journey": [
+        {
+          "milestone_id": "M02",
+          "relationship_event_type": "family_lineage",
+          "associated_incident_ids": [
+            "I003",
+            "I004",
+            "I005"
+          ],
+          "source_ids": [
+            "CP37",
+            "E002",
+            "MI03",
+            "MT002",
+            "YQ005",
+            "YQ006"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Before birth",
+          "period_label": "Before / around c. 570 CE"
+        },
+        {
+          "milestone_id": "M03",
+          "relationship_event_type": "family_context",
+          "associated_incident_ids": [
+            "I007"
+          ],
+          "source_ids": [
+            "CP37",
+            "MT002",
+            "V02",
+            "YQ006"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Age 0",
+          "period_label": "c. 570–571 CE"
+        },
+        {
+          "milestone_id": "M05",
+          "relationship_event_type": "guardianship",
+          "associated_incident_ids": [
+            "I011"
+          ],
+          "source_ids": [
+            "CP37",
+            "MT004",
+            "MT005",
+            "YQ007"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 6–8",
+          "period_label": "Childhood"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P038",
+      "name": "Aminah bint Wahb",
+      "category": "family_before_prophethood",
+      "source_profile_id": "CP38",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Mother; not categorized as companion.",
+      "journey": [
+        {
+          "milestone_id": "M02",
+          "relationship_event_type": "family_context",
+          "associated_incident_ids": [
+            "I006"
+          ],
+          "source_ids": [
+            "CP38",
+            "E002",
+            "MT002",
+            "V02",
+            "YQ005",
+            "YQ006"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Before birth",
+          "period_label": "Before / around c. 570 CE"
+        },
+        {
+          "milestone_id": "M03",
+          "relationship_event_type": "mother",
+          "associated_incident_ids": [
+            "I007"
+          ],
+          "source_ids": [
+            "CP38",
+            "MT002",
+            "V02",
+            "YQ006"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Age 0",
+          "period_label": "c. 570–571 CE"
+        },
+        {
+          "milestone_id": "M04",
+          "relationship_event_type": "early_care",
+          "associated_incident_ids": [
+            "I008",
+            "I009"
+          ],
+          "source_ids": [
+            "CP15",
+            "CP38",
+            "E003",
+            "MT003",
+            "V02",
+            "YQ007"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 0–5",
+          "period_label": "Childhood"
+        },
+        {
+          "milestone_id": "M05",
+          "relationship_event_type": "passing",
+          "associated_incident_ids": [
+            "I010"
+          ],
+          "source_ids": [
+            "CP38",
+            "E003",
+            "MT004",
+            "YQ007"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 6–8",
+          "period_label": "Childhood"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P039",
+      "name": "Abu Dhar Al-Ghifari (RA)",
+      "category": "companion",
+      "source_profile_id": "CP39",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Exact year and direct encounter sequence require verification.",
+      "journey": [
+        {
+          "milestone_id": "M10",
+          "relationship_event_type": "early_belief",
+          "associated_incident_ids": [
+            "I028"
+          ],
+          "source_ids": [
+            "CP39",
+            "E007",
+            "V07",
+            "YQ012",
+            "YQ013"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 40–43",
+          "period_label": "c. 610–613 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P040",
+      "name": "Salman Al-Farisi (RA)",
+      "category": "companion",
+      "source_profile_id": "CP40",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Traditional accounts relate encounter to arrival at Quba; exact date and details need source validation.",
+      "journey": [
+        {
+          "milestone_id": "M19",
+          "relationship_event_type": "arrival_period_encounter",
+          "associated_incident_ids": [
+            "I052"
+          ],
+          "source_ids": [
+            "CP23",
+            "CP40",
+            "MT024",
+            "V17",
+            "YQ028"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Around age 53",
+          "period_label": "622 CE / 1 AH"
+        },
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "community_role",
+          "associated_incident_ids": [
+            "I053"
+          ],
+          "source_ids": [
+            "CP40",
+            "MT025",
+            "V18",
+            "YQ031"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        },
+        {
+          "milestone_id": "M24",
+          "relationship_event_type": "consultation",
+          "associated_incident_ids": [
+            "I075",
+            "I076"
+          ],
+          "source_ids": [
+            "CP40",
+            "E024",
+            "MT030",
+            "V24",
+            "YQ057",
+            "YQ058"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 57–58",
+          "period_label": "5 AH / c. 627 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P041",
+      "name": "Suhayb Ar-Rumi (RA)",
+      "category": "companion",
+      "source_profile_id": "CP41",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Early acceptance distinct from migration; exact first encounter unknown.",
+      "journey": [
+        {
+          "milestone_id": "M11",
+          "relationship_event_type": "early_belief",
+          "associated_incident_ids": [
+            "I031"
+          ],
+          "source_ids": [
+            "CP41",
+            "E010",
+            "MT013",
+            "V09",
+            "YQ014"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 43–45",
+          "period_label": "c. 613–615 CE"
+        },
+        {
+          "milestone_id": "M19",
+          "relationship_event_type": "migration_context",
+          "associated_incident_ids": [
+            "I050"
+          ],
+          "source_ids": [
+            "CP41",
+            "E018",
+            "V17",
+            "YQ026"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Around age 53",
+          "period_label": "622 CE / 1 AH"
+        }
+      ],
+      "unmatched_incident_links": [
+        "I028"
+      ],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P042",
+      "name": "Thumamah ibn Uthal (RA)",
+      "category": "companion",
+      "source_profile_id": "CP42",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Inherited 5–6 AH association is broad and not a fixed conversion date.",
+      "journey": [
+        {
+          "milestone_id": "M25",
+          "relationship_event_type": "later_madinan_acceptance_context",
+          "associated_incident_ids": [],
+          "source_ids": [
+            "CP42"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 58–59",
+          "period_label": "6 AH / c. 628 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P043",
+      "name": "Ka'b ibn Zuhayr (RA)",
+      "category": "companion",
+      "source_profile_id": "CP43",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Later-Madinan context; no exact meeting date or reproduced poem.",
+      "journey": [
+        {
+          "milestone_id": "M27",
+          "relationship_event_type": "poetry_and_reconciliation",
+          "associated_incident_ids": [
+            "I094"
+          ],
+          "source_ids": [
+            "CP43",
+            "YQ084"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 60–61",
+          "period_label": "8 AH / c. 629–630 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P044",
+      "name": "Ikrimah ibn Abi Jahl (RA)",
+      "category": "companion",
+      "source_profile_id": "CP44",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Post-conquest acceptance in traditional account; first meeting unknown.",
+      "journey": [
+        {
+          "milestone_id": "M27",
+          "relationship_event_type": "late_acceptance_context",
+          "associated_incident_ids": [
+            "I091"
+          ],
+          "source_ids": [
+            "CP44",
+            "E028",
+            "MT033",
+            "V28",
+            "YQ076",
+            "YQ077",
+            "YQ078",
+            "YQ079",
+            "YQ080",
+            "YQ081"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 60–61",
+          "period_label": "8 AH / c. 629–630 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P045",
+      "name": "Safiyyah bint Abd Al-Muttalib (RA)",
+      "category": "companion_and_family",
+      "source_profile_id": "CP45",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Aunt; relationship predates conversion; exact date unknown; distinguish from Safiyyah bint Huyayy.",
+      "journey": [
+        {
+          "milestone_id": "M11",
+          "relationship_event_type": "early_makkan_context",
+          "associated_incident_ids": [],
+          "source_ids": [
+            "CP45"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 43–45",
+          "period_label": "c. 613–615 CE"
+        },
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "community_context",
+          "associated_incident_ids": [],
+          "source_ids": [
+            "CP45"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P046",
+      "name": "Hassan ibn Thabit (RA)",
+      "category": "companion",
+      "source_profile_id": "CP46",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Aqabah attribution requires verification; exact first encounter unknown.",
+      "journey": [
+        {
+          "milestone_id": "M18",
+          "relationship_event_type": "early_ansar_context",
+          "associated_incident_ids": [
+            "I049"
+          ],
+          "source_ids": [
+            "CP46",
+            "E017",
+            "MT022",
+            "V16",
+            "YQ025"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 51–53",
+          "period_label": "c. 620–622 CE"
+        },
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "poetry_and_community",
+          "associated_incident_ids": [],
+          "source_ids": [
+            "CP46"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P047",
+      "name": "Umm Sulaym (RA)",
+      "category": "companion",
+      "source_profile_id": "CP47",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Aqabah-era association is a candidate, not proven personal attendance.",
+      "journey": [
+        {
+          "milestone_id": "M18",
+          "relationship_event_type": "early_ansar_context",
+          "associated_incident_ids": [
+            "I049"
+          ],
+          "source_ids": [
+            "CP47",
+            "E017",
+            "MT022",
+            "V16",
+            "YQ025"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 51–53",
+          "period_label": "c. 620–622 CE"
+        },
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "family_and_community",
+          "associated_incident_ids": [
+            "I058"
+          ],
+          "source_ids": [
+            "CP24",
+            "CP25",
+            "CP29",
+            "CP35",
+            "CP47",
+            "CP48",
+            "V18"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P048",
+      "name": "Anas ibn Malik (RA)",
+      "category": "companion",
+      "source_profile_id": "CP48",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Traditionally service began in Madinah; exact date and first encounter unknown.",
+      "journey": [
+        {
+          "milestone_id": "M19",
+          "relationship_event_type": "arrival_period",
+          "associated_incident_ids": [
+            "I052"
+          ],
+          "source_ids": [
+            "CP23",
+            "CP48",
+            "MT024",
+            "V17",
+            "YQ028"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Around age 53",
+          "period_label": "622 CE / 1 AH"
+        },
+        {
+          "milestone_id": "M20",
+          "relationship_event_type": "service_and_learning",
+          "associated_incident_ids": [
+            "I054",
+            "I058"
+          ],
+          "source_ids": [
+            "CP24",
+            "CP25",
+            "CP29",
+            "CP35",
+            "CP47",
+            "CP48",
+            "E019",
+            "MT025",
+            "V18",
+            "YQ030",
+            "YQ031"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 53–54",
+          "period_label": "1 AH / c. 622–623 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P049",
+      "name": "Abu Sufyan ibn Harb (RA)",
+      "category": "companion",
+      "source_profile_id": "CP49",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Pre-conversion relationship differs from later acceptance; no exact encounter date.",
+      "journey": [
+        {
+          "milestone_id": "M11",
+          "relationship_event_type": "makkan_context",
+          "associated_incident_ids": [
+            "I030"
+          ],
+          "source_ids": [
+            "CP49",
+            "E009",
+            "V09",
+            "YQ013"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 43–45",
+          "period_label": "c. 613–615 CE"
+        },
+        {
+          "milestone_id": "M27",
+          "relationship_event_type": "late_acceptance",
+          "associated_incident_ids": [
+            "I091"
+          ],
+          "source_ids": [
+            "CP49",
+            "E028",
+            "MT033",
+            "V28",
+            "YQ076",
+            "YQ077",
+            "YQ078",
+            "YQ079",
+            "YQ080",
+            "YQ081"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 60–61",
+          "period_label": "8 AH / c. 629–630 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P050",
+      "name": "Nuaym ibn Mas'ud (RA)",
+      "category": "companion",
+      "source_profile_id": "CP50",
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Association with al-Ahzab period; exact encounter date not established, no tactical details.",
+      "journey": [
+        {
+          "milestone_id": "M24",
+          "relationship_event_type": "later_madinan_acceptance_context",
+          "associated_incident_ids": [],
+          "source_ids": [
+            "CP50"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 57–58",
+          "period_label": "5 AH / c. 627 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P051",
+      "name": "Abdullah ibn Abd al-Muttalib",
+      "category": "family_before_prophethood",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Abdullah ibn Abd al-Muttalib; traditional death before birth.",
+      "journey": [
+        {
+          "milestone_id": "M02",
+          "relationship_event_type": "father",
+          "associated_incident_ids": [
+            "I006"
+          ],
+          "source_ids": [
+            "E002",
+            "MT002",
+            "V02",
+            "YQ005",
+            "YQ006"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Before birth",
+          "period_label": "Before / around c. 570 CE"
+        },
+        {
+          "milestone_id": "M03",
+          "relationship_event_type": "family_context",
+          "associated_incident_ids": [
+            "I007"
+          ],
+          "source_ids": [
+            "E002",
+            "MT002",
+            "V02",
+            "YQ005",
+            "YQ006"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Age 0",
+          "period_label": "c. 570–571 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P052",
+      "name": "Halimah al-Sa’diyyah",
+      "category": "family_caregiver",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Halimah al-Sa'diyyah; traditional early care, later belief status not adjudicated here.",
+      "journey": [
+        {
+          "milestone_id": "M04",
+          "relationship_event_type": "foster_care",
+          "associated_incident_ids": [
+            "I009"
+          ],
+          "source_ids": [
+            "E003",
+            "MT003",
+            "YQ007"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 0–5",
+          "period_label": "Childhood"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P053",
+      "name": "Waraqah ibn Nawfal",
+      "category": "historical_context",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Waraqah ibn Nawfal; historical acquaintance, not classified as a companion here.",
+      "journey": [
+        {
+          "milestone_id": "M09",
+          "relationship_event_type": "consultation_context",
+          "associated_incident_ids": [
+            "I023",
+            "I024"
+          ],
+          "source_ids": [
+            "E005",
+            "H003",
+            "MT009",
+            "MT010",
+            "V05",
+            "YQ010"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Around age 40",
+          "period_label": "c. 610 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P054",
+      "name": "Al-Arqam ibn Abi al-Arqam",
+      "category": "companion",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Al-Arqam ibn Abi al-Arqam; early teaching context, dates need review.",
+      "journey": [
+        {
+          "milestone_id": "M10",
+          "relationship_event_type": "early_teaching_context",
+          "associated_incident_ids": [
+            "I028"
+          ],
+          "source_ids": [
+            "E007",
+            "V07",
+            "YQ012",
+            "YQ013"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 40–43",
+          "period_label": "c. 610–613 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P055",
+      "name": "Qasim ibn Muhammad",
+      "category": "family_child",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Qasim; traditional biography, no precise birth date.",
+      "journey": [
+        {
+          "milestone_id": "M07",
+          "relationship_event_type": "household_context",
+          "associated_incident_ids": [
+            "I017"
+          ],
+          "source_ids": [
+            "CP13",
+            "V03",
+            "YQ009"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 25–35",
+          "period_label": "c. 595 CE onward"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P056",
+      "name": "Ruqayyah bint Muhammad",
+      "category": "companion_and_family",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Ruqayyah; no precise birth date.",
+      "journey": [
+        {
+          "milestone_id": "M07",
+          "relationship_event_type": "household_context",
+          "associated_incident_ids": [
+            "I017"
+          ],
+          "source_ids": [
+            "CP13",
+            "E011",
+            "V03",
+            "YQ009",
+            "YQ017"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 25–35",
+          "period_label": "c. 595 CE onward"
+        },
+        {
+          "milestone_id": "M12",
+          "relationship_event_type": "migration_context",
+          "associated_incident_ids": [
+            "I033"
+          ],
+          "source_ids": [
+            "E011",
+            "MT014",
+            "V03",
+            "V10",
+            "YQ015",
+            "YQ017"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 45–47",
+          "period_label": "From c. 615 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P057",
+      "name": "Zaynab bint Muhammad",
+      "category": "companion_and_family",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Zaynab bint Muhammad; no precise birth date.",
+      "journey": [
+        {
+          "milestone_id": "M07",
+          "relationship_event_type": "household_context",
+          "associated_incident_ids": [
+            "I017"
+          ],
+          "source_ids": [
+            "CP13",
+            "V03",
+            "YQ009"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 25–35",
+          "period_label": "c. 595 CE onward"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P058",
+      "name": "Umm Kulthum bint Muhammad",
+      "category": "companion_and_family",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Umm Kulthum; no precise birth date.",
+      "journey": [
+        {
+          "milestone_id": "M07",
+          "relationship_event_type": "household_context",
+          "associated_incident_ids": [
+            "I017"
+          ],
+          "source_ids": [
+            "CP13",
+            "V03",
+            "YQ009"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 25–35",
+          "period_label": "c. 595 CE onward"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P059",
+      "name": "Abdullah ibn Muhammad",
+      "category": "family_child",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Abdullah (son); names and chronology require review.",
+      "journey": [
+        {
+          "milestone_id": "M07",
+          "relationship_event_type": "household_context",
+          "associated_incident_ids": [
+            "I017"
+          ],
+          "source_ids": [
+            "CP13",
+            "V03",
+            "YQ009"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 25–35",
+          "period_label": "c. 595 CE onward"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P060",
+      "name": "Najashi",
+      "category": "historical_associate",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Najashi; no physical encounter with the Prophet ﷺ claimed.",
+      "journey": [
+        {
+          "milestone_id": "M12",
+          "relationship_event_type": "refuge_context",
+          "associated_incident_ids": [
+            "I034",
+            "I035"
+          ],
+          "source_ids": [
+            "E011",
+            "V10",
+            "YQ017",
+            "YQ071"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 45–47",
+          "period_label": "From c. 615 CE"
+        },
+        {
+          "milestone_id": "M26",
+          "relationship_event_type": "correspondence_context",
+          "associated_incident_ids": [
+            "I084"
+          ],
+          "source_ids": [
+            "E011",
+            "E026",
+            "MT032",
+            "V26",
+            "YQ017",
+            "YQ071"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 59–60",
+          "period_label": "Late 6–7 AH / c. 628–629 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P061",
+      "name": "As’ad ibn Zurarah",
+      "category": "companion",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "As'ad ibn Zurarah; identity and reports to verify.",
+      "journey": [
+        {
+          "milestone_id": "M18",
+          "relationship_event_type": "yathrib_contact_and_teaching",
+          "associated_incident_ids": [
+            "I046",
+            "I047",
+            "I048"
+          ],
+          "source_ids": [
+            "CP19",
+            "CP21",
+            "CP34",
+            "E017",
+            "V16",
+            "YQ024",
+            "YQ025"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 51–53",
+          "period_label": "c. 620–622 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P062",
+      "name": "Asma bint Abi Bakr",
+      "category": "companion",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Asma bint Abi Bakr; source of family-related migration account.",
+      "journey": [
+        {
+          "milestone_id": "M19",
+          "relationship_event_type": "migration_family_support",
+          "associated_incident_ids": [
+            "I051"
+          ],
+          "source_ids": [
+            "E018",
+            "H006",
+            "MT023",
+            "V17",
+            "YQ027"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Around age 53",
+          "period_label": "622 CE / 1 AH"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P063",
+      "name": "Zaynab bint Jahsh",
+      "category": "companion_and_family",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Zaynab bint Jahsh; distinct from daughter Zaynab.",
+      "journey": [
+        {
+          "milestone_id": "M23",
+          "relationship_event_type": "marriage_and_legislation_context",
+          "associated_incident_ids": [
+            "I069",
+            "I074"
+          ],
+          "source_ids": [
+            "YQ052",
+            "YQ069"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 56–58",
+          "period_label": "4–6 AH; sequence disputed"
+        }
+      ],
+      "unmatched_incident_links": [
+        "I102"
+      ],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P064",
+      "name": "Juwayriyah bint al-Harith",
+      "category": "companion_and_family",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Juwayriyah bint al-Harith; sensitive context requires specialist review.",
+      "journey": [
+        {
+          "milestone_id": "M23",
+          "relationship_event_type": "household_context",
+          "associated_incident_ids": [
+            "I069",
+            "I071"
+          ],
+          "source_ids": [
+            "B09",
+            "YQ052",
+            "YQ054",
+            "YQ069"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 56–58",
+          "period_label": "4–6 AH; sequence disputed"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P065",
+      "name": "Suhayl ibn Amr",
+      "category": "companion",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Suhayl ibn Amr; treaty role precedes acceptance.",
+      "journey": [
+        {
+          "milestone_id": "M25",
+          "relationship_event_type": "negotiation_context",
+          "associated_incident_ids": [
+            "I081"
+          ],
+          "source_ids": [
+            "V25",
+            "YQ065"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 58–59",
+          "period_label": "6 AH / c. 628 CE"
+        },
+        {
+          "milestone_id": "M27",
+          "relationship_event_type": "later_acceptance_context",
+          "associated_incident_ids": [],
+          "source_ids": [
+            "V25",
+            "YQ065"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 60–61",
+          "period_label": "8 AH / c. 629–630 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P066",
+      "name": "Heraclius",
+      "category": "historical_associate",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Heraclius; correspondence account, no direct meeting claimed.",
+      "journey": [
+        {
+          "milestone_id": "M26",
+          "relationship_event_type": "correspondence_context",
+          "associated_incident_ids": [
+            "I084"
+          ],
+          "source_ids": [
+            "E026",
+            "MT032",
+            "V26",
+            "YQ071"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 59–60",
+          "period_label": "Late 6–7 AH / c. 628–629 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P067",
+      "name": "Amr ibn al-As",
+      "category": "companion",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Amr ibn al-As; exact date to check.",
+      "journey": [
+        {
+          "milestone_id": "M27",
+          "relationship_event_type": "late_acceptance",
+          "associated_incident_ids": [
+            "I090"
+          ],
+          "source_ids": [
+            "CP26",
+            "V28",
+            "YQ072"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 60–61",
+          "period_label": "8 AH / c. 629–630 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P068",
+      "name": "Ka’b ibn Malik",
+      "category": "companion",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Ka'b ibn Malik; earlier life/first meeting not dated.",
+      "journey": [
+        {
+          "milestone_id": "M28",
+          "relationship_event_type": "repentance_and_truthfulness",
+          "associated_incident_ids": [
+            "I096"
+          ],
+          "source_ids": [
+            "V30",
+            "YQ088",
+            "YQ089"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 61–63",
+          "period_label": "9–10 AH / c. 630–632 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P069",
+      "name": "Tufayl ibn Amr",
+      "category": "companion",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Tufayl ibn Amr al-Dawsi; earlier belief precedes later delegation context; not first meeting.",
+      "journey": [
+        {
+          "milestone_id": "M28",
+          "relationship_event_type": "delegation_and_teaching_context",
+          "associated_incident_ids": [
+            "I098"
+          ],
+          "source_ids": [
+            "YQ094",
+            "YQ095"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 61–63",
+          "period_label": "9–10 AH / c. 630–632 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P070",
+      "name": "Maria al-Qibtiyya",
+      "category": "family_associate",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Maria al-Qibtiyya; precise conversion date and historical context uncertain.",
+      "journey": [
+        {
+          "milestone_id": "M28",
+          "relationship_event_type": "household_and_bereavement",
+          "associated_incident_ids": [
+            "I101"
+          ],
+          "source_ids": [
+            "EM02",
+            "EM10",
+            "YQ097"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 61–63",
+          "period_label": "9–10 AH / c. 630–632 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P071",
+      "name": "Ibrahim ibn Muhammad",
+      "category": "family_child",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Ibrahim; son of the Prophet ﷺ; verify dates separately.",
+      "journey": [
+        {
+          "milestone_id": "M28",
+          "relationship_event_type": "bereavement",
+          "associated_incident_ids": [
+            "I101"
+          ],
+          "source_ids": [
+            "EM02",
+            "EM10",
+            "YQ097"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 61–63",
+          "period_label": "9–10 AH / c. 630–632 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P072",
+      "name": "Safiyyah bint Huyayy",
+      "category": "companion_and_family",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Safiyyah bint Huyayy; late family context and captivity require specialist review.",
+      "journey": [
+        {
+          "milestone_id": "M26",
+          "relationship_event_type": "family_context",
+          "associated_incident_ids": [
+            "I086"
+          ],
+          "source_ids": [
+            "CP27",
+            "CP31",
+            "YQ070"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 59–60",
+          "period_label": "Late 6–7 AH / c. 628–629 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P073",
+      "name": "Hafsah bint Umar",
+      "category": "companion_and_family",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Hafsah bint Umar; household chronology to verify.",
+      "journey": [
+        {
+          "milestone_id": "M23",
+          "relationship_event_type": "family_context",
+          "associated_incident_ids": [
+            "I069"
+          ],
+          "source_ids": [
+            "YQ052",
+            "YQ069"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 56–58",
+          "period_label": "4–6 AH; sequence disputed"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P074",
+      "name": "Sawdah bint Zam’ah",
+      "category": "companion_and_family",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Sawdah; marriage after Khadijah's passing, details to verify.",
+      "journey": [
+        {
+          "milestone_id": "M15",
+          "relationship_event_type": "later_family_context",
+          "associated_incident_ids": [],
+          "source_ids": [
+            "YQ052"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 49–50",
+          "period_label": "c. 619–620 CE"
+        },
+        {
+          "milestone_id": "M23",
+          "relationship_event_type": "household_context",
+          "associated_incident_ids": [
+            "I069"
+          ],
+          "source_ids": [
+            "YQ052",
+            "YQ069"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 56–58",
+          "period_label": "4–6 AH; sequence disputed"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P075",
+      "name": "Umm Habibah",
+      "category": "companion_and_family",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Umm Habibah; migration and later household context, dates to verify.",
+      "journey": [
+        {
+          "milestone_id": "M12",
+          "relationship_event_type": "refuge_context",
+          "associated_incident_ids": [
+            "I034"
+          ],
+          "source_ids": [
+            "E011",
+            "V10",
+            "YQ017",
+            "YQ052"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 45–47",
+          "period_label": "From c. 615 CE"
+        },
+        {
+          "milestone_id": "M26",
+          "relationship_event_type": "later_family_context",
+          "associated_incident_ids": [],
+          "source_ids": [
+            "YQ017",
+            "YQ052"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 59–60",
+          "period_label": "Late 6–7 AH / c. 628–629 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P076",
+      "name": "Abbas ibn Abd al-Muttalib",
+      "category": "companion_and_family",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Abbas ibn Abd al-Muttalib; uncle, disputed conversion chronology.",
+      "journey": [
+        {
+          "milestone_id": "M21",
+          "relationship_event_type": "early_context",
+          "associated_incident_ids": [],
+          "source_ids": [
+            "YQ041",
+            "YQ078"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 54–55",
+          "period_label": "2 AH / c. 624 CE"
+        },
+        {
+          "milestone_id": "M27",
+          "relationship_event_type": "late_migration_context",
+          "associated_incident_ids": [
+            "I091"
+          ],
+          "source_ids": [
+            "E028",
+            "MT033",
+            "V28",
+            "YQ041",
+            "YQ076",
+            "YQ077",
+            "YQ078",
+            "YQ079",
+            "YQ080",
+            "YQ081"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 60–61",
+          "period_label": "8 AH / c. 629–630 CE"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P077",
+      "name": "Hasan ibn Ali",
+      "category": "family_descendant",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Hasan ibn Ali; household and grandchild relationship, no precise birth date here.",
+      "journey": [
+        {
+          "milestone_id": "M23",
+          "relationship_event_type": "family_context",
+          "associated_incident_ids": [
+            "I069"
+          ],
+          "source_ids": [
+            "EM07",
+            "YQ052",
+            "YQ069"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 56–58",
+          "period_label": "4–6 AH; sequence disputed"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    },
+    {
+      "id": "P078",
+      "name": "Husayn ibn Ali",
+      "category": "family_descendant",
+      "source_profile_id": null,
+      "first_meeting_date": null,
+      "first_meeting_age": null,
+      "first_meeting_status": "not precisely established; relationship-stage entries not first meeting claims",
+      "biographical_boundary": "Husayn ibn Ali; household and grandchild relationship, no precise birth date here.",
+      "journey": [
+        {
+          "milestone_id": "M23",
+          "relationship_event_type": "family_context",
+          "associated_incident_ids": [
+            "I069"
+          ],
+          "source_ids": [
+            "EM07",
+            "YQ052",
+            "YQ069"
+          ],
+          "relationship_event_date_confidence": "broad_stage_candidate",
+          "prophet_age_label": "Ages 56–58",
+          "period_label": "4–6 AH; sequence disputed"
+        }
+      ],
+      "unmatched_incident_links": [],
+      "editorial_status": "research_candidate_not_verified"
+    }
+  ]
+}

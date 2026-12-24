@@ -45,3 +45,10 @@ The archived builds are preserved unmodified. The review is an editorial correct
 - [Lecture-by-lecture notes](research/yasir-qadhi-full-series/LECTURE-BY-LECTURE.md) · [Structured evidence register](research/yasir-qadhi-full-series/lecture-evidence-register.json) · [Product opportunities](research/yasir-qadhi-full-series/PRODUCT-OPPORTUNITIES.md).
 
 This adds a new research layer without changing either archived build or the V2.1 review.
+
+## 63 Years Master Knowledge Base V1.0
+
+- [30-milestone master timeline and eight layers](research/master-timeline-v1/README.md) — seven eras, 106 nested entries, 78 people, 152 relationship-stage records, 83 candidate Quran connections, and 667 source-row references across all 463 original research records, 104 lecture entries and previous reviews.
+- [Readable timeline](research/master-timeline-v1/MASTER-TIMELINE.md) · [People journeys](research/master-timeline-v1/PEOPLE-JOURNEYS.md) · [Coverage and review boundaries](research/master-timeline-v1/COVERAGE-AND-REVIEW.md).
+
+The new master is an editorial consolidation, not publication approval. The 14- and 32-memory prototypes and all existing sources remain unchanged.

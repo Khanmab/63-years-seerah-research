@@ -1,0 +1,1191 @@
+{
+  "status": "Prior review pointers and new candidate links, not verified asbab al-nuzul. Some overlap.",
+  "records": [
+    {
+      "id": "QC001",
+      "milestone_id": "M01",
+      "reference_as_reviewed": "30:41",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Corruption appearing on land and sea is connected in the Qur’an to what people do.",
+      "first_ayah_url": "https://quran.com/30/41",
+      "source_ids": [
+        "QC001",
+        "V01"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC002",
+      "milestone_id": "M03",
+      "reference_as_reviewed": "105:1–5",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "The Year of the Elephant recalls the protection of Makkah in the year associated with his birth.",
+      "first_ayah_url": "https://quran.com/105/1",
+      "source_ids": [
+        "QC002",
+        "V02"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC003",
+      "milestone_id": "M03",
+      "reference_as_reviewed": "93:6–8",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "The verses recall orphanhood, guidance and then need being met; the early-life association is not a dated revelation claim.",
+      "first_ayah_url": "https://quran.com/93/6",
+      "source_ids": [
+        "QC003",
+        "V02"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC004",
+      "milestone_id": "M06",
+      "reference_as_reviewed": "68:4",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "The Qur’an describes the Prophet ﷺ as a person of great moral character.",
+      "first_ayah_url": "https://quran.com/68/4",
+      "source_ids": [
+        "QC004",
+        "V03"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC005",
+      "milestone_id": "M06",
+      "reference_as_reviewed": "93:8",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "The verse recalls material need being met; a thematic link to provision, not a revelation about trade or marriage.",
+      "first_ayah_url": "https://quran.com/93/8",
+      "source_ids": [
+        "QC005",
+        "V03"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC006",
+      "milestone_id": "M08",
+      "reference_as_reviewed": "4:58",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Justice and the fulfilment of trusts are enduring Qur’anic principles reflected in the story.",
+      "first_ayah_url": "https://quran.com/4/58",
+      "source_ids": [
+        "QC006",
+        "V04"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC007",
+      "milestone_id": "M09",
+      "reference_as_reviewed": "96:1–5",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "The first five verses are identified by the first-revelation report; they introduce reading in the name of the Creator and teaching.",
+      "first_ayah_url": "https://quran.com/96/1",
+      "source_ids": [
+        "QC007",
+        "V05"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC008",
+      "milestone_id": "M09",
+      "reference_as_reviewed": "68:4",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "The Qur’an describes the Prophet’s ﷺ great moral character.",
+      "first_ayah_url": "https://quran.com/68/4",
+      "source_ids": [
+        "QC008",
+        "V05"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC009",
+      "milestone_id": "M09",
+      "reference_as_reviewed": "74:1–7",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "The return of revelation is associated with the opening verses in Seerah and hadith tradition; exact initial verse span should follow the specific report.",
+      "first_ayah_url": "https://quran.com/74/1",
+      "source_ids": [
+        "QC009",
+        "V06"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC010",
+      "milestone_id": "M09",
+      "reference_as_reviewed": "73:1–10",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Night prayer, patience and bearing the word are themes of spiritual preparation.",
+      "first_ayah_url": "https://quran.com/73/1",
+      "source_ids": [
+        "QC010",
+        "V06"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC011",
+      "milestone_id": "M10",
+      "reference_as_reviewed": "26:214",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "The command to warn close kin belongs to the wider movement from private formation to public proclamation.",
+      "first_ayah_url": "https://quran.com/26/214",
+      "source_ids": [
+        "QC011",
+        "V07"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC012",
+      "milestone_id": "M10",
+      "reference_as_reviewed": "15:94",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "The Qur’an commands the proclamation of the message openly.",
+      "first_ayah_url": "https://quran.com/15/94",
+      "source_ids": [
+        "QC012",
+        "V07"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC013",
+      "milestone_id": "M11",
+      "reference_as_reviewed": "26:214",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Warn your close community: a direct connection to the public appeal.",
+      "first_ayah_url": "https://quran.com/26/214",
+      "source_ids": [
+        "QC013",
+        "V08"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC014",
+      "milestone_id": "M11",
+      "reference_as_reviewed": "111:1–5",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "Abu Lahab’s opposition is associated with the Safa proclamation in the narrated occasion; cite that report rather than asserting without it.",
+      "first_ayah_url": "https://quran.com/111/1",
+      "source_ids": [
+        "QC014",
+        "V08"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC015",
+      "milestone_id": "M11",
+      "reference_as_reviewed": "85:4–10",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "The People of the Trench are remembered for faith under persecution.",
+      "first_ayah_url": "https://quran.com/85/4",
+      "source_ids": [
+        "QC015",
+        "V09"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC016",
+      "milestone_id": "M11",
+      "reference_as_reviewed": "29:2–3",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Believers are tested so that their truthfulness and patience become visible.",
+      "first_ayah_url": "https://quran.com/29/2",
+      "source_ids": [
+        "QC016",
+        "V09"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC017",
+      "milestone_id": "M11",
+      "reference_as_reviewed": "16:106",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "Classical reports relate this passage on coercion to Ammar; distinguish the tafsir attribution from the text’s general rule.",
+      "first_ayah_url": "https://quran.com/16/106",
+      "source_ids": [
+        "QC017",
+        "V09"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC018",
+      "milestone_id": "M12",
+      "reference_as_reviewed": "16:41",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Those who migrate after persecution are remembered in the Qur’an.",
+      "first_ayah_url": "https://quran.com/16/41",
+      "source_ids": [
+        "QC018",
+        "V10"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC019",
+      "milestone_id": "M12",
+      "reference_as_reviewed": "39:10",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Patience is promised a reward without measure.",
+      "first_ayah_url": "https://quran.com/39/10",
+      "source_ids": [
+        "QC019",
+        "V10"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC020",
+      "milestone_id": "M12",
+      "reference_as_reviewed": "19:16–33",
+      "relationship_candidate": "context",
+      "review_subtype": "reported_later_use",
+      "review_action": "revise",
+      "theme_candidate": "Passage reportedly recited by Ja’far in the later Abyssinian audience, not a revelation for that event.",
+      "first_ayah_url": "https://quran.com/19/16",
+      "source_ids": [
+        "QC020",
+        "V10"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC021",
+      "milestone_id": "M13",
+      "reference_as_reviewed": "20:1–8",
+      "relationship_candidate": "under_review",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "Opening of Ta-Ha is associated with a traditional conversion account requiring authentication. The call to Moses at the fire begins later in the surah, not in this range.",
+      "first_ayah_url": "https://quran.com/20/1",
+      "source_ids": [
+        "QC021",
+        "V11"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC022",
+      "milestone_id": "M14",
+      "reference_as_reviewed": "6:34",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Earlier messengers faced denial and harm, yet remained patient until Allah’s help came.",
+      "first_ayah_url": "https://quran.com/6/34",
+      "source_ids": [
+        "QC022",
+        "V12"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC023",
+      "milestone_id": "M14",
+      "reference_as_reviewed": "93:5",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "The verse conveys reassurance; no direct dating to the boycott is established here.",
+      "first_ayah_url": "https://quran.com/93/5",
+      "source_ids": [
+        "QC023",
+        "V12"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC024",
+      "milestone_id": "M15",
+      "reference_as_reviewed": "93:6–11",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "The verses recall Allah’s care and ethical duties; no direct revelation connection to the Year of Grief has been established here.",
+      "first_ayah_url": "https://quran.com/93/6",
+      "source_ids": [
+        "QC024",
+        "V13"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC025",
+      "milestone_id": "M15",
+      "reference_as_reviewed": "2:155–157",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Believers are tested with fear, hunger, loss and hardship, and promised patience and glad tidings.",
+      "first_ayah_url": "https://quran.com/2/155",
+      "source_ids": [
+        "QC025",
+        "V13"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC026",
+      "milestone_id": "M16",
+      "reference_as_reviewed": "46:29–32",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "The text describes jinn listening; attribution to the return from Taif comes from Seerah/tafsir, not the verse alone.",
+      "first_ayah_url": "https://quran.com/46/29",
+      "source_ids": [
+        "QC026",
+        "V14"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC027",
+      "milestone_id": "M16",
+      "reference_as_reviewed": "72:1–2",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "The surah describes listening jinn; do not assert the same incident or exact date without checking the report.",
+      "first_ayah_url": "https://quran.com/72/1",
+      "source_ids": [
+        "QC027",
+        "V14"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC028",
+      "milestone_id": "M17",
+      "reference_as_reviewed": "17:1",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "The Qur’an directly introduces the Night Journey to the Farthest Mosque.",
+      "first_ayah_url": "https://quran.com/17/1",
+      "source_ids": [
+        "QC028",
+        "V15"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC029",
+      "milestone_id": "M17",
+      "reference_as_reviewed": "53:1–18",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "A vision passage interpreted by scholars in relation to the Ascension; the detailed Ascension account comes from hadith. Interpretive details differ.",
+      "first_ayah_url": "https://quran.com/53/1",
+      "source_ids": [
+        "QC029",
+        "V15"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC030",
+      "milestone_id": "M18",
+      "reference_as_reviewed": "59:8–9",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "59:8 describes the displaced emigrants; 59:9 praises the helpers. A later contextual/ethical connection to the pledges, not a direct pledge account.",
+      "first_ayah_url": "https://quran.com/59/8",
+      "source_ids": [
+        "QC030",
+        "V16"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC031",
+      "milestone_id": "M18",
+      "reference_as_reviewed": "16:91",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Fulfilling covenants is an enduring principle reflected in the pledges.",
+      "first_ayah_url": "https://quran.com/16/91",
+      "source_ids": [
+        "QC031",
+        "V16"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC032",
+      "milestone_id": "M19",
+      "reference_as_reviewed": "9:40",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "The verse recalls the two in the cave and Allah’s support; the plotting reference should be located separately at 8:30.",
+      "first_ayah_url": "https://quran.com/9/40",
+      "source_ids": [
+        "QC032",
+        "V17"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC033",
+      "milestone_id": "M19",
+      "reference_as_reviewed": "8:30",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "The Qur’an refers to the plotting against the Prophet ﷺ and Allah’s plan.",
+      "first_ayah_url": "https://quran.com/8/30",
+      "source_ids": [
+        "QC033",
+        "V17"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC034",
+      "milestone_id": "M20",
+      "reference_as_reviewed": "49:10",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "The believers are brothers: a direct ethical foundation for the bond of brotherhood.",
+      "first_ayah_url": "https://quran.com/49/10",
+      "source_ids": [
+        "QC034",
+        "V18"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC035",
+      "milestone_id": "M20",
+      "reference_as_reviewed": "2:177",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Righteousness includes prayer, charity and keeping commitments.",
+      "first_ayah_url": "https://quran.com/2/177",
+      "source_ids": [
+        "QC035",
+        "V18"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC036",
+      "milestone_id": "M20",
+      "reference_as_reviewed": "9:18",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "General principle of maintaining mosques; not a direct historical reference to construction.",
+      "first_ayah_url": "https://quran.com/9/18",
+      "source_ids": [
+        "QC036",
+        "V18"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC037",
+      "milestone_id": "M20",
+      "reference_as_reviewed": "4:58",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Judging with justice and fulfilling trusts are enduring Qur’anic principles.",
+      "first_ayah_url": "https://quran.com/4/58",
+      "source_ids": [
+        "QC037",
+        "V19"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC038",
+      "milestone_id": "M20",
+      "reference_as_reviewed": "5:8",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Justice is commanded even toward those one dislikes.",
+      "first_ayah_url": "https://quran.com/5/8",
+      "source_ids": [
+        "QC038",
+        "V19"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC039",
+      "milestone_id": "M20",
+      "reference_as_reviewed": "60:8",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Kindness and justice toward non-Muslims who do not fight the believers are enduring principles.",
+      "first_ayah_url": "https://quran.com/60/8",
+      "source_ids": [
+        "QC039",
+        "V19"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC040",
+      "milestone_id": "M21",
+      "reference_as_reviewed": "2:142–150",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "The Qur’an directly addresses the change of qiblah and its meaning.",
+      "first_ayah_url": "https://quran.com/2/142",
+      "source_ids": [
+        "QC040",
+        "V20"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC041",
+      "milestone_id": "M21",
+      "reference_as_reviewed": "8:1–19",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Sūrah al-Anfāl opens with the spoils and the events of Badr.",
+      "first_ayah_url": "https://quran.com/8/1",
+      "source_ids": [
+        "QC041",
+        "V21"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC042",
+      "milestone_id": "M21",
+      "reference_as_reviewed": "3:123–125",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "3:123 explicitly recalls Badr; qualify how 3:124–125 are interpreted in relation to divine aid and surrounding context.",
+      "first_ayah_url": "https://quran.com/3/123",
+      "source_ids": [
+        "QC042",
+        "V21"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC043",
+      "milestone_id": "M22",
+      "reference_as_reviewed": "3:121–179",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "The section contains multiple passages associated with Uhud; use focused ayah ranges and note that the whole span is not a single event report.",
+      "first_ayah_url": "https://quran.com/3/121",
+      "source_ids": [
+        "QC043",
+        "V22"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC044",
+      "milestone_id": "M22",
+      "reference_as_reviewed": "3:152–159",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "The verses connect the reversal with obedience, forgiveness and consultation.",
+      "first_ayah_url": "https://quran.com/3/152",
+      "source_ids": [
+        "QC044",
+        "V22"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC045",
+      "milestone_id": "M23",
+      "reference_as_reviewed": "24:11–26",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Sūrah an-Nūr directly addresses the slander and defends ‘Ā’ishah’s innocence.",
+      "first_ayah_url": "https://quran.com/24/11",
+      "source_ids": [
+        "QC045",
+        "V23"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC046",
+      "milestone_id": "M23",
+      "reference_as_reviewed": "49:6",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Believers are commanded to verify news brought by a transgressor.",
+      "first_ayah_url": "https://quran.com/49/6",
+      "source_ids": [
+        "QC046",
+        "V23"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC047",
+      "milestone_id": "M24",
+      "reference_as_reviewed": "33:9–27",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "Sūrah al-Aḥzāb directly recalls the confederates, the siege and its outcome.",
+      "first_ayah_url": "https://quran.com/33/9",
+      "source_ids": [
+        "QC047",
+        "V24"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC048",
+      "milestone_id": "M25",
+      "reference_as_reviewed": "48:1–29",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "Surah al-Fath is conventionally read in the context of Hudaybiyyah; distinguish explicit references from broader passages.",
+      "first_ayah_url": "https://quran.com/48/1",
+      "source_ids": [
+        "QC048",
+        "V25"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC049",
+      "milestone_id": "M25",
+      "reference_as_reviewed": "48:18",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "The verse explicitly recalls the pledge beneath the tree; the biographical report locates it at Hudaybiyyah.",
+      "first_ayah_url": "https://quran.com/48/18",
+      "source_ids": [
+        "QC049",
+        "V25"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC050",
+      "milestone_id": "M26",
+      "reference_as_reviewed": "21:107",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "The Prophet ﷺ is described as a mercy to the worlds.",
+      "first_ayah_url": "https://quran.com/21/107",
+      "source_ids": [
+        "QC050",
+        "V26"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC051",
+      "milestone_id": "M26",
+      "reference_as_reviewed": "34:28",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "The Qur’an describes the Prophet ﷺ as sent to all people.",
+      "first_ayah_url": "https://quran.com/34/28",
+      "source_ids": [
+        "QC051",
+        "V26"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC052",
+      "milestone_id": "M26",
+      "reference_as_reviewed": "3:64",
+      "relationship_candidate": "context",
+      "review_subtype": "reported_later_use",
+      "review_action": "revise",
+      "theme_candidate": "Reportedly quoted in the letter to Heraclius; historical use, not a verse newly revealed for the correspondence.",
+      "first_ayah_url": "https://quran.com/3/64",
+      "source_ids": [
+        "QC052",
+        "V26"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC053",
+      "milestone_id": "M26",
+      "reference_as_reviewed": "48:18–21",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "48:18 directly concerns the pledge, while later gains in 48:19–21 are associated in tafsir with Khaybar; retain attribution.",
+      "first_ayah_url": "https://quran.com/48/18",
+      "source_ids": [
+        "QC053",
+        "V27"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC054",
+      "milestone_id": "M27",
+      "reference_as_reviewed": "110:1–3",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "The victory and people entering Islam are associated with the mission’s completion and Makkah’s conquest in interpretation; avoid assigning the revelation to the conquest itself.",
+      "first_ayah_url": "https://quran.com/110/1",
+      "source_ids": [
+        "QC054",
+        "V28"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC055",
+      "milestone_id": "M27",
+      "reference_as_reviewed": "12:92",
+      "relationship_candidate": "ethical",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "The Qur’anic theme of pardon and dismissal of blame echoes the mercy shown.",
+      "first_ayah_url": "https://quran.com/12/92",
+      "source_ids": [
+        "QC055",
+        "V28"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC056",
+      "milestone_id": "M27",
+      "reference_as_reviewed": "9:25–27",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "The passage explicitly names Hunayn; do not imply it narrates the later Taif siege.",
+      "first_ayah_url": "https://quran.com/9/25",
+      "source_ids": [
+        "QC056",
+        "V29"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC057",
+      "milestone_id": "M28",
+      "reference_as_reviewed": "9:38–129",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "A broad surah span includes varied subjects; use specific passages on the expedition and accountability, particularly 9:38–41 and 9:117–118.",
+      "first_ayah_url": "https://quran.com/9/38",
+      "source_ids": [
+        "QC057",
+        "V30"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC058",
+      "milestone_id": "M28",
+      "reference_as_reviewed": "9:117–118",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "The acceptance of repentance for the three is explicitly recalled.",
+      "first_ayah_url": "https://quran.com/9/117",
+      "source_ids": [
+        "QC058",
+        "V30"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC059",
+      "milestone_id": "M29",
+      "reference_as_reviewed": "5:3",
+      "relationship_candidate": "direct",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "The revelation of the completion statement is linked in hadith to the pilgrimage at Arafat; cite the report, not the entire ayah as solely about the event.",
+      "first_ayah_url": "https://quran.com/5/3",
+      "source_ids": [
+        "QC059",
+        "V31"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC060",
+      "milestone_id": "M29",
+      "reference_as_reviewed": "110:1–3",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "The passage is associated with the closing phase of the mission; the timing of revelation requires attribution.",
+      "first_ayah_url": "https://quran.com/110/1",
+      "source_ids": [
+        "QC060",
+        "V31"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC061",
+      "milestone_id": "M29",
+      "reference_as_reviewed": "22:27",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "retain_as_candidate",
+      "theme_candidate": "The call to pilgrimage gives background to the gathering.",
+      "first_ayah_url": "https://quran.com/22/27",
+      "source_ids": [
+        "QC061",
+        "V31"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC062",
+      "milestone_id": "M30",
+      "reference_as_reviewed": "39:30",
+      "relationship_candidate": "context",
+      "review_subtype": null,
+      "review_action": "revise",
+      "theme_candidate": "The verse states the mortality of the Prophet and others; not a revelation about the passing or succession.",
+      "first_ayah_url": "https://quran.com/39/30",
+      "source_ids": [
+        "QC062",
+        "V32"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QC063",
+      "milestone_id": "M30",
+      "reference_as_reviewed": "3:144",
+      "relationship_candidate": "context",
+      "review_subtype": "reported_later_use",
+      "review_action": "revise",
+      "theme_candidate": "Originally associated with Uhud; Abu Bakr’s later recitation at the passing is a historical use of an earlier verse.",
+      "first_ayah_url": "https://quran.com/3/144",
+      "source_ids": [
+        "QC063",
+        "V32"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL001",
+      "milestone_id": "M09",
+      "reference_as_reviewed": "96:1–5",
+      "relationship_candidate": "historical_event_candidate",
+      "theme_candidate": "First revelation",
+      "first_ayah_url": "https://quran.com/96/1",
+      "source_ids": [
+        "YQ010"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL002",
+      "milestone_id": "M09",
+      "reference_as_reviewed": "74:1–7",
+      "relationship_candidate": "historical_event_candidate",
+      "theme_candidate": "Renewed revelation",
+      "first_ayah_url": "https://quran.com/74/1",
+      "source_ids": [
+        "YQ011"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL003",
+      "milestone_id": "M12",
+      "reference_as_reviewed": "19",
+      "relationship_candidate": "historical_use_candidate",
+      "theme_candidate": "Reported historical recitation, not a dating claim",
+      "first_ayah_url": "https://quran.com/19",
+      "source_ids": [
+        "YQ017"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL004",
+      "milestone_id": "M17",
+      "reference_as_reviewed": "17:1",
+      "relationship_candidate": "direct_event_candidate",
+      "theme_candidate": "Night Journey",
+      "first_ayah_url": "https://quran.com/17/1",
+      "source_ids": [
+        "YQ021"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL005",
+      "milestone_id": "M17",
+      "reference_as_reviewed": "53",
+      "relationship_candidate": "context_candidate",
+      "theme_candidate": "Mi’raj interpretation",
+      "first_ayah_url": "https://quran.com/53",
+      "source_ids": [
+        "YQ023"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL006",
+      "milestone_id": "M20",
+      "reference_as_reviewed": "9:108–110",
+      "relationship_candidate": "disputed_context_candidate",
+      "theme_candidate": "Mosque identification differs",
+      "first_ayah_url": "https://quran.com/9/108",
+      "source_ids": [
+        "YQ031"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL007",
+      "milestone_id": "M21",
+      "reference_as_reviewed": "2:144",
+      "relationship_candidate": "historical_event_candidate",
+      "theme_candidate": "Prayer direction",
+      "first_ayah_url": "https://quran.com/2/144",
+      "source_ids": [
+        "YQ034"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL008",
+      "milestone_id": "M21",
+      "reference_as_reviewed": "2:185",
+      "relationship_candidate": "historical_context_candidate",
+      "theme_candidate": "Ramadan fasting",
+      "first_ayah_url": "https://quran.com/2/185",
+      "source_ids": [
+        "YQ035"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL009",
+      "milestone_id": "M21",
+      "reference_as_reviewed": "8:70",
+      "relationship_candidate": "historical_context_candidate",
+      "theme_candidate": "Reported association with Abbas",
+      "first_ayah_url": "https://quran.com/8/70",
+      "source_ids": [
+        "YQ041"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL010",
+      "milestone_id": "M22",
+      "reference_as_reviewed": "3",
+      "relationship_candidate": "historical_context_candidate",
+      "theme_candidate": "Uhud context, verse-level audit required",
+      "first_ayah_url": "https://quran.com/3",
+      "source_ids": [
+        "YQ046"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL011",
+      "milestone_id": "M23",
+      "reference_as_reviewed": "24:11–20",
+      "relationship_candidate": "historical_event_candidate",
+      "theme_candidate": "Slander affair, exact range review",
+      "first_ayah_url": "https://quran.com/24/11",
+      "source_ids": [
+        "YQ055",
+        "YQ056"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL012",
+      "milestone_id": "M23",
+      "reference_as_reviewed": "59",
+      "relationship_candidate": "historical_context_candidate",
+      "theme_candidate": "Banu Nadir, specialist review",
+      "first_ayah_url": "https://quran.com/59",
+      "source_ids": [
+        "YQ053"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL013",
+      "milestone_id": "M25",
+      "reference_as_reviewed": "48",
+      "relationship_candidate": "historical_context_candidate",
+      "theme_candidate": "Hudaybiyyah",
+      "first_ayah_url": "https://quran.com/48",
+      "source_ids": [
+        "YQ067"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL014",
+      "milestone_id": "M27",
+      "reference_as_reviewed": "9:25–26",
+      "relationship_candidate": "direct_event_candidate",
+      "theme_candidate": "Hunayn historical context",
+      "first_ayah_url": "https://quran.com/9/25",
+      "source_ids": [
+        "YQ083"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL015",
+      "milestone_id": "M28",
+      "reference_as_reviewed": "9:117",
+      "relationship_candidate": "historical_context_candidate",
+      "theme_candidate": "Time of difficulty",
+      "first_ayah_url": "https://quran.com/9/117",
+      "source_ids": [
+        "YQ087"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL016",
+      "milestone_id": "M28",
+      "reference_as_reviewed": "9:118",
+      "relationship_candidate": "historical_event_candidate",
+      "theme_candidate": "Ka’b and the three",
+      "first_ayah_url": "https://quran.com/9/118",
+      "source_ids": [
+        "YQ089"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL017",
+      "milestone_id": "M28",
+      "reference_as_reviewed": "9:107–109",
+      "relationship_candidate": "historical_context_candidate",
+      "theme_candidate": "Masjid al-Dirar, historical context only",
+      "first_ayah_url": "https://quran.com/9/107",
+      "source_ids": [
+        "YQ090"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL018",
+      "milestone_id": "M28",
+      "reference_as_reviewed": "9",
+      "relationship_candidate": "historical_context_candidate",
+      "theme_candidate": "Al-Tawbah: historical units and order research",
+      "first_ayah_url": "https://quran.com/9",
+      "source_ids": [
+        "YQ093"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL019",
+      "milestone_id": "M29",
+      "reference_as_reviewed": "5:3",
+      "relationship_candidate": "context_candidate",
+      "theme_candidate": "Completion; review dating",
+      "first_ayah_url": "https://quran.com/5/3",
+      "source_ids": [
+        "V31"
+      ],
+      "status": "candidate_not_authenticated"
+    },
+    {
+      "id": "QL020",
+      "milestone_id": "M30",
+      "reference_as_reviewed": "110",
+      "relationship_candidate": "context_candidate",
+      "theme_candidate": "Completion and passing; avoid exact revelation dates",
+      "first_ayah_url": "https://quran.com/110",
+      "source_ids": [
+        "V32"
+      ],
+      "status": "candidate_not_authenticated"
+    }
+  ]
+}

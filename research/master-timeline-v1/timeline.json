@@ -1,0 +1,2382 @@
+{
+  "version": "1.0",
+  "date": "2026-12-23",
+  "status": "research consolidation, not publication clearance",
+  "age_framework_source": "https://sunnah.com/bukhari:3902",
+  "eras": [
+    {
+      "id": "ERA1",
+      "title": "Before birth"
+    },
+    {
+      "id": "ERA2",
+      "title": "Childhood and formation"
+    },
+    {
+      "id": "ERA3",
+      "title": "Marriage, family and character"
+    },
+    {
+      "id": "ERA4",
+      "title": "Beginning of revelation and Makkan mission"
+    },
+    {
+      "id": "ERA5",
+      "title": "Grief, hope and migration"
+    },
+    {
+      "id": "ERA6",
+      "title": "Building and developing the community"
+    },
+    {
+      "id": "ERA7",
+      "title": "Completion of the mission"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M01",
+      "sequence": 1,
+      "era_id": "ERA1",
+      "age_label": "Before birth",
+      "age_min_traditional": null,
+      "age_max_traditional": null,
+      "period_label": "Before c. 570 CE",
+      "age_confidence": "pre_birth_context_no_age",
+      "place_context": "Arabia",
+      "title": "Arabia and its wider world",
+      "overview": "Tribal society, pilgrimage, commerce, religious diversity and surrounding civilizations form the historical setting.",
+      "layer_ids": [
+        "life",
+        "places",
+        "community"
+      ],
+      "source_ids": [
+        "E001",
+        "MT001",
+        "V01",
+        "YQ003",
+        "YQ004"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [],
+      "incident_ids": [
+        "I001",
+        "I002"
+      ],
+      "person_ids": [],
+      "quran_connection_ids": [
+        "QC001"
+      ],
+      "research_navigation_source_ids": [
+        "MT001",
+        "E001",
+        "G01",
+        "W02",
+        "V01",
+        "YQ003",
+        "YQ004",
+        "YQ045",
+        "QC001"
+      ]
+    },
+    {
+      "id": "M02",
+      "sequence": 2,
+      "era_id": "ERA1",
+      "age_label": "Before birth",
+      "age_min_traditional": null,
+      "age_max_traditional": null,
+      "period_label": "Before / around c. 570 CE",
+      "age_confidence": "pre_birth_context_no_age",
+      "place_context": "Makkah",
+      "title": "Lineage, Makkah and the Ka'bah",
+      "overview": "Family of Banu Hashim, Zamzam traditions and the traditional Year of the Elephant association; distinguish background traditions from dated events.",
+      "layer_ids": [
+        "life",
+        "family",
+        "places",
+        "quran"
+      ],
+      "source_ids": [
+        "E002",
+        "MT002",
+        "V02",
+        "YQ005",
+        "YQ006"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [],
+      "incident_ids": [
+        "I003",
+        "I004",
+        "I005",
+        "I006"
+      ],
+      "person_ids": [
+        "P037",
+        "P038",
+        "P051"
+      ],
+      "quran_connection_ids": [],
+      "research_navigation_source_ids": [
+        "MT002",
+        "E002",
+        "SUR105",
+        "CP37",
+        "CP38",
+        "G01",
+        "MI03",
+        "H001",
+        "W01",
+        "V02",
+        "YQ005",
+        "YQ006",
+        "YQ045"
+      ]
+    },
+    {
+      "id": "M03",
+      "sequence": 3,
+      "era_id": "ERA2",
+      "age_label": "Age 0",
+      "age_min_traditional": 0,
+      "age_max_traditional": 0,
+      "period_label": "c. 570–571 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah",
+      "title": "Birth",
+      "overview": "Introduce the Prophet ﷺ, his parents and family setting. Exact birth date remains disputed.",
+      "layer_ids": [
+        "life",
+        "family",
+        "people"
+      ],
+      "source_ids": [
+        "E002",
+        "MT002",
+        "V02",
+        "YQ006"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "family_care"
+      ],
+      "incident_ids": [
+        "I007"
+      ],
+      "person_ids": [
+        "P015",
+        "P037",
+        "P038",
+        "P051"
+      ],
+      "quran_connection_ids": [
+        "QC002",
+        "QC003"
+      ],
+      "research_navigation_source_ids": [
+        "MT002",
+        "E002",
+        "LP01",
+        "CP15",
+        "CP37",
+        "CP38",
+        "G01",
+        "H001",
+        "V02",
+        "YQ005",
+        "YQ006",
+        "YQ045",
+        "QC002",
+        "QC003"
+      ]
+    },
+    {
+      "id": "M04",
+      "sequence": 4,
+      "era_id": "ERA2",
+      "age_label": "Ages 0–5",
+      "age_min_traditional": 0,
+      "age_max_traditional": 5,
+      "period_label": "Childhood",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah / Banu Sa'd",
+      "title": "Early care and foster family",
+      "overview": "Care by Aminah and Barakah and traditional accounts of Halimah's foster care.",
+      "layer_ids": [
+        "life",
+        "family",
+        "people",
+        "places",
+        "character"
+      ],
+      "source_ids": [
+        "E003",
+        "MT003",
+        "V02",
+        "YQ007"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "care",
+        "kindness"
+      ],
+      "incident_ids": [
+        "I008",
+        "I009"
+      ],
+      "person_ids": [
+        "P015",
+        "P038",
+        "P052"
+      ],
+      "quran_connection_ids": [],
+      "research_navigation_source_ids": [
+        "MT003",
+        "E003",
+        "LP01",
+        "CP15",
+        "CP38",
+        "H002",
+        "W02",
+        "V02",
+        "YQ007",
+        "YQ045"
+      ]
+    },
+    {
+      "id": "M05",
+      "sequence": 5,
+      "era_id": "ERA2",
+      "age_label": "Ages 6–8",
+      "age_min_traditional": 6,
+      "age_max_traditional": 8,
+      "period_label": "Childhood",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah / Abwa",
+      "title": "Orphanhood and guardianship",
+      "overview": "Loss of his mother and then grandfather; upbringing under Abu Talib's care.",
+      "layer_ids": [
+        "life",
+        "family",
+        "people",
+        "places",
+        "character"
+      ],
+      "source_ids": [
+        "E003",
+        "MT004",
+        "MT005",
+        "V02",
+        "YQ007"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "resilience",
+        "care",
+        "grief"
+      ],
+      "incident_ids": [
+        "I010",
+        "I011",
+        "I012"
+      ],
+      "person_ids": [
+        "P015",
+        "P036",
+        "P037",
+        "P038"
+      ],
+      "quran_connection_ids": [],
+      "research_navigation_source_ids": [
+        "MT004",
+        "MT005",
+        "E003",
+        "LP01",
+        "CP15",
+        "CP36",
+        "CP37",
+        "CP38",
+        "H002",
+        "V02",
+        "YQ007",
+        "YQ045"
+      ]
+    },
+    {
+      "id": "M06",
+      "sequence": 6,
+      "era_id": "ERA2",
+      "age_label": "Youth",
+      "age_min_traditional": 9,
+      "age_max_traditional": 24,
+      "period_label": "Before marriage",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah / Arabia",
+      "title": "Work, integrity and justice",
+      "overview": "Reported shepherding and trade, youth experiences and Hilf al-Fudul as a justice-related association.",
+      "layer_ids": [
+        "life",
+        "people",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "E004",
+        "MT006",
+        "V03",
+        "YQ008"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "integrity",
+        "justice",
+        "responsibility"
+      ],
+      "incident_ids": [
+        "I013",
+        "I014",
+        "I015"
+      ],
+      "person_ids": [
+        "P036"
+      ],
+      "quran_connection_ids": [
+        "QC004",
+        "QC005"
+      ],
+      "research_navigation_source_ids": [
+        "MT006",
+        "E004",
+        "LP01",
+        "G14",
+        "V03",
+        "YQ008",
+        "YQ009",
+        "YQ045",
+        "QC004",
+        "QC005"
+      ]
+    },
+    {
+      "id": "M07",
+      "sequence": 7,
+      "era_id": "ERA3",
+      "age_label": "Ages 25–35",
+      "age_min_traditional": 25,
+      "age_max_traditional": 35,
+      "period_label": "c. 595 CE onward",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah",
+      "title": "Marriage and household",
+      "overview": "Marriage to Khadijah, family life, relationships with Zayd and Ali, and trade; gaps in surviving biography remain visible.",
+      "layer_ids": [
+        "life",
+        "family",
+        "people",
+        "character"
+      ],
+      "source_ids": [
+        "E004",
+        "MT007",
+        "V03",
+        "YQ009",
+        "YQ010"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "trustworthiness",
+        "family_care"
+      ],
+      "incident_ids": [
+        "I016",
+        "I017",
+        "I018",
+        "I019"
+      ],
+      "person_ids": [
+        "P004",
+        "P011",
+        "P013",
+        "P033",
+        "P036",
+        "P055",
+        "P056",
+        "P057",
+        "P058",
+        "P059"
+      ],
+      "quran_connection_ids": [],
+      "research_navigation_source_ids": [
+        "MT007",
+        "E004",
+        "E011",
+        "LP01",
+        "CP04",
+        "CP11",
+        "CP13",
+        "CP33",
+        "G01",
+        "EW02",
+        "W03",
+        "V03",
+        "YQ009",
+        "YQ010",
+        "YQ017",
+        "YQ045",
+        "YQ069",
+        "X01"
+      ]
+    },
+    {
+      "id": "M08",
+      "sequence": 8,
+      "era_id": "ERA3",
+      "age_label": "Around age 35",
+      "age_min_traditional": 35,
+      "age_max_traditional": 35,
+      "period_label": "c. 605 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah",
+      "title": "Black Stone and arbitration",
+      "overview": "Traditional account of resolving a dispute during the Ka'bah rebuilding; reflective lens on trust and fairness.",
+      "layer_ids": [
+        "life",
+        "places",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "MT008",
+        "V04",
+        "YQ009"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "fairness",
+        "wisdom"
+      ],
+      "incident_ids": [
+        "I020",
+        "I021"
+      ],
+      "person_ids": [],
+      "quran_connection_ids": [
+        "QC006"
+      ],
+      "research_navigation_source_ids": [
+        "MT008",
+        "LP01",
+        "G01",
+        "W03",
+        "V04",
+        "YQ009",
+        "YQ045",
+        "QC006"
+      ]
+    },
+    {
+      "id": "M09",
+      "sequence": 9,
+      "era_id": "ERA4",
+      "age_label": "Around age 40",
+      "age_min_traditional": 39,
+      "age_max_traditional": 40,
+      "period_label": "c. 610 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Hira / Makkah",
+      "title": "Retreat and first revelation",
+      "overview": "Spiritual retreat, first revelation, Khadijah's support, and the pause and renewal of revelation.",
+      "layer_ids": [
+        "life",
+        "family",
+        "people",
+        "quran",
+        "places",
+        "character"
+      ],
+      "source_ids": [
+        "E005",
+        "E006",
+        "MT009",
+        "MT010",
+        "V05",
+        "V06",
+        "YQ010",
+        "YQ011"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "trust",
+        "awe",
+        "support"
+      ],
+      "incident_ids": [
+        "I022",
+        "I023",
+        "I024",
+        "I025"
+      ],
+      "person_ids": [
+        "P011",
+        "P053"
+      ],
+      "quran_connection_ids": [
+        "QC007",
+        "QC008",
+        "QC009",
+        "QC010",
+        "QL001",
+        "QL002"
+      ],
+      "research_navigation_source_ids": [
+        "MT009",
+        "MT010",
+        "E005",
+        "E006",
+        "SUR096",
+        "SUR074",
+        "LP02",
+        "CP11",
+        "G01",
+        "G02",
+        "CL01",
+        "H003",
+        "H004",
+        "H005",
+        "T01",
+        "T02",
+        "T10",
+        "W04",
+        "V05",
+        "V06",
+        "YQ010",
+        "YQ011",
+        "YQ045",
+        "QC007",
+        "QC008",
+        "QC009",
+        "QC010"
+      ]
+    },
+    {
+      "id": "M10",
+      "sequence": 10,
+      "era_id": "ERA4",
+      "age_label": "Ages 40–43",
+      "age_min_traditional": 40,
+      "age_max_traditional": 43,
+      "period_label": "c. 610–613 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah",
+      "title": "Earliest believing community",
+      "overview": "Early believers, private instruction and formation of the mission; not a claim that all first encounters are dated.",
+      "layer_ids": [
+        "life",
+        "people",
+        "quran",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "E007",
+        "MT011",
+        "V07",
+        "YQ012",
+        "YQ013"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "knowledge",
+        "trustworthiness"
+      ],
+      "incident_ids": [
+        "I026",
+        "I027",
+        "I028"
+      ],
+      "person_ids": [
+        "P001",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007",
+        "P008",
+        "P009",
+        "P010",
+        "P011",
+        "P019",
+        "P028",
+        "P033",
+        "P039",
+        "P041",
+        "P054"
+      ],
+      "quran_connection_ids": [
+        "QC011",
+        "QC012"
+      ],
+      "research_navigation_source_ids": [
+        "MT010",
+        "MT011",
+        "E007",
+        "LP02",
+        "CP01",
+        "CP03",
+        "CP04",
+        "CP05",
+        "CP06",
+        "CP07",
+        "CP08",
+        "CP09",
+        "CP10",
+        "CP11",
+        "CP19",
+        "CP28",
+        "CP33",
+        "CP39",
+        "G01",
+        "EW02",
+        "T02",
+        "T10",
+        "T12",
+        "V07",
+        "YQ012",
+        "YQ013",
+        "YQ045",
+        "QC011",
+        "QC012"
+      ]
+    },
+    {
+      "id": "M11",
+      "sequence": 11,
+      "era_id": "ERA4",
+      "age_label": "Ages 43–45",
+      "age_min_traditional": 43,
+      "age_max_traditional": 45,
+      "period_label": "c. 613–615 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah",
+      "title": "Open invitation and persecution",
+      "overview": "Public call, resistance and hardship endured by early believers; non-graphic treatment.",
+      "layer_ids": [
+        "life",
+        "people",
+        "quran",
+        "community",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "E008",
+        "E009",
+        "E010",
+        "MT012",
+        "MT013",
+        "V08",
+        "V09",
+        "YQ013",
+        "YQ014",
+        "YQ015",
+        "YQ016"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "courage",
+        "patience",
+        "dignity"
+      ],
+      "incident_ids": [
+        "I029",
+        "I030",
+        "I031",
+        "I032"
+      ],
+      "person_ids": [
+        "P016",
+        "P017",
+        "P018",
+        "P020",
+        "P028",
+        "P030",
+        "P036",
+        "P041",
+        "P045",
+        "P049"
+      ],
+      "quran_connection_ids": [
+        "QC013",
+        "QC014",
+        "QC015",
+        "QC016",
+        "QC017"
+      ],
+      "research_navigation_source_ids": [
+        "MT012",
+        "MT013",
+        "E008",
+        "E009",
+        "E010",
+        "LP03",
+        "CP16",
+        "CP17",
+        "CP18",
+        "CP20",
+        "CP28",
+        "CP30",
+        "CP36",
+        "CP41",
+        "CP45",
+        "CP49",
+        "G01",
+        "G03",
+        "CL03",
+        "CL04",
+        "MI06",
+        "EW06",
+        "T09",
+        "T12",
+        "W05",
+        "V08",
+        "V09",
+        "YQ012",
+        "YQ013",
+        "YQ014",
+        "YQ015",
+        "YQ016",
+        "YQ045",
+        "QC013",
+        "QC014",
+        "QC015",
+        "QC016",
+        "QC017"
+      ]
+    },
+    {
+      "id": "M12",
+      "sequence": 12,
+      "era_id": "ERA4",
+      "age_label": "Ages 45–47",
+      "age_min_traditional": 45,
+      "age_max_traditional": 47,
+      "period_label": "From c. 615 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah / Abyssinia",
+      "title": "Migration and refuge",
+      "overview": "Distinguish the first and later Abyssinian migrations, and Ja'far's reported audience with the ruler.",
+      "layer_ids": [
+        "life",
+        "people",
+        "quran",
+        "places",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "E011",
+        "MT014",
+        "V10",
+        "YQ015",
+        "YQ017"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "justice",
+        "refuge",
+        "hope"
+      ],
+      "incident_ids": [
+        "I033",
+        "I034",
+        "I035"
+      ],
+      "person_ids": [
+        "P003",
+        "P014",
+        "P031",
+        "P056",
+        "P060",
+        "P075"
+      ],
+      "quran_connection_ids": [
+        "QC018",
+        "QC019",
+        "QC020",
+        "QL003"
+      ],
+      "research_navigation_source_ids": [
+        "MT014",
+        "E011",
+        "SUR019",
+        "LP03",
+        "CP03",
+        "CP14",
+        "CP31",
+        "G01",
+        "G04",
+        "CL03",
+        "H020",
+        "T08",
+        "V03",
+        "V10",
+        "YQ015",
+        "YQ017",
+        "YQ045",
+        "YQ052",
+        "YQ071",
+        "QC018",
+        "QC019",
+        "QC020"
+      ]
+    },
+    {
+      "id": "M13",
+      "sequence": 13,
+      "era_id": "ERA4",
+      "age_label": "Ages 45–47",
+      "age_min_traditional": 45,
+      "age_max_traditional": 47,
+      "period_label": "c. 615–617 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah",
+      "title": "Hamzah and Umar join the believers",
+      "overview": "Two distinct conversion accounts and the expanding early community.",
+      "layer_ids": [
+        "life",
+        "people",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "E012",
+        "MT015",
+        "MT016",
+        "V11",
+        "YQ018"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "courage",
+        "commitment"
+      ],
+      "incident_ids": [
+        "I036",
+        "I037"
+      ],
+      "person_ids": [
+        "P002",
+        "P030"
+      ],
+      "quran_connection_ids": [
+        "QC021"
+      ],
+      "research_navigation_source_ids": [
+        "MT015",
+        "MT016",
+        "E012",
+        "LP03",
+        "CP02",
+        "CP30",
+        "G01",
+        "V11",
+        "YQ018",
+        "YQ045",
+        "QC021"
+      ]
+    },
+    {
+      "id": "M14",
+      "sequence": 14,
+      "era_id": "ERA4",
+      "age_label": "Ages 47–50",
+      "age_min_traditional": 47,
+      "age_max_traditional": 50,
+      "period_label": "c. 617–619 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah",
+      "title": "Boycott and endurance",
+      "overview": "The boycott of Banu Hashim and the experience of family and community hardship.",
+      "layer_ids": [
+        "life",
+        "family",
+        "people",
+        "community",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "E013",
+        "MT017",
+        "V12",
+        "YQ018"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "patience",
+        "solidarity"
+      ],
+      "incident_ids": [
+        "I038",
+        "I039"
+      ],
+      "person_ids": [
+        "P011",
+        "P030",
+        "P036"
+      ],
+      "quran_connection_ids": [
+        "QC022",
+        "QC023"
+      ],
+      "research_navigation_source_ids": [
+        "MT017",
+        "E013",
+        "LP03",
+        "CP11",
+        "CP36",
+        "G01",
+        "CL03",
+        "W06",
+        "V12",
+        "YQ018",
+        "YQ045",
+        "QC022",
+        "QC023"
+      ]
+    },
+    {
+      "id": "M15",
+      "sequence": 15,
+      "era_id": "ERA5",
+      "age_label": "Ages 49–50",
+      "age_min_traditional": 49,
+      "age_max_traditional": 50,
+      "period_label": "c. 619–620 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah",
+      "title": "Year of Grief",
+      "overview": "Separate bereavements of Khadijah and Abu Talib; their distinct roles of household support and familial protection.",
+      "layer_ids": [
+        "life",
+        "family",
+        "people",
+        "character"
+      ],
+      "source_ids": [
+        "E014",
+        "MT018",
+        "MT019",
+        "V13",
+        "YQ019"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "grief",
+        "love",
+        "support"
+      ],
+      "incident_ids": [
+        "I040",
+        "I041"
+      ],
+      "person_ids": [
+        "P011",
+        "P013",
+        "P036",
+        "P074"
+      ],
+      "quran_connection_ids": [
+        "QC024",
+        "QC025"
+      ],
+      "research_navigation_source_ids": [
+        "MT018",
+        "MT019",
+        "E014",
+        "LP04",
+        "CP11",
+        "CP13",
+        "CP36",
+        "G01",
+        "CL02",
+        "CL03",
+        "H019",
+        "T06",
+        "T07",
+        "T11",
+        "V13",
+        "YQ019",
+        "YQ045",
+        "YQ052",
+        "QC024",
+        "QC025"
+      ]
+    },
+    {
+      "id": "M16",
+      "sequence": 16,
+      "era_id": "ERA5",
+      "age_label": "Ages 50–51",
+      "age_min_traditional": 50,
+      "age_max_traditional": 51,
+      "period_label": "After Year of Grief",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Ta'if",
+      "title": "Ta'if and hope despite rejection",
+      "overview": "Journey, hardship, and attributed reflections on mercy and perseverance; no enactment of violence.",
+      "layer_ids": [
+        "life",
+        "people",
+        "quran",
+        "places",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "E015",
+        "MT020",
+        "V14",
+        "YQ020"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "mercy",
+        "hope",
+        "patience"
+      ],
+      "incident_ids": [
+        "I042",
+        "I043"
+      ],
+      "person_ids": [
+        "P033"
+      ],
+      "quran_connection_ids": [
+        "QC026",
+        "QC027"
+      ],
+      "research_navigation_source_ids": [
+        "MT020",
+        "E015",
+        "LP04",
+        "CP33",
+        "G12",
+        "CL03",
+        "CL06",
+        "CL07",
+        "D03",
+        "D09",
+        "T06",
+        "T11",
+        "V14",
+        "YQ020",
+        "YQ045",
+        "QC026",
+        "QC027"
+      ]
+    },
+    {
+      "id": "M17",
+      "sequence": 17,
+      "era_id": "ERA5",
+      "age_label": "Before Hijrah",
+      "age_min_traditional": 50,
+      "age_max_traditional": 53,
+      "period_label": "Exact date disputed",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah / Jerusalem",
+      "title": "Isra and Mi'raj",
+      "overview": "Distinguish Night Journey and Ascension, their religious significance and differing transmitted details; unseen matters not depicted.",
+      "layer_ids": [
+        "life",
+        "quran",
+        "places",
+        "character"
+      ],
+      "source_ids": [
+        "E016",
+        "MT021",
+        "V15",
+        "YQ021",
+        "YQ022",
+        "YQ023"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "devotion",
+        "awe"
+      ],
+      "incident_ids": [
+        "I044",
+        "I045"
+      ],
+      "person_ids": [],
+      "quran_connection_ids": [
+        "QC028",
+        "QC029",
+        "QL004",
+        "QL005"
+      ],
+      "research_navigation_source_ids": [
+        "MT021",
+        "E016",
+        "SUR017",
+        "LP04",
+        "G01",
+        "T06",
+        "T11",
+        "V15",
+        "YQ021",
+        "YQ022",
+        "YQ023",
+        "YQ045",
+        "QC028",
+        "QC029"
+      ]
+    },
+    {
+      "id": "M18",
+      "sequence": 18,
+      "era_id": "ERA5",
+      "age_label": "Ages 51–53",
+      "age_min_traditional": 51,
+      "age_max_traditional": 53,
+      "period_label": "c. 620–622 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah / Yathrib",
+      "title": "Aqabah and Yathrib",
+      "overview": "Early contacts, two covenants, and development of the community through Mus'ab's teaching.",
+      "layer_ids": [
+        "life",
+        "people",
+        "places",
+        "community",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "E017",
+        "MT022",
+        "V16",
+        "YQ024",
+        "YQ025"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "commitment",
+        "education",
+        "hope"
+      ],
+      "incident_ids": [
+        "I046",
+        "I047",
+        "I048",
+        "I049"
+      ],
+      "person_ids": [
+        "P019",
+        "P021",
+        "P022",
+        "P023",
+        "P024",
+        "P032",
+        "P034",
+        "P046",
+        "P047",
+        "P061"
+      ],
+      "quran_connection_ids": [
+        "QC030",
+        "QC031"
+      ],
+      "research_navigation_source_ids": [
+        "MT022",
+        "E017",
+        "LP05",
+        "CP19",
+        "CP21",
+        "CP22",
+        "CP23",
+        "CP24",
+        "CP32",
+        "CP34",
+        "CP46",
+        "CP47",
+        "G01",
+        "CL07",
+        "T06",
+        "T11",
+        "V16",
+        "YQ024",
+        "YQ025",
+        "YQ045",
+        "QC030",
+        "QC031"
+      ]
+    },
+    {
+      "id": "M19",
+      "sequence": 19,
+      "era_id": "ERA5",
+      "age_label": "Around age 53",
+      "age_min_traditional": 53,
+      "age_max_traditional": 53,
+      "period_label": "622 CE / 1 AH",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah / Madinah",
+      "title": "Hijrah and arrival",
+      "overview": "Migration, emigrant families, companionship and arrival in Madinah; no operational reconstruction.",
+      "layer_ids": [
+        "life",
+        "family",
+        "people",
+        "quran",
+        "places",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "E018",
+        "MT023",
+        "MT024",
+        "V17",
+        "YQ026",
+        "YQ027",
+        "YQ028"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "tawakkul",
+        "companionship",
+        "hospitality"
+      ],
+      "incident_ids": [
+        "I050",
+        "I051",
+        "I052"
+      ],
+      "person_ids": [
+        "P001",
+        "P004",
+        "P007",
+        "P014",
+        "P023",
+        "P040",
+        "P041",
+        "P048",
+        "P062"
+      ],
+      "quran_connection_ids": [
+        "QC032",
+        "QC033"
+      ],
+      "research_navigation_source_ids": [
+        "MT023",
+        "MT024",
+        "E018",
+        "LP05",
+        "CP01",
+        "CP04",
+        "CP07",
+        "CP14",
+        "CP23",
+        "CP40",
+        "CP41",
+        "CP48",
+        "G01",
+        "G05",
+        "G06",
+        "CL04",
+        "CL05",
+        "CL07",
+        "CL08",
+        "D01",
+        "EW01",
+        "EW02",
+        "EW03",
+        "H006",
+        "H007",
+        "W07",
+        "V17",
+        "YQ026",
+        "YQ027",
+        "YQ028",
+        "QC032",
+        "QC033"
+      ]
+    },
+    {
+      "id": "M20",
+      "sequence": 20,
+      "era_id": "ERA6",
+      "age_label": "Ages 53–54",
+      "age_min_traditional": 53,
+      "age_max_traditional": 54,
+      "period_label": "1 AH / c. 622–623 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Madinah / Quba",
+      "title": "Community foundations",
+      "overview": "Mosques, brotherhood, service, learning and the Madinah charter, with provisional source boundaries.",
+      "layer_ids": [
+        "life",
+        "family",
+        "people",
+        "quran",
+        "places",
+        "community",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "E019",
+        "MT025",
+        "MT026",
+        "MT027",
+        "V18",
+        "V19",
+        "YQ029",
+        "YQ030",
+        "YQ031",
+        "YQ032",
+        "YQ033"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "brotherhood",
+        "justice",
+        "generosity",
+        "service"
+      ],
+      "incident_ids": [
+        "I053",
+        "I054",
+        "I055",
+        "I056",
+        "I057",
+        "I058"
+      ],
+      "person_ids": [
+        "P002",
+        "P007",
+        "P016",
+        "P017",
+        "P021",
+        "P022",
+        "P023",
+        "P024",
+        "P025",
+        "P028",
+        "P029",
+        "P034",
+        "P035",
+        "P040",
+        "P045",
+        "P046",
+        "P047",
+        "P048"
+      ],
+      "quran_connection_ids": [
+        "QC034",
+        "QC035",
+        "QC036",
+        "QC037",
+        "QC038",
+        "QC039",
+        "QL006"
+      ],
+      "research_navigation_source_ids": [
+        "MT025",
+        "MT026",
+        "MT027",
+        "E019",
+        "SUR002",
+        "LP06",
+        "CP02",
+        "CP07",
+        "CP16",
+        "CP17",
+        "CP21",
+        "CP22",
+        "CP23",
+        "CP24",
+        "CP25",
+        "CP28",
+        "CP29",
+        "CP34",
+        "CP35",
+        "CP40",
+        "CP45",
+        "CP46",
+        "CP47",
+        "CP48",
+        "G06",
+        "D11",
+        "MI07",
+        "EW03",
+        "H022",
+        "T03",
+        "B01",
+        "B02",
+        "B20",
+        "V18",
+        "V19",
+        "YQ028",
+        "YQ029",
+        "YQ030",
+        "YQ031",
+        "YQ032",
+        "YQ033",
+        "QC034",
+        "QC035",
+        "QC036",
+        "QC037",
+        "QC038",
+        "QC039"
+      ]
+    },
+    {
+      "id": "M21",
+      "sequence": 21,
+      "era_id": "ERA6",
+      "age_label": "Ages 54–55",
+      "age_min_traditional": 54,
+      "age_max_traditional": 55,
+      "period_label": "2 AH / c. 624 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Madinah / Badr",
+      "title": "Worship and Badr",
+      "overview": "Qiblah, Ramadan, community responsibilities and Badr as historical context; non-tactical framing.",
+      "layer_ids": [
+        "life",
+        "people",
+        "quran",
+        "places",
+        "community",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "E020",
+        "E021",
+        "MT028",
+        "V20",
+        "V21",
+        "YQ034",
+        "YQ035",
+        "YQ036",
+        "YQ037",
+        "YQ038",
+        "YQ039",
+        "YQ040",
+        "YQ041",
+        "YQ042"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "devotion",
+        "tawakkul",
+        "effort"
+      ],
+      "incident_ids": [
+        "I059",
+        "I060",
+        "I061",
+        "I062",
+        "I063"
+      ],
+      "person_ids": [
+        "P001",
+        "P004",
+        "P030",
+        "P076"
+      ],
+      "quran_connection_ids": [
+        "QC040",
+        "QC041",
+        "QC042",
+        "QL007",
+        "QL008",
+        "QL009"
+      ],
+      "research_navigation_source_ids": [
+        "MT028",
+        "E020",
+        "E021",
+        "SUR002",
+        "SUR008",
+        "LP06",
+        "CP04",
+        "CP30",
+        "G06",
+        "G07",
+        "CL04",
+        "CL05",
+        "D02",
+        "EW02",
+        "H008",
+        "H009",
+        "H010",
+        "H021",
+        "T03",
+        "B03",
+        "B04",
+        "B05",
+        "V20",
+        "V21",
+        "YQ034",
+        "YQ035",
+        "YQ036",
+        "YQ037",
+        "YQ038",
+        "YQ039",
+        "YQ040",
+        "YQ041",
+        "YQ042",
+        "YQ043",
+        "YQ078",
+        "QC040",
+        "QC041",
+        "QC042"
+      ]
+    },
+    {
+      "id": "M22",
+      "sequence": 22,
+      "era_id": "ERA6",
+      "age_label": "Ages 55–57",
+      "age_min_traditional": 55,
+      "age_max_traditional": 57,
+      "period_label": "3–4 AH / c. 625–626 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Madinah / Uhud",
+      "title": "Uhud and early Madinan trials",
+      "overview": "Uhud, loss, resilience, subsequent challenges and the limits of historical reconstruction.",
+      "layer_ids": [
+        "life",
+        "family",
+        "people",
+        "quran",
+        "places",
+        "community",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "E022",
+        "MT029",
+        "V22",
+        "YQ043",
+        "YQ044",
+        "YQ046",
+        "YQ047",
+        "YQ048",
+        "YQ049",
+        "YQ050",
+        "YQ051"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "resilience",
+        "grief",
+        "humility"
+      ],
+      "incident_ids": [
+        "I064",
+        "I065",
+        "I066",
+        "I067",
+        "I068"
+      ],
+      "person_ids": [
+        "P019",
+        "P030"
+      ],
+      "quran_connection_ids": [
+        "QC043",
+        "QC044",
+        "QL010"
+      ],
+      "research_navigation_source_ids": [
+        "MT029",
+        "E022",
+        "SUR003",
+        "LP06",
+        "CP19",
+        "CP30",
+        "G06",
+        "G08",
+        "CL04",
+        "H011",
+        "T03",
+        "T04",
+        "T05",
+        "B06",
+        "B07",
+        "B21",
+        "B22",
+        "B23",
+        "W08",
+        "V22",
+        "YQ043",
+        "YQ044",
+        "YQ046",
+        "YQ047",
+        "YQ048",
+        "YQ049",
+        "YQ050",
+        "YQ051",
+        "QC043",
+        "QC044"
+      ]
+    },
+    {
+      "id": "M23",
+      "sequence": 23,
+      "era_id": "ERA6",
+      "age_label": "Ages 56–58",
+      "age_min_traditional": 56,
+      "age_max_traditional": 58,
+      "period_label": "4–6 AH; sequence disputed",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Madinah",
+      "title": "Family and speech ethics",
+      "overview": "Household developments, Aishah's vindication, restraint about rumor and related Qur'anic research.",
+      "layer_ids": [
+        "life",
+        "family",
+        "people",
+        "quran",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "E023",
+        "V23",
+        "YQ052",
+        "YQ053",
+        "YQ054",
+        "YQ055",
+        "YQ056",
+        "YQ069"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "truthfulness",
+        "justice",
+        "restraint",
+        "family_care"
+      ],
+      "incident_ids": [
+        "I069",
+        "I070",
+        "I071",
+        "I072",
+        "I073",
+        "I074"
+      ],
+      "person_ids": [
+        "P012",
+        "P014",
+        "P033",
+        "P063",
+        "P064",
+        "P073",
+        "P074",
+        "P077",
+        "P078"
+      ],
+      "quran_connection_ids": [
+        "QC045",
+        "QC046",
+        "QL011",
+        "QL012"
+      ],
+      "research_navigation_source_ids": [
+        "E023",
+        "SUR033",
+        "SUR059",
+        "SUR024",
+        "LP06",
+        "CP12",
+        "CP14",
+        "CP33",
+        "G06",
+        "EM07",
+        "EM08",
+        "EW04",
+        "H012",
+        "T05",
+        "B08",
+        "B09",
+        "W08",
+        "V23",
+        "YQ052",
+        "YQ053",
+        "YQ054",
+        "YQ055",
+        "YQ056",
+        "YQ069",
+        "YQ098",
+        "QC045",
+        "QC046"
+      ]
+    },
+    {
+      "id": "M24",
+      "sequence": 24,
+      "era_id": "ERA6",
+      "age_label": "Ages 57–58",
+      "age_min_traditional": 57,
+      "age_max_traditional": 58,
+      "period_label": "5 AH / c. 627 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Madinah",
+      "title": "Al-Ahzab and community endurance",
+      "overview": "The confederate conflict as historical context; consultation, hardship and responsible news. Sensitive adjacent episodes remain research-only.",
+      "layer_ids": [
+        "life",
+        "people",
+        "quran",
+        "places",
+        "community",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "E024",
+        "MT030",
+        "V24",
+        "YQ057",
+        "YQ058",
+        "YQ059",
+        "YQ060",
+        "YQ061",
+        "YQ062"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "consultation",
+        "patience",
+        "responsible_speech"
+      ],
+      "incident_ids": [
+        "I075",
+        "I076",
+        "I077",
+        "I078",
+        "I079"
+      ],
+      "person_ids": [
+        "P021",
+        "P040",
+        "P050"
+      ],
+      "quran_connection_ids": [
+        "QC047"
+      ],
+      "research_navigation_source_ids": [
+        "MT030",
+        "E024",
+        "SUR033",
+        "LP06",
+        "CP21",
+        "CP40",
+        "CP50",
+        "G06",
+        "G09",
+        "MI04",
+        "H013",
+        "B10",
+        "B11",
+        "B12",
+        "B23",
+        "B24",
+        "W08",
+        "V24",
+        "YQ057",
+        "YQ058",
+        "YQ059",
+        "YQ060",
+        "YQ061",
+        "YQ062",
+        "QC047"
+      ]
+    },
+    {
+      "id": "M25",
+      "sequence": 25,
+      "era_id": "ERA6",
+      "age_label": "Ages 58–59",
+      "age_min_traditional": 58,
+      "age_max_traditional": 59,
+      "period_label": "6 AH / c. 628 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Hudaybiyyah",
+      "title": "Treaty of Hudaybiyyah",
+      "overview": "Diplomacy, Umm Salamah's counsel, patience, obligations and the Qur'anic context of al-Fath.",
+      "layer_ids": [
+        "life",
+        "people",
+        "quran",
+        "places",
+        "community",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "E025",
+        "MT031",
+        "V25",
+        "YQ063",
+        "YQ064",
+        "YQ065",
+        "YQ066",
+        "YQ067"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "wisdom",
+        "patience",
+        "consultation",
+        "integrity"
+      ],
+      "incident_ids": [
+        "I080",
+        "I081",
+        "I082",
+        "I083"
+      ],
+      "person_ids": [
+        "P003",
+        "P014",
+        "P042",
+        "P065"
+      ],
+      "quran_connection_ids": [
+        "QC048",
+        "QC049",
+        "QL013"
+      ],
+      "research_navigation_source_ids": [
+        "MT031",
+        "E025",
+        "SUR048",
+        "LP06",
+        "CP03",
+        "CP14",
+        "CP42",
+        "G06",
+        "G10",
+        "CL05",
+        "MI02",
+        "H014",
+        "H015",
+        "H023",
+        "B13",
+        "W09",
+        "V25",
+        "YQ062",
+        "YQ063",
+        "YQ064",
+        "YQ065",
+        "YQ066",
+        "YQ067",
+        "QC048",
+        "QC049"
+      ]
+    },
+    {
+      "id": "M26",
+      "sequence": 26,
+      "era_id": "ERA6",
+      "age_label": "Ages 59–60",
+      "age_min_traditional": 59,
+      "age_max_traditional": 60,
+      "period_label": "Late 6–7 AH / c. 628–629 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Madinah / Khaybar / Makkah",
+      "title": "Correspondence, Khaybar and Umrah",
+      "overview": "Correspondence after Hudaybiyyah, Khaybar in 7 AH, arrival or return of companions and Umrah al-Qada; details and chronology to verify.",
+      "layer_ids": [
+        "life",
+        "family",
+        "people",
+        "quran",
+        "places",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "E026",
+        "E027",
+        "MT032",
+        "V26",
+        "V27",
+        "YQ068",
+        "YQ070",
+        "YQ071",
+        "YQ072"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "communication",
+        "patience",
+        "education"
+      ],
+      "incident_ids": [
+        "I084",
+        "I085",
+        "I086",
+        "I087"
+      ],
+      "person_ids": [
+        "P027",
+        "P031",
+        "P060",
+        "P066",
+        "P072",
+        "P075"
+      ],
+      "quran_connection_ids": [
+        "QC050",
+        "QC051",
+        "QC052",
+        "QC053"
+      ],
+      "research_navigation_source_ids": [
+        "MT032",
+        "E011",
+        "E026",
+        "E027",
+        "LP06",
+        "CP27",
+        "CP31",
+        "G06",
+        "G11",
+        "G14",
+        "MI10",
+        "EW05",
+        "EW07",
+        "B14",
+        "B25",
+        "W09",
+        "W10",
+        "V26",
+        "V27",
+        "YQ017",
+        "YQ052",
+        "YQ068",
+        "YQ070",
+        "YQ071",
+        "YQ072",
+        "X02",
+        "QC050",
+        "QC051",
+        "QC052",
+        "QC053"
+      ]
+    },
+    {
+      "id": "M27",
+      "sequence": 27,
+      "era_id": "ERA7",
+      "age_label": "Ages 60–61",
+      "age_min_traditional": 60,
+      "age_max_traditional": 61,
+      "period_label": "8 AH / c. 629–630 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah / Ta'if",
+      "title": "Return to Makkah and reconciliation",
+      "overview": "Later Madinan developments, Conquest of Makkah, Hunayn and Ta'if; focus on reconciliation, sacred place and stewardship.",
+      "layer_ids": [
+        "life",
+        "people",
+        "quran",
+        "places",
+        "community",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "E028",
+        "MT033",
+        "V28",
+        "V29",
+        "YQ073",
+        "YQ074",
+        "YQ075",
+        "YQ076",
+        "YQ077",
+        "YQ078",
+        "YQ079",
+        "YQ080",
+        "YQ081",
+        "YQ082",
+        "YQ083",
+        "YQ084",
+        "YQ085",
+        "YQ086"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "mercy",
+        "stewardship",
+        "humility",
+        "unity"
+      ],
+      "incident_ids": [
+        "I088",
+        "I089",
+        "I090",
+        "I091",
+        "I092",
+        "I093",
+        "I094"
+      ],
+      "person_ids": [
+        "P026",
+        "P031",
+        "P032",
+        "P033",
+        "P043",
+        "P044",
+        "P049",
+        "P065",
+        "P067",
+        "P076"
+      ],
+      "quran_connection_ids": [
+        "QC054",
+        "QC055",
+        "QC056",
+        "QL014"
+      ],
+      "research_navigation_source_ids": [
+        "MT033",
+        "E028",
+        "SUR009",
+        "LP07",
+        "CP26",
+        "CP31",
+        "CP32",
+        "CP33",
+        "CP43",
+        "CP44",
+        "CP49",
+        "G01",
+        "G06",
+        "G12",
+        "CL06",
+        "CL08",
+        "EW06",
+        "H016",
+        "B15",
+        "B16",
+        "B17",
+        "B18",
+        "W10",
+        "W11",
+        "V25",
+        "V28",
+        "V29",
+        "YQ041",
+        "YQ065",
+        "YQ072",
+        "YQ073",
+        "YQ074",
+        "YQ075",
+        "YQ076",
+        "YQ077",
+        "YQ078",
+        "YQ079",
+        "YQ080",
+        "YQ081",
+        "YQ082",
+        "YQ083",
+        "YQ084",
+        "YQ085",
+        "YQ086",
+        "QC054",
+        "QC055",
+        "QC056"
+      ]
+    },
+    {
+      "id": "M28",
+      "sequence": 28,
+      "era_id": "ERA7",
+      "age_label": "Ages 61–63",
+      "age_min_traditional": 61,
+      "age_max_traditional": 63,
+      "period_label": "9–10 AH / c. 630–632 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Madinah / Arabian Peninsula",
+      "title": "Tabuk, teaching and delegations",
+      "overview": "Hardship and accountability, delegations, education, Abu Bakr's Hajj leadership and family loss; several events overlap.",
+      "layer_ids": [
+        "life",
+        "family",
+        "people",
+        "quran",
+        "places",
+        "community",
+        "diplomacy",
+        "character"
+      ],
+      "source_ids": [
+        "E029",
+        "V30",
+        "YQ087",
+        "YQ088",
+        "YQ089",
+        "YQ090",
+        "YQ091",
+        "YQ092",
+        "YQ093",
+        "YQ094",
+        "YQ095",
+        "YQ096",
+        "YQ097",
+        "YQ098",
+        "YQ099"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "truthfulness",
+        "repentance",
+        "generosity",
+        "education",
+        "grief"
+      ],
+      "incident_ids": [
+        "I095",
+        "I096",
+        "I097",
+        "I098",
+        "I099",
+        "I100",
+        "I101",
+        "I102"
+      ],
+      "person_ids": [
+        "P001",
+        "P002",
+        "P004",
+        "P012",
+        "P014",
+        "P025",
+        "P027",
+        "P063",
+        "P068",
+        "P069",
+        "P070",
+        "P071"
+      ],
+      "quran_connection_ids": [
+        "QC057",
+        "QC058",
+        "QL015",
+        "QL016",
+        "QL017",
+        "QL018"
+      ],
+      "research_navigation_source_ids": [
+        "E029",
+        "SUR009",
+        "LP07",
+        "CP01",
+        "CP02",
+        "CP04",
+        "CP25",
+        "CP27",
+        "G06",
+        "G15",
+        "EM02",
+        "EM10",
+        "EW05",
+        "H017",
+        "B19",
+        "B26",
+        "W11",
+        "V30",
+        "YQ087",
+        "YQ088",
+        "YQ089",
+        "YQ090",
+        "YQ091",
+        "YQ092",
+        "YQ093",
+        "YQ094",
+        "YQ095",
+        "YQ096",
+        "YQ097",
+        "YQ098",
+        "YQ099",
+        "X03",
+        "X04",
+        "X05",
+        "QC057",
+        "QC058"
+      ]
+    },
+    {
+      "id": "M29",
+      "sequence": 29,
+      "era_id": "ERA7",
+      "age_label": "Around age 63",
+      "age_min_traditional": 62,
+      "age_max_traditional": 63,
+      "period_label": "10 AH / 632 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Makkah / Arafat",
+      "title": "Farewell Pilgrimage",
+      "overview": "Pilgrimage, final teachings and completion; verify sermon passages individually rather than assemble a composite text.",
+      "layer_ids": [
+        "life",
+        "people",
+        "quran",
+        "places",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "E030",
+        "MT034",
+        "V31",
+        "YQ100"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "responsibility",
+        "devotion",
+        "humility"
+      ],
+      "incident_ids": [
+        "I103",
+        "I104"
+      ],
+      "person_ids": [],
+      "quran_connection_ids": [
+        "QC059",
+        "QC060",
+        "QC061",
+        "QL019"
+      ],
+      "research_navigation_source_ids": [
+        "MT034",
+        "E030",
+        "SUR005",
+        "SUR110",
+        "LP07",
+        "G01",
+        "G13",
+        "CL06",
+        "CL08",
+        "CL10",
+        "D12",
+        "H018",
+        "T13",
+        "V31",
+        "YQ100",
+        "QC059",
+        "QC060",
+        "QC061"
+      ]
+    },
+    {
+      "id": "M30",
+      "sequence": 30,
+      "era_id": "ERA7",
+      "age_label": "Age 63",
+      "age_min_traditional": 63,
+      "age_max_traditional": 63,
+      "period_label": "11 AH / 632 CE",
+      "age_confidence": "traditional_approximate_stage_not_exact_solar_age",
+      "place_context": "Madinah",
+      "title": "Final illness and passing",
+      "overview": "Final illness, prayer leadership, family and community grief, and passing; later succession is a separate annex.",
+      "layer_ids": [
+        "life",
+        "family",
+        "people",
+        "community",
+        "character"
+      ],
+      "source_ids": [
+        "E030",
+        "MT035",
+        "V32",
+        "YQ101"
+      ],
+      "editorial_status": "consolidated_research_draft_not_publication_approved",
+      "suggested_character_lenses": [
+        "remembrance",
+        "grief",
+        "care"
+      ],
+      "incident_ids": [
+        "I105",
+        "I106"
+      ],
+      "person_ids": [
+        "P001",
+        "P004",
+        "P012",
+        "P013"
+      ],
+      "quran_connection_ids": [
+        "QC062",
+        "QC063",
+        "QL020"
+      ],
+      "research_navigation_source_ids": [
+        "MT035",
+        "E030",
+        "SUR110",
+        "LP07",
+        "CP01",
+        "CP04",
+        "CP12",
+        "CP13",
+        "G06",
+        "CL10",
+        "EW02",
+        "EW04",
+        "H018",
+        "T13",
+        "W12",
+        "V32",
+        "YQ101",
+        "QC062",
+        "QC063"
+      ]
+    }
+  ],
+  "counts": {
+    "milestones": 30,
+    "birth_and_lifetime_milestones": 28,
+    "prebirth_context_milestones": 2,
+    "eras": 7,
+    "layers": 8,
+    "nested_entries": 106,
+    "historical_or_context_candidates": 98,
+    "research_only_nested_entries": 8,
+    "original_research_rows": 463,
+    "original_profiles": 50,
+    "additional_people": 28,
+    "people_total": 78,
+    "companion_or_companion_family_profiles": 64,
+    "relationship_stage_records": 152,
+    "lecture_records": 104,
+    "v2_1_memory_audit_records": 32,
+    "v2_1_quran_audit_rows": 63,
+    "supplemental_quran_candidate_rows": 20,
+    "source_catalog_rows": 667,
+    "source_rows_with_milestone": 457,
+    "source_rows_shelf_only": 210,
+    "source_audio_verified": 0
+  }
+}
