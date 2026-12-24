@@ -60,3 +60,7 @@ The new master is an editorial consolidation, not publication approval. The 14- 
 - [Downloadable standalone](prototypes/v3-english-master/Seerah-Press-English-V3.html) · [Static site ZIP](prototypes/v3-english-master/Seerah-Press-English-V3-Site.zip) · [Editable site](prototypes/v3-english-master/site/).
 
 English editorial-review preview; no Urdu activation, scholarly approval, source audio verification, or production deployment. Script/state and package validation completed, real browser acceptance testing remains pending.
+
+## English V3.1 — scholar-review stories
+
+- [English V3.1 full 168-card edition](prototypes/v3-1-english-scholar-review/README.md) — all 106 nested entries have source-linked scripts, narration, receipts, and individual review questions. 98 draft candidate accounts; eight separately labelled source-critical inquiries. Contact a qualified scholar for review. Previous V3 untouched. 12 script/state validation groups passed; actual visual and voice acceptance still pending.
