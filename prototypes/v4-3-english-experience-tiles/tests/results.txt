@@ -1,0 +1,22 @@
+PASS — 168 cards, 30 milestones, 8 layers, 106 entries, 78 people, 152 stages, 83 Quran candidates, 667 locators, 104 lecture records, 210 undated shelves, 19 guided paths, stable legacy IDs, valid static DOM IDs, all 106 nested cards carry scholar review status; 8 research inquiries distinguished.
+PASS old saved folio IDs and selection retained
+PASS all 168 cards render in printer and story dialog
+PASS 30 milestone timeline, all eight layers
+PASS all 78 person profiles and 152 stages render
+PASS ledger exact coverage with search and pages
+PASS chronological guided booth, playback, pause/resume, completion ticket
+PASS all 168 manual dial targets reachable, no autoplay after close
+PASS printing then tearing then storing selected milestone
+PASS all 106 scholar-review entries and inquiry warnings
+PASS nested entry can be dialed, printed and saved with review label
+PASS 30 milestone chronological printer journey
+PASS saved folio and booth ticket reload
+PASS comfort mode and contextual guide persist
+PASS all 62 main narrative cards provide valid branch choices
+PASS branch route, backwards, choice change, reload and direct dial
+PASS Companion Lens renders all 78 profiles and 152 stages; 30-row alignment
+PASS phone navigation, filters, and in-place print/tear/save
+PASS home experience tiles and all ten quality-to-story connections
+Passed 18 script/state smoke groups (mock DOM and speech; no browser visual/actual voice verification).
+
+Browser QA: 320/390/768px viewport frames, six tiles responsive, no horizontal overflow; 390px qualities selection, review warning and printer filter verified; desktop 1348px no overflow, Wisdom results verified. Actual physical phone/voice not verified.

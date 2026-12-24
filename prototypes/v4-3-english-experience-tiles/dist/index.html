@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#EEE8DC">
+  <meta name="description" content="An interactive chronological journey through 30 master milestones, 32 detailed memories and 106 scholar-review entries of the Prophet Muhammad’s ﷺ life. Print a memory, follow its connections, and keep the lesson.">
+  <title>63 Years · Sīrah Press — English Pilot</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="v4.css">
+</head>
+<body data-state="ready" class="is-loading">
+  <noscript><p style="padding:1rem;background:#fff7df;color:#402b0c">Sīrah Press is an interactive English learning experience. Enable JavaScript to read stories and explore the timeline. The source research is available in the <a href="https://github.com/Khanmab/63-years-seerah-research">Seerah research repository</a>.</p></noscript>
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-label="Preparing the Sīrah Press">
+    <div class="loader-card">
+      <div class="loader-scene" aria-hidden="true">
+        <div class="loader-machine"><span class="loader-brand">سيرة</span><span class="loader-led"></span><span class="loader-slot"></span></div>
+        <div class="loader-paper"><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="loader-copy"><strong>Threading the journey</strong><span>SĪRAH PRESS · MEMORY ARCHIVE</span></div>
+      <div class="loader-progress" aria-hidden="true"><i></i></div>
+    </div>
+  </div>
+
+  <div class="app" id="app" aria-busy="true">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Sīrah Press home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 44" fill="none">
+            <path d="M11 3h18v29l-4.5-3.2L20 32l-4.5-3.2L11 32V3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="m20 9 1.7 4.3L26 15l-4.3 1.7L20 21l-1.7-4.3L14 15l4.3-1.7L20 9Z" fill="currentColor"/>
+            <path d="M15 25h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-type">Sīrah Press<small id="brandSub">ENGLISH · PUBLIC PILOT</small></span>
+      </a>
+      <button class="secondary-btn mobile-only" id="mobileMenuBtn" type="button" aria-expanded="false" aria-controls="topActions">Menu</button>
+      <div class="top-actions" id="topActions">
+        <button class="text-btn" id="sourcesBtn" type="button" data-i18n="sources">Sources</button>
+        <button class="text-btn" id="helpBtn" type="button" data-i18n="help">How to explore</button>
+        <button class="text-btn booth-entry" id="boothBtn" type="button" data-i18n="openBooth">Story Booth</button>
+        <button class="text-btn timeline-entry" id="timelineBtn" type="button" data-i18n="openTimeline">Life Timeline</button>
+        <button class="text-btn" id="v4LensBtn" type="button">Companion Lens</button>
+        <button class="text-btn v4-comfort-btn" id="v4ComfortBtn" type="button" aria-pressed="false">Comfort mode</button>
+        <button class="icon-btn" id="soundBtn" type="button" aria-label="Turn sound on" aria-pressed="false">
+          <svg id="soundIcon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9.5h4l5-4v13l-5-4H4v-5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m17 9 4 6m0-6-4 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <nav class="mobile-nav mobile-only" aria-label="Main navigation">
+        <button type="button" id="mobileStoriesBtn">Stories</button><button type="button" id="mobileTimelineBtn">Timeline</button><button type="button" id="mobileListenBtn">Listen</button><button type="button" id="mobilePeopleBtn">People</button><button type="button" id="mobileQualityBtn">Qualities</button><button type="button" id="mobileSavedBtn">Saved</button>
+      </nav>
+      <button type="button" class="primary-btn mobile-only" id="mobilePressAction" hidden>Print story</button>
+    </header>
+
+    <section class="hero" aria-labelledby="heroTitle">
+      <svg class="hero-landscape" viewBox="0 0 1440 310" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="duneFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9BBA0" stop-opacity=".42"/><stop offset="1" stop-color="#C9BBA0" stop-opacity="0"/></linearGradient>
+          <radialGradient id="sunGlow"><stop offset="0" stop-color="#C06A4E" stop-opacity=".24"/><stop offset="1" stop-color="#C06A4E" stop-opacity="0"/></radialGradient>
+        </defs>
+        <circle cx="1180" cy="90" r="150" fill="url(#sunGlow)"/>
+        <circle cx="1180" cy="90" r="37" fill="none" stroke="#A65B45" stroke-opacity=".28"/>
+        <circle cx="1180" cy="90" r="28" fill="#A65B45" fill-opacity=".09"/>
+        <path d="M0 240C180 165 310 270 520 214c220-59 335-13 500 24 190 43 292-47 420-34v106H0Z" fill="url(#duneFade)"/>
+        <path d="M0 268c198-69 326 12 533-14 214-27 362-65 559-4 112 35 228 35 348-2v62H0Z" fill="#B8AA8E" fill-opacity=".13"/>
+        <g fill="#756A52" fill-opacity=".45">
+          <path d="m170 73 2 6 6 2-6 2-2 6-2-6-6-2 6-2 2-6Z"/>
+          <path d="m1040 48 1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5-4.5-1.5 4.5-1.5L1040 48Z"/>
+          <circle cx="920" cy="116" r="1.8"/><circle cx="1310" cy="146" r="1.5"/><circle cx="320" cy="126" r="1.4"/>
+        </g>
+      </svg>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span><b id="heroEyebrow">A living journey through the Sīrah</b></p>
+        <h1 id="heroTitle">Every era leaves a trace.</h1>
+        <p class="hero-lede" id="heroLede">Explore the life of Prophet Muhammad ﷺ through stories, listening, timelines, people and character.</p>
+        <div class="hero-actions">
+          <button class="primary-btn" id="startJourneyBtn" type="button"><span>Begin the guided journey</span></button>
+          <button class="secondary-btn" id="exploreFreelyBtn" type="button">Explore freely</button>
+          <button class="secondary-btn timeline-hero-btn" id="timelineHeroBtn" type="button" data-i18n="timelineHero">See all 63 years</button>
+        </div>
+      </div>
+      <div class="journey-progress" id="journeyProgress" style="--progress:0deg" role="img" aria-label="0 of 30 milestones kept">
+        <div class="progress-ring"><div><strong id="progressCount">0</strong><span id="progressTotal">of 30</span></div></div>
+        <p><span data-i18n="memoriesCarried">Memories</span><br><span data-i18n="carried">carried</span></p>
+      </div>
+      <nav class="experience-tiles" aria-label="Explore the Seerah experiences">
+        <button class="experience-tile tile-press" id="tilePress" type="button"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="18" width="46" height="32" rx="7" fill="currentColor" fill-opacity=".11"/><path d="M17 17V7h30v10M12 19h40a5 5 0 0 1 5 5v21a5 5 0 0 1-5 5h-5M17 50h-5a5 5 0 0 1-5-5V24a5 5 0 0 1 5-5Z"/><path d="M15 38h34M17 39v19h30V39M23 45h18m-18 6h14"/><circle cx="49" cy="27" r="2" fill="currentColor" stroke="none"/><path d="M22 12h20"/></svg></span><strong>Story Printer</strong><span class="tile-description">Read, print and keep moments from his life.</span><span class="tile-meta">30 milestones · 32 detailed stories</span></button>
+        <button class="experience-tile tile-booth" id="tileBooth" type="button"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 18 32 5l20 13v40H12Z" fill="currentColor" fill-opacity=".10"/><path d="M8 19 32 4l24 15M13 18v40h38V18M19 24h26v28H19ZM19 17h26M29 56h6"/><path d="M25 29c-2 0-4 2-4 4 0 10 8 18 18 18 2 0 4-2 4-4l-6-4-3 3c-6-2-9-5-11-11l4-2Z" fill="currentColor" fill-opacity=".18"/><path d="M45 31q7 5 2 11"/></svg></span><strong>Story Booth</strong><span class="tile-description">Listen to stories and follow guided paths.</span><span class="tile-meta">168 linked entries</span></button>
+        <button class="experience-tile tile-timeline" id="tileTimeline" type="button"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v47M12 16h40M12 33h28M12 50h40"/><circle cx="12" cy="16" r="5" fill="#fffaf1"/><circle cx="12" cy="33" r="5" fill="#fffaf1"/><circle cx="12" cy="50" r="5" fill="#fffaf1"/><rect x="25" y="10" width="31" height="12" rx="3" fill="currentColor" fill-opacity=".12"/><rect x="25" y="27" width="23" height="12" rx="3" fill="currentColor" fill-opacity=".12"/><rect x="25" y="44" width="31" height="12" rx="3" fill="currentColor" fill-opacity=".12"/></svg></span><strong>Life Timeline</strong><span class="tile-description">Walk through the full 63 years in order.</span><span class="tile-meta">30 chronological milestones</span></button>
+        <button class="experience-tile tile-people" id="tilePeople" type="button"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="12" r="7" fill="currentColor" fill-opacity=".15"/><circle cx="12" cy="47" r="7" fill="currentColor" fill-opacity=".15"/><circle cx="52" cy="47" r="7" fill="currentColor" fill-opacity=".15"/><circle cx="32" cy="33" r="6"/><path d="M32 19v8M27 37 17 43m20-6 10 6M12 40V29l12-16M52 40V29L40 13M19 48h26"/></svg></span><strong>People & Companions</strong><span class="tile-description">See family, companions and connected lives.</span><span class="tile-meta">78 people · 152 stages</span></button>
+        <button class="experience-tile tile-quality" id="tileQuality" type="button"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M32 5 50 11v21c0 12-8 20-18 27-10-7-18-15-18-27V11Z" fill="currentColor" fill-opacity=".12"/><path d="M32 44c-9-7-15-12-15-20 0-5 4-9 9-9 4 0 6 2 6 5 0-3 2-5 6-5 5 0 9 4 9 9 0 8-6 13-15 20Z" transform="translate(7 9) scale(.78)" fill="currentColor" fill-opacity=".16"/><path d="M25 44h14M32 43v10M6 19l3 3m46 0 3-3"/></svg></span><strong>Characteristics</strong><span class="tile-description">Discover mercy, patience, wisdom and more.</span><span class="tile-meta">10 character qualities</span></button>
+        <button class="experience-tile tile-saved" id="tileSaved" type="button"><span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14h40l7 8v35H9Z" fill="currentColor" fill-opacity=".11"/><path d="M9 14h40l7 8v35H9ZM9 24h47M16 13V8h30v6"/><rect x="20" y="32" width="25" height="17" rx="3"/><path d="M25 37h15m-15 6h10M24 7v7m16-7v7"/></svg></span><strong>Saved Stories</strong><span class="tile-description">Return to the memories you have kept.</span><span class="tile-meta"><span id="tileSavedCount">0 stories saved</span></span></button>
+      </nav>
+    </section>
+
+    <section class="master-review-bar" aria-label="English review edition"><div><strong>63 Years · Master research edition</strong><span>30 life milestones · 32 detailed stories · 106 research entries. <span class="desktop-review-text">English learning pilot; dates, links and accounts may still need scholarly review. Research inquiries are not established historical facts.</span><span class="mobile-review-text mobile-only">Draft research needs scholar review; research inquiries are not established facts.</span></span></div><button class="secondary-btn" id="masterPeopleBtn" type="button">People journeys</button><button class="secondary-btn" id="masterResearchBtn" type="button">Research entries</button></section>
+    <nav class="v4-guide" aria-label="Guide through the press">
+      <div class="v4-guide-main"><strong>How to explore</strong><p id="v4GuideHint" aria-live="polite">Choose a story, then print it.</p></div>
+      <ol class="v4-steps"><li data-v4-step="0"><span>1</span>Choose a story</li><li data-v4-step="1"><span>2</span>Print</li><li data-v4-step="2"><span>3</span>Tear</li><li data-v4-step="3"><span>4</span>Save</li></ol>
+      <button class="secondary-btn" id="v4HelpBtn" type="button">Help me</button>
+    </nav>
+    <nav class="chapter-ribbon" id="chapterRibbon" aria-label="Phases of the journey"></nav>
+
+    <section class="journey-bar" id="journeyBar" aria-label="Continuous journey controls" hidden>
+      <div class="journey-bar-mode"><span class="journey-mode-dot" aria-hidden="true"></span><strong data-i18n="journeyMode">Journey mode</strong></div>
+      <div class="journey-bar-position">
+        <span id="journeyPosition">Memory 1 of 30</span>
+        <span id="journeyPhase">Formation</span>
+        <div class="journey-progress-track" aria-hidden="true"><i id="journeyProgressBar"></i></div>
+      </div>
+      <div class="journey-bar-actions">
+        <label class="auto-advance"><input type="checkbox" id="journeyAutoAdvance" checked><span data-i18n="autoAdvance">Continue after keeping</span></label>
+        <button class="icon-btn" id="journeyVoiceBtn" type="button" aria-label="Listen to this memory" title="Listen to this memory">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Z" stroke="currentColor" stroke-width="1.6"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+        <button class="journey-nav-btn" id="journeyPrevBtn" type="button" data-i18n="previous">Previous</button>
+        <button class="journey-nav-btn is-primary" id="journeyNextBtn" type="button" data-i18n="next">Next</button>
+        <button class="text-btn" id="journeyExitBtn" type="button" data-i18n="exitJourney">Exit journey</button>
+      </div>
+    </section>
+
+    <main class="workbench">
+      <aside class="memory-rail" aria-label="Choose a historical incident">
+        <section class="mobile-story-picker mobile-only" id="mobileStoryPicker" aria-label="Choose a story">
+          <div class="mobile-picker-heading"><h2>Choose a story</h2><span id="mobileStoryCount" aria-live="polite"></span></div>
+          <label for="mobileStorySelect" class="sr-only">Story title</label><select id="mobileStorySelect"></select>
+          <div class="mobile-picker-actions"><button class="secondary-btn" id="mobilePrevStory" type="button">Previous</button><button class="secondary-btn" id="mobileNextStory" type="button">Next</button><button class="secondary-btn" id="mobileFiltersToggle" type="button" aria-expanded="false" aria-controls="railControls">Filters</button></div>
+        </section>
+        <div class="rail-controls" id="railControls">
+          <label class="mobile-phase mobile-only" for="mobilePhaseSelect">Life period<select id="mobilePhaseSelect"><option value="all">All periods</option></select></label>
+          <section class="lens-panel" aria-labelledby="lensTitle">
+            <div class="section-heading"><span class="section-kicker">01</span><h2 id="lensTitle" data-i18n="characterLens">Character lens</h2></div>
+            <p class="section-intro" data-i18n="lensIntro">Re-thread the journey through a virtue.</p>
+            <div class="trait-filters" id="traitFilters" role="group" aria-label="Filter memories by character trait"></div>
+            <p class="trait-note" id="traitNote">The whole journey, in chronological order.</p>
+          </section>
+
+          <section class="connection-panel" aria-labelledby="connectionTitle">
+            <div class="section-heading"><span class="section-kicker">02</span><h2 id="connectionTitle" data-i18n="threadFinder">Story threads</h2></div>
+            <div class="connection-selects">
+              <label><span>Memory selection</span><select id="masterScope"><option value="milestone">30 journey milestones</option><option value="detail">32 detailed memories</option><option value="nested">106 scholar-review entries</option><option value="all">All 168 memories</option></select></label>
+              <label><span>Research layer</span><select id="masterLayer"><option value="all">All eight layers</option></select></label>
+              <label><span data-i18n="threadFinder">Story threads</span><select id="threadFilter" aria-label="Filter by story thread"></select></label>
+              <label><span data-i18n="people">People</span><select id="peopleFilter" aria-label="Filter by person"></select></label>
+              <label><span data-i18n="quran">Qur’an</span><select id="quranFilter" aria-label="Filter by Qur’anic surah"></select></label>
+            </div>
+            <div class="active-filters" id="activeFilters" aria-live="polite"></div>
+          </section>
+        </div>
+
+        <section class="memory-spool" aria-labelledby="spoolTitle">
+          <div class="spool-head"><div><span class="section-kicker">03</span><h2 id="spoolTitle" data-i18n="memoryRibbon">Memory ribbon</h2></div><span id="memoryCount" aria-live="polite">30 milestones</span></div>
+          <div class="memory-list" id="memoryList"></div>
+        </section>
+
+        <button class="next-memory" id="nextMemoryBtn" type="button"><span data-i18n="continueJourney">Continue the journey</span><span aria-hidden="true">→</span></button>
+      </aside>
+
+      <div class="press-column">
+        <div class="master-current" aria-label="Current research milestone"><strong id="masterSelection"></strong><div class="master-actions"><button type="button" class="secondary-btn" id="masterSelectedStory">Read and explore</button><button type="button" class="secondary-btn" id="masterSelectedBooth">Listen in booth</button></div></div>
+      <section class="machine-zone" aria-label="Sīrah Memory Press and printed story">
+        <div class="desk-note" aria-hidden="true"><span>A note on the desk</span><p>Character and responsibility</p><small>QUR’AN 68:4 · reference</small></div>
+        <div class="paper-stack" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="desk-seal" aria-hidden="true"><span>SĪRAH</span><strong>سيرة</strong><span>PRESS</span></div>
+
+        <div class="machine" id="machine">
+          <div class="machine-side" aria-hidden="true"></div>
+          <div class="machine-shell">
+            <i class="screw screw-tl" aria-hidden="true"></i><i class="screw screw-tr" aria-hidden="true"></i>
+            <i class="screw screw-bl" aria-hidden="true"></i><i class="screw screw-br" aria-hidden="true"></i>
+            <div class="machine-brand"><strong>Sīrah Press</strong><span>مطبعة السيرة</span></div>
+            <div class="status-light" aria-hidden="true"></div>
+
+            <div class="machine-panel">
+              <div class="panel-display" aria-live="polite">
+                <span class="display-state" id="displayState">Ready</span>
+                <span class="display-memory" id="displayMemory">MEMORY 01 / 32</span>
+              </div>
+              <div class="selected-display">
+                <span id="displayEra">FORMATION · BEFORE THE REVELATION</span>
+                <strong id="displayTitle">The world before the light</strong>
+                <small id="displayPlace">Arabian Peninsula · Before 570 CE</small>
+              </div>
+              <div class="depth-control">
+                <span class="control-label" data-i18n="readingDepth">Reading depth</span>
+                <div class="depth-options" role="group" aria-label="Choose reading depth">
+                  <button type="button" data-depth="essence" aria-pressed="false">Essence</button>
+                  <button type="button" data-depth="story" aria-pressed="true">Story</button>
+                  <button type="button" data-depth="reflection" aria-pressed="false">Reflection</button>
+                </div>
+              </div>
+              <div class="machine-readout"><span id="displayTrait">Wisdom · Patience</span><span id="displayArabic">جزيرة العرب</span></div>
+            </div>
+
+            <div class="action-zone">
+              <button class="print-btn" id="printBtn" type="button"><span id="printBtnText">Print this memory</span><small id="printBtnHint">TURN THE PRESS</small></button>
+              <span class="action-hint" id="actionHint" aria-live="polite">Choose a depth, then print the story.</span>
+            </div>
+            <div class="paper-slot" aria-hidden="true"><div class="roller"></div></div>
+            <div class="machine-footer" aria-hidden="true"><span>LOCAL MEMORY WORKSHOP</span><span class="vents"><i></i><i></i><i></i><i></i></span><span>NO. 002</span></div>
+          </div>
+        </div>
+
+        <div class="paper-anchor" id="paperAnchor">
+          <div class="paper-feed" id="paperFeed">
+            <div class="tear-strip" id="tearStrip">
+              <div class="tear-grip" id="tearGrip" role="button" tabindex="0" aria-label="Drag right to tear the printed memory">
+                <span id="tearGripText">Hold the perforation · drag right to tear</span>
+                <span class="tear-seam" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="tear-gap" aria-hidden="true"></div>
+            <div class="tear-front" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="paper-roll" id="paperRoll">
+              <article class="receipt" id="proofPaper" aria-label="Printed memory preview"></article>
+            </div>
+          </div>
+        </div>
+      </section>
+      </div>
+
+      <aside class="folio-zone" aria-label="Your collected memories">
+        <div class="folio" id="folioTarget">
+          <div class="folio-clip" aria-hidden="true"></div>
+          <div class="folio-head">
+            <div><span data-i18n="folio">Your keepsake folio</span><small data-i18n="folioSub">Memories you have carried</small></div>
+            <strong id="folioCount">0</strong>
+          </div>
+          <div class="folio-scroll" id="folioScroll" tabindex="0" aria-label="Collected memories, scrollable">
+            <div class="folio-empty" id="folioEmpty">
+              <div class="empty-emblem" aria-hidden="true">✦</div>
+              <strong>A place for what stays.</strong>
+              <p>Print a memory, tear the receipt, and place it here.</p>
+            </div>
+            <div class="folio-list" id="folioList"></div>
+          </div>
+          <div class="folio-footer"><span id="folioProgressText">0 of 30 memories</span><button id="clearFolioBtn" type="button" data-i18n="resetFolio">Reset folio</button></div>
+        </div>
+        <section class="trait-stamps" aria-labelledby="stampsTitle">
+          <div class="stamps-head"><span class="section-kicker">04</span><h2 id="stampsTitle" data-i18n="characterMarks">Character marks</h2></div>
+          <p data-i18n="stampsIntro">Tap any quality to explore its stories. Numbers show your saved stories.</p>
+          <div class="stamp-grid" id="traitStamps"></div>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <div><span class="footer-star" aria-hidden="true">✦</span><p>Made for reflection, not spectacle. No faces, no invented dialogue—only the journey and its lessons.</p></div>
+      <button type="button" id="footerSourcesBtn" data-i18n="sourceNote">Read the source note</button>
+      <button type="button" id="footerBoothBtn" class="footer-booth-btn" data-i18n="enterBooth">Enter the Story Booth</button>
+      <button type="button" id="footerTimelineBtn" class="footer-booth-btn" data-i18n="openTimeline">Life Timeline</button>
+    </footer>
+  </div>
+
+  <dialog id="qualityDialog" class="quality-dialog" aria-labelledby="qualityTitle">
+    <div class="quality-shell">
+      <div class="dialog-head">
+        <div><h2 id="qualityTitle">Explore characteristics</h2><p>Choose a quality to discover connected stories and lessons.</p></div>
+        <button class="close-btn" type="button" data-close="qualityDialog" aria-label="Close characteristics">×</button>
+      </div>
+      <div class="quality-layout">
+        <aside class="quality-choices" aria-label="Choose a character quality">
+          <label class="quality-mobile-select mobile-only" for="qualitySelect">Choose a quality<select id="qualitySelect"></select></label>
+          <div class="quality-buttons" id="qualityButtons"></div>
+        </aside>
+        <section class="quality-detail" aria-label="Stories linked to the selected quality">
+          <div class="quality-summary">
+            <div><span class="quality-arabic" id="qualityArabic" lang="ar"></span><h3 id="qualityName"></h3><p id="qualityNote"></p></div>
+            <button class="secondary-btn" id="qualityToPress" type="button">Explore all in the printer</button>
+          </div>
+          <div class="quality-scopes" role="group" aria-label="Choose type of linked entry"><button id="qualityNarrative" class="secondary-btn" aria-pressed="true" type="button">Milestones &amp; stories</button><button id="qualityReview" class="secondary-btn" aria-pressed="false" type="button">Research for review</button></div>
+          <p class="quality-count" id="qualityCount" aria-live="polite"></p>
+          <div id="qualityResults" class="quality-results"></div>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="storyDialog" class="story-dialog" aria-labelledby="storyTitle">
+    <div class="dialog-head">
+      <div><span class="dialog-kicker" id="storyKicker">MEMORY 01</span><h2 id="storyTitle">The world before the light</h2><p id="storyMeta">Arabian Peninsula · Before 570 CE</p></div>
+      <button class="close-btn" type="button" data-close="storyDialog" aria-label="Close full story">×</button>
+    </div>
+    <div class="dialog-body" id="storyBody"></div>
+    <div class="dialog-actions">
+      <button class="secondary-btn" id="storyRemoveBtn" type="button" hidden>Remove from folio</button>
+      <button class="secondary-btn" id="storyListenBtn" type="button">Listen</button>
+      <button class="primary-btn" id="storyPrintBtn" type="button">Print this memory</button>
+    </div>
+  </dialog>
+
+  <dialog id="timelineDialog" class="timeline-dialog" aria-labelledby="timelineTitle">
+    <div class="timeline-shell">
+      <div class="timeline-head">
+        <div><span class="dialog-kicker" data-i18n="timelineKicker">THE COMPLETE ARC</span><h2 id="timelineTitle" data-i18n="timelineTitle">Sixty-three years, one continuous thread</h2><p data-i18n="timelineIntro">From the world before his birth to the final passing: 30 milestones, with ages and companion encounters along the way.</p></div>
+        <button class="close-btn" type="button" data-close="timelineDialog" aria-label="Close life timeline">×</button>
+      </div>
+      <div class="timeline-toolbar">
+        <div class="timeline-filters" id="timelineFilters" role="group" aria-label="Filter life timeline">
+          <button class="is-active" type="button" data-timeline-filter="all" data-i18n="timelineAll">All milestones</button>
+          <button type="button" data-timeline-filter="incident" data-i18n="timelineIncidents">Major incidents</button>
+          <button type="button" data-timeline-filter="companions" data-i18n="timelineCompanions">Companions</button>
+        </div>
+        <button class="secondary-btn" id="v4TimelineLensBtn" type="button">Compare with a person</button><button class="secondary-btn mobile-only" id="mobileTimelineFilterToggle" type="button" aria-expanded="false" aria-controls="timelineExtraFilters">Filters &amp; age map</button><span id="timelineCount" aria-live="polite">30 milestones</span>
+      </div>
+      <div class="master-timeline-filters" id="timelineExtraFilters"><label>Research layer<select id="timelineLayer"><option value="all">All eight layers</option></select></label><label>Person<select id="timelinePersonSelect"><option value="all">All people</option></select></label><label>Search timeline<input id="timelineSearch" type="search" placeholder="Place, event or research topic"></label><button type="button" class="secondary-btn" id="timelineReset">Reset</button></div>
+      <div class="timeline-map" id="timelineMap" aria-label="Age timeline from before birth to 63 years"></div>
+      <div class="timeline-scroll" id="timelineScroll">
+        <div class="timeline-active-person" id="timelineActivePerson" hidden></div>
+        <div class="timeline-list" id="timelineList"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="boothDialog" class="booth-dialog" aria-labelledby="boothTitle">
+    <div class="booth-shell">
+      <div class="booth-head">
+        <div><span class="dialog-kicker" data-i18n="boothKicker">A QUIET LISTENING ROOM</span><h2 id="boothTitle" data-i18n="boothTitle">The Story Booth</h2><p data-i18n="boothIntro">Pick up the receiver. Choose a path or dial a memory from 001 to 168.</p></div>
+        <button class="close-btn" type="button" data-close="boothDialog" aria-label="Close the Story Booth">×</button>
+      </div>
+      <div class="booth-layout">
+        <section class="booth-stage" aria-label="Story Booth scene and guided paths">
+          <div class="booth-scene" id="boothScene">
+            <div class="booth-stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="booth-moon" aria-hidden="true"></div>
+            <div class="booth-building">
+              <div class="booth-roof"><span>SĪRAH</span><strong>STORIES</strong></div>
+              <div class="booth-sign">LISTEN · سنیں</div>
+              <div class="booth-window"><i></i><span>001—168</span></div>
+              <div class="booth-door">
+                <div class="booth-door-top"><span>THE STORY BOOTH</span><i></i></div>
+                <div class="booth-display" id="boothDisplay">READY · 001–168</div>
+                <div class="booth-dial" id="boothDial" role="group" aria-label="Dial a memory number"></div>
+                <button class="booth-receiver" id="boothReceiver" type="button" aria-label="Pick up the receiver" aria-pressed="false">
+                  <svg viewBox="0 0 64 64" fill="none"><path d="M18 12c-4 0-7 3-7 7 0 18 14 32 32 32 4 0 7-3 7-7v-7l-10-4-5 6c-6-3-11-8-14-14l6-5-4-10-5-1Z" fill="currentColor"/><path d="M22 16c-2 0-3 2-3 4 0 14 11 25 25 25 2 0 4-1 4-3l1-5-9-4-3 4c-5-2-9-6-11-11l4-3-4-9-4 2Z" fill="#6F2E26"/></svg>
+                </button>
+                <div class="booth-door-handle"></div>
+              </div>
+              <div class="booth-step"></div>
+            </div>
+            <div class="booth-ground" aria-hidden="true"></div>
+            <div class="booth-sprig" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          
+          <div class="booth-paths-head"><span data-i18n="choosePath">Choose a guided path</span><button class="secondary-btn" id="v4ThreadBtn" type="button" aria-pressed="false">Follow the Thread</button><small data-i18n="boothVoiceNote">Narration uses the browser voice available on this device.</small></div>
+          <div class="booth-paths" id="boothPaths"></div>
+        </section>
+
+        <section class="booth-console" aria-label="Story Booth narration and journey ticket">
+          <div class="master-booth-start"><button class="primary-btn" id="boothStart" type="button">Start from the beginning</button><button class="secondary-btn" id="boothContinue" type="button">Resume listening</button></div>
+          <label class="master-booth-select">Choose a story<select id="boothSelect"><option value="">Select a memory by title</option></select></label>
+          <div class="mobile-booth-paths mobile-only"><label for="mobileBoothPathSelect">Guided story path<select id="mobileBoothPathSelect"><option value="">Choose a path</option></select></label><button class="secondary-btn" id="mobileThreadBtn" type="button">Follow related stories</button></div>
+          <div class="booth-status-row"><span class="booth-status-dot" id="boothStatusDot"></span><strong id="boothStatus" data-i18n="boothReady">Ready to dial</strong><span id="boothProgress"></span></div>
+          <div class="v4-thread-trail" id="v4ThreadTrail" hidden aria-label="Your chosen route"></div>
+          <div class="booth-now"><span id="boothNowKicker" data-i18n="dialMemory">Dial a memory</span><h3 id="boothNowTitle">The Story Booth</h3><p id="boothNowMeta">001–168</p></div>
+          <div class="booth-transcript" id="boothTranscript" tabindex="0" aria-live="polite">
+            <span class="booth-transcript-label" data-i18n="transcript">Transcript</span>
+            <p id="boothTranscriptText">Pick up the receiver, choose a guided path, or dial a memory number.</p>
+            <div class="booth-transcript-meta" id="boothTranscriptMeta"></div>
+          </div>
+          <div class="booth-prompt" id="boothPrompt"></div>
+          <div class="master-booth-tools"><label>Voice speed <select id="boothRate"><option value="0.75">Slower</option><option value="0.92">Normal</option><option value="1.1">Faster</option></select></label><button class="secondary-btn" id="boothRepeat" type="button">Repeat</button><button class="secondary-btn" id="boothStory" type="button">Read full memory</button><button class="secondary-btn" id="boothSource" type="button">Evidence</button><button class="secondary-btn" id="boothPeople" type="button">People</button></div>
+          <div class="booth-controls">
+            <button class="secondary-btn" id="boothPrevBtn" type="button" data-i18n="previousStop">Previous stop</button>
+            <button class="primary-btn" id="boothPlayBtn" type="button" data-i18n="playMemory">Play narration</button>
+            <button class="secondary-btn" id="boothNextBtn" type="button" data-i18n="nextStop">Next stop</button>
+            <button class="secondary-btn" id="boothPrintBtn" type="button" data-i18n="printStop">Send to the press</button>
+          </div>
+          <div class="booth-ticket">
+            <div class="booth-ticket-head"><div><span data-i18n="journeyTicket">Journey ticket</span><strong id="boothTicketCount">0 stops</strong></div><i aria-hidden="true">✦</i></div>
+            <div class="booth-ticket-list" id="boothTicketList"><p data-i18n="ticketReady">Your guided stops will appear here.</p></div>
+            <div class="booth-ticket-actions">
+              <button class="secondary-btn" id="boothAddBtn" type="button" data-i18n="addStop">Add stop to ticket</button>
+              <button class="primary-btn" id="boothSaveBtn" type="button" disabled data-i18n="saveTicket">Save ticket PNG</button>
+            </div>
+            <button class="text-btn" id="boothClearTicket" type="button">Clear ticket</button><small data-i18n="boothPrintHint">The ticket is a personal record of this booth session.</small>
+          </div>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="v4HelpDialog" class="v4-help-dialog" aria-labelledby="v4HelpTitle">
+    <div class="dialog-head"><div><h2 id="v4HelpTitle">How can I help?</h2><p>Follow the press step by step, or choose a guided journey.</p></div><button class="close-btn" type="button" data-close="v4HelpDialog" aria-label="Close guide">×</button></div>
+    <div class="dialog-body"><div class="v4-help-actions"><button class="primary-btn" id="v4ShowNext" type="button">Show me the next step</button><button class="secondary-btn" id="v4GlossaryBtn" type="button">Explain a word</button><button class="secondary-btn" id="v4StartJourney" type="button">Start a guided journey</button></div><h3>Words used in this experience</h3><div id="v4Glossary" class="v4-glossary" tabindex="-1"></div></div>
+  </dialog>
+  <dialog id="v4LensDialog" class="v4-lens-dialog" aria-labelledby="v4LensTitle">
+    <div class="dialog-head"><div><h2 id="v4LensTitle">Companion Lens</h2><p>Compare the life timeline with a companion, family member or other historical person.</p></div><button class="close-btn" data-close="v4LensDialog" type="button" aria-label="Close Companion Lens">×</button></div>
+    <div class="v4-lens-body">
+      <label class="v4-person-select">Choose a person<select id="v4PersonSelect" aria-label="Choose a person" ></select></label>
+      <div class="v4-person-summary"><div><span id="v4LensCategory" class="v4-category"></span><h3 id="v4LensName"></h3><p id="v4LensBoundary"></p><strong id="v4LensCount" aria-live="polite"></strong></div><div class="v4-lens-actions"><button id="v4LensListen" class="primary-btn" type="button">Listen to linked milestones</button><button id="v4LensProfile" class="secondary-btn" type="button">Full research profile</button><button id="v4LensTimeline" class="secondary-btn" type="button">Show on Life Timeline</button></div></div>
+      <p class="v4-lens-note">The ages refer to the Prophet ﷺ in the traditional lunar-age framework. Dates are approximate or qualified. A linked stage is not necessarily a first encounter or an independently verified claim. No linked record does not mean the person was absent.</p>
+      <div class="v4-lens-filter" role="group" aria-label="Select timeline density"><button class="secondary-btn" id="v4LensLinked" type="button" aria-pressed="true">Linked milestones</button><button class="secondary-btn" id="v4LensAll" type="button" aria-pressed="false">All 30 milestones</button></div>
+      <div class="v4-lens-headings"><span>Age / period</span><span>Life of the Prophet ﷺ</span><span>Selected person</span></div>
+      <div id="v4LensRows" class="v4-lens-rows"></div>
+      <p class="v4-lens-note">Source-linked editorial preview. Contact a qualified scholar for review.</p>
+    </div>
+  </dialog>
+  <dialog id="helpDialog" aria-labelledby="helpTitle">
+    <div class="dialog-head">
+      <div><span class="dialog-kicker">A SMALL GUIDE</span><h2 id="helpTitle" data-i18n="helpTitle">How to explore</h2><p id="helpIntro" data-i18n="helpIntro">The press is designed to be touched, tried, and carried.</p></div>
+      <button class="close-btn" type="button" data-close="helpDialog" aria-label="Close help">×</button>
+    </div>
+    <div class="dialog-body">
+      <ol class="help-list">
+        <li><strong data-i18n="helpJourneyTitle">Travel continuously</strong><span data-i18n="helpJourney">Begin the journey for a continuous chronological path. The next memory appears after you keep a receipt.</span></li>
+        <li><strong data-i18n="helpFiltersTitle">Follow the connections</strong><span data-i18n="helpFilters">Explore freely with phases, story threads, people, character lenses and Qur’anic references. Every connection opens another part of the journey.</span></li>
+        <li><strong data-i18n="helpDepthTitle">Choose a reading depth</strong><span data-i18n="helpDepth">Essence is brief; Story adds context; Reflection adds a character thread and a question to carry.</span></li>
+        <li><strong data-i18n="helpPrintTitle">Print the memory</strong><span data-i18n="helpPrint">The receipt emerges from the press.</span></li>
+        <li><strong data-i18n="helpTearTitle">Tear and keep</strong><span data-i18n="helpTear">Drag the perforation, then place the receipt in your folio. Buttons offer the same flow for keyboard users.</span></li>
+        <li><strong data-i18n="helpStoryTitle">Reopen a memory</strong><span data-i18n="helpStory">Open any kept memory to revisit its full story, connections and source.</span></li>
+      </ol>
+      <p class="dialog-note" data-i18n="localOnly">Your folio is saved only in this browser. Nothing is uploaded.</p>
+    </div>
+  </dialog>
+
+  <dialog id="sourcesDialog" aria-labelledby="sourcesTitle">
+    <div class="dialog-head">
+      <div><span class="dialog-kicker">SOURCE NOTE</span><h2 id="sourcesTitle" data-i18n="sourceNote">Grounded in the journey</h2><p data-i18n="sourceIntro">A transparent foundation for the stories.</p></div>
+      <button class="close-btn" type="button" data-close="sourcesDialog" aria-label="Close source note">×</button>
+    </div>
+    <div class="dialog-body">
+      <div class="source-card">
+        <span data-i18n="primarySource">PRIMARY SOURCE</span>
+        <h3>Ar-Raheeq Al-Makhtum — The Sealed Nectar</h3>
+        <p>By Saifur Rahman Al-Mubarakpuri. The incident summaries are adapted from the English text. Page references use the page numbers of the supplied 324-page PDF.</p>
+      </div>
+      <div class="source-card">
+        <span>RESEARCH MAP</span>
+        <h3>63 Years Seerah Research</h3><p>30 milestones, 106 nested entries, 78 people, 152 relationship stages, 83 candidate Quran connections, 667 source locators and 104 Yasir Qadhi lecture records. All research is preserved; not all claims are approved for publication.</p><button class="primary-btn" id="masterLedgerBtn" type="button">Open searchable research ledger</button>
+        <p>The consolidated research repository was used to identify additional incidents, people, character lenses and source candidates. Its own warning is retained: the material is a draft research index, not publication-cleared scholarship.</p>
+      </div>
+      <div class="source-card">
+        <span>QUR’ANIC REFERENCES</span>
+        <h3 data-i18n="quranNoteTitle">Related passages, not invented quotations</h3>
+        <p>Each connection is labelled as a direct event reference, context, ethical theme or item under review. The site does not present paraphrased summaries as direct translations.</p>
+      </div>
+      <div class="source-card">
+        <span>VISUAL & NARRATIVE CARE</span>
+        <h3 data-i18n="visualNoteTitle">No faces. No depiction. No invented dialogue.</h3>
+        <p>The Prophet Muhammad ﷺ is never visually depicted. Historical moments are described in third-person summary, without reconstructed conversations or physical portrayal.</p>
+      </div>
+      <div class="research-note">
+        <strong data-i18n="researchStatus">Research note</strong>
+        <p data-i18n="researchStatusCopy">This expanded edition uses the consolidated research as a source map. Chronology is qualified where disputed, and Qur’anic connections are labelled by relationship type.</p>
+        <small data-i18n="comparison">Original edition preserved separately</small>
+      </div>
+      <div id="sourceIndex" class="source-index"></div>
+    </div>
+  </dialog>
+
+  <dialog id="journeyCompleteDialog" aria-labelledby="journeyCompleteTitle">
+    <div class="dialog-head">
+      <div><span class="dialog-kicker">32 / 32</span><h2 id="journeyCompleteTitle" data-i18n="journeyComplete">Journey complete</h2><p id="journeyCompleteCopy" data-i18n="journeyCompleteCopy">You have travelled through all 32 memories. Your folio holds the lessons you chose to keep.</p></div>
+      <button class="close-btn" type="button" data-close="journeyCompleteDialog" aria-label="Close">×</button>
+    </div>
+    <div class="dialog-actions">
+      <button class="secondary-btn" id="journeyRestartBtn" type="button" data-i18n="restartJourney">Begin again</button>
+      <button class="primary-btn" id="journeyViewFolioBtn" type="button" data-i18n="viewFolio">View folio</button>
+    </div>
+  </dialog>
+
+  <dialog id="masterLedgerDialog" class="master-ledger-dialog" aria-labelledby="masterLedgerTitle">
+  <div class="dialog-head"><div><h2 id="masterLedgerTitle">Seerah research ledger</h2><p>Source-linked English review material. Candidate and research-only entries are not authenticated claims.</p></div><button class="close-btn" type="button" data-close="masterLedgerDialog" aria-label="Close research ledger">×</button></div>
+  <div class="dialog-body">
+    <div class="master-timeline-filters"><label>View<select id="ledgerMode"><option value="sources">667 source locators</option><option value="lectures">104 Yasir Qadhi lectures</option><option value="people">78 people journeys</option><option value="entries">106 nested learning entries</option><option value="quran">83 Quran candidates</option></select></label>
+    <label>Milestone<select id="ledgerScope"><option value="all">All milestones and shelves</option><option value="shelves">Undated and research shelves (sources)</option></select></label><label>Search<input id="ledgerQuery" type="search" placeholder="ID, person, title, reference or source"></label></div>
+    <p id="ledgerCount" role="status"></p><div id="ledgerResults" class="master-record-list"></div>
+    <div class="master-actions"><button class="secondary-btn" id="ledgerPrev" type="button">Previous page</button><button class="primary-btn" id="ledgerNext" type="button">Next page</button></div>
+  </div>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+  <div id="tearDebris" class="tear-debris" aria-hidden="true"></div>
+
+  <script src="data.js"></script>
+  <script src="master-ui.js"></script>
+  <script src="v4-ui.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
