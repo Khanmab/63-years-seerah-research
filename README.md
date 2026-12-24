@@ -52,3 +52,11 @@ This adds a new research layer without changing either archived build or the V2.
 - [Readable timeline](research/master-timeline-v1/MASTER-TIMELINE.md) · [People journeys](research/master-timeline-v1/PEOPLE-JOURNEYS.md) · [Coverage and review boundaries](research/master-timeline-v1/COVERAGE-AND-REVIEW.md).
 
 The new master is an editorial consolidation, not publication approval. The 14- and 32-memory prototypes and all existing sources remain unchanged.
+
+## Sīrah Press — latest archived build and English V3 master integration
+
+- [StepFun Story Booth + Life Timeline exact archive](prototypes/stepfun-story-booth-timeline/README.md) — untouched uploaded HTML and ZIP.
+- [English V3 master integration](prototypes/v3-english-master/README.md) — 30 master milestones, 32 revised detailed memories, all eight research layers, 106 nested entries, 78 people, 152 stages, 83 Quran candidates, 667 source locators and 104 Yasir Qadhi lecture records, connected across all three experiences.
+- [Downloadable standalone](prototypes/v3-english-master/Seerah-Press-English-V3.html) · [Static site ZIP](prototypes/v3-english-master/Seerah-Press-English-V3-Site.zip) · [Editable site](prototypes/v3-english-master/site/).
+
+English editorial-review preview; no Urdu activation, scholarly approval, source audio verification, or production deployment. Script/state and package validation completed, real browser acceptance testing remains pending.
