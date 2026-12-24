@@ -1,0 +1,17 @@
+PASS old saved folio IDs and selection retained
+PASS all 168 cards render in printer and story dialog
+PASS 30 milestone timeline, all eight layers
+PASS all 78 person profiles and 152 stages render
+PASS ledger exact coverage with search and pages
+PASS chronological guided booth, playback, pause/resume, completion ticket
+PASS all 168 manual dial targets reachable, no autoplay after close
+PASS printing then tearing then storing selected milestone
+PASS all 106 scholar-review entries and inquiry warnings
+PASS nested entry can be dialed, printed and saved with review label
+PASS 30 milestone chronological printer journey
+PASS saved folio and booth ticket reload
+PASS comfort mode and contextual guide persist
+PASS all 62 main narrative cards provide valid branch choices
+PASS branch route, backwards, choice change, reload and direct dial
+PASS Companion Lens renders all 78 profiles and 152 stages; 30-row alignment
+Passed 16 script/state smoke groups (mock DOM and speech; no browser visual/actual voice verification).
