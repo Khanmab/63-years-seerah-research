@@ -38,3 +38,10 @@ Do not import the material wholesale into production. See the source notes for s
 - [V2.1 editorial review and implementation handoff](reviews/v2.1/README.md) (32-memory review, 63 Quranic connections, Yasir Qadhi lecture catalog and supplemental story candidates).
 
 The archived builds are preserved unmodified. The review is an editorial correction plan, not publication clearance; no production deployment or audio verification is implied.
+
+## Yasir Qadhi full-series research extraction
+
+- [104-lecture research register and scope](research/yasir-qadhi-full-series/README.md) — all archived lecture bodies machine-scanned; 250 selected passage locators reviewed; 104 attributed observations, source boundaries and product opportunities. No source audio verification or publication clearance.
+- [Lecture-by-lecture notes](research/yasir-qadhi-full-series/LECTURE-BY-LECTURE.md) · [Structured evidence register](research/yasir-qadhi-full-series/lecture-evidence-register.json) · [Product opportunities](research/yasir-qadhi-full-series/PRODUCT-OPPORTUNITIES.md).
+
+This adds a new research layer without changing either archived build or the V2.1 review.

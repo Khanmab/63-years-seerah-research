@@ -1,0 +1,4499 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-12-23",
+  "source": {
+    "official_series_playlist": "https://www.youtube.com/playlist?list=PLC89682017B43845D",
+    "third_party_transcript_dataset": "https://huggingface.co/datasets/rwmasood/transcirpt-seerah-dr-yasir-qadhi",
+    "rights": "No source transcript text included. Public content consists of original paraphrases, editorial suggestions and locators."
+  },
+  "method": "Full normalized transcript bodies machine-scanned for lecture-specific topics, evidence markers and teaching/qualification signals; selected passages manually assessed. Offsets are zero-based Unicode code points after normalization and outer-whitespace trimming; end exclusive. They require the exact SHA-256-matched local archived body. Not audio timestamps. No claim of exhaustive human reading, independent source authentication or publication approval.",
+  "counts": {
+    "lectures": 104,
+    "transcript_characters": 7035397,
+    "selected_review_locators": 250,
+    "single_anchor_lectures": [
+      39,
+      44,
+      47,
+      51,
+      53,
+      68,
+      76,
+      78,
+      82,
+      91
+    ],
+    "audio_verified_lectures": 0,
+    "hashes_matched": 104,
+    "full_manual_transcript_reads": 0
+  },
+  "records": [
+    {
+      "lecture": 1,
+      "lecture_id": "YQ-SEERAH-001",
+      "title": "Seerah 1 - Specialities of Prophet Muhammad - Dr. Yasir Qadhi",
+      "section": "Orientation and source method",
+      "transcript_sha256": "98bd6bc38b8ab12ab926278ada0b119c2d812184742f444aa48d1d2a0af4bf8a",
+      "transcript_chars": 39612,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Prophetic mission",
+        "mercy",
+        "devotional learning"
+      ],
+      "attributed_observations": "Qadhi connects the sending and teaching of the Prophet ﷺ with mercy; he distinguishes khasais (special distinctions) from shama'il (descriptions and character).",
+      "suggested_product_application": "Opening orientation and mercy lens; a source glossary rather than a ranking of spiritual status.",
+      "editorial_boundary": "Theological details about special distinctions need their own verified Qur'an/hadith references.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-001-P01",
+          "start_char": 2596,
+          "end_char_exclusive": 3056,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-001-P02",
+          "start_char": 22138,
+          "end_char_exclusive": 22598,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 2,
+      "lecture_id": "YQ-SEERAH-002",
+      "title": "Seerah 2 - Specialities of Prophet Muhammad Part 2 - Dr. Yasir Qadhi",
+      "section": "Orientation and source method",
+      "transcript_sha256": "5839e0a26331e6d628a3951991fcdb30b3d8a949561b8873f99b6f3bbbeedf4f",
+      "transcript_chars": 62893,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Gratitude",
+        "humility",
+        "family"
+      ],
+      "attributed_observations": "Qadhi discusses accountability for ordinary blessings and illustrates humility through everyday life; he also discusses family interaction during serious illness.",
+      "suggested_product_application": "Separate gratitude/humility memories and reflective family lessons.",
+      "editorial_boundary": "Avoid physical depiction, unverified dialogue, speculative motives or claims about exact private emotions.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-002-P02",
+          "start_char": 32022,
+          "end_char_exclusive": 32474,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-002-P03",
+          "start_char": 47033,
+          "end_char_exclusive": 47431,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 3,
+      "lecture_id": "YQ-SEERAH-003",
+      "title": "Seerah 3 - Why study the Seerah? & Pre-Islamic Arabia - Dr. Yasir Qadhi",
+      "section": "Orientation and source method",
+      "transcript_sha256": "98b896fb07376440c057c93a8bc749dd3056cb71b7afa6b9685dbe0d3c701d53",
+      "transcript_chars": 65263,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Why study Seerah",
+        "Qur'an context",
+        "source method"
+      ],
+      "attributed_observations": "He presents Seerah study as deepening understanding and love; he describes early biographical compilation and warns that an overview of its sources is necessarily simplified.",
+      "suggested_product_application": "Orientation lesson on why life context matters and how biographical evidence differs from direct revelation.",
+      "editorial_boundary": "Treat the lecture's historiographical overview as an attributed explanation, not a comprehensive account of compilation.",
+      "v2_memory_title_mapping": [
+        1
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        1
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-003-P01",
+          "start_char": 6541,
+          "end_char_exclusive": 6938,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-003-P02",
+          "start_char": 28969,
+          "end_char_exclusive": 29377,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 4,
+      "lecture_id": "YQ-SEERAH-004",
+      "title": "Seerah 4 - Religious status of the world before Islam - Dr. Yasir Qadhi",
+      "section": "Arabia and formation",
+      "transcript_sha256": "ce4276a21ca5db64a0250e38be39a1317ce78ee32d112ac0799e676e2cec2f0b",
+      "transcript_chars": 72459,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Religious context",
+        "pre-Islamic Arabia"
+      ],
+      "attributed_observations": "He discusses the historical setting of Arabian worship and a traditional account of Hubal; the hunafa provide examples of people who turned away from polytheism.",
+      "suggested_product_application": "Explain religious diversity and the pre-revelation setting without flattening all people into one stereotype.",
+      "editorial_boundary": "Avoid exact reconstructed religious history and sweeping claims about other religious traditions; verify reported dates.",
+      "v2_memory_title_mapping": [
+        1
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-004-P01",
+          "start_char": 11117,
+          "end_char_exclusive": 11577,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-004-P02",
+          "start_char": 27626,
+          "end_char_exclusive": 28057,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 5,
+      "lecture_id": "YQ-SEERAH-005",
+      "title": "Seerah 5 - Genealogy & Year of the Elephant - Dr. Yasir Qadhi",
+      "section": "Arabia and formation",
+      "transcript_sha256": "2a794fe6e793523fbc43bf972bdfc6d42dd49008df03f15009c62e4a0f549eec",
+      "transcript_chars": 69014,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Lineage",
+        "family",
+        "Year of Elephant"
+      ],
+      "attributed_observations": "He distinguishes genealogical claims of different strength, mentions Malik's skepticism about very long lineages, and identifies disagreement about Quraysh's genealogical designation; he groups Zamzam, Abdullah and the Elephant episode under Abd al-Muttalib.",
+      "suggested_product_application": "Lineage diagram, family context and an optional Year of Elephant submemory.",
+      "editorial_boundary": "Present genealogy as tradition with source-dependent limits and keep the Qur'anic account distinct from later detail.",
+      "v2_memory_title_mapping": [
+        2
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-005-P01",
+          "start_char": 16863,
+          "end_char_exclusive": 17323,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-005-P02",
+          "start_char": 29073,
+          "end_char_exclusive": 29477,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-005-P04",
+          "start_char": 50601,
+          "end_char_exclusive": 51061,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 6,
+      "lecture_id": "YQ-SEERAH-006",
+      "title": "Seerah 6 - The Birth of Prophet Muhammad & Why Arabia? - Dr. Yasir Qadhi",
+      "section": "Arabia and formation",
+      "transcript_sha256": "f8dd528b52696f5f5e7369c506e923ede440fdf9a31de852909a28e28360bf25",
+      "transcript_chars": 67463,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Birth",
+        "disputed dates"
+      ],
+      "attributed_observations": "He uses reports of contemporaries to discuss the traditional Year of the Elephant association; he contrasts the influential 12 Rabi al-Awwal account with alternative dates and notes absence of full chains for some claims.",
+      "suggested_product_application": "Use approximate birth-period labels and a source drawer explaining competing dates.",
+      "editorial_boundary": "Neither exact birth day nor particular conversion to CE is established by these excerpts.",
+      "v2_memory_title_mapping": [
+        2
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        2
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-006-P02",
+          "start_char": 39122,
+          "end_char_exclusive": 39582,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-006-P03",
+          "start_char": 46179,
+          "end_char_exclusive": 46639,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-006-P04",
+          "start_char": 44044,
+          "end_char_exclusive": 44457,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 7,
+      "lecture_id": "YQ-SEERAH-007",
+      "title": "Seerah 7 - The early childhood of Prophet Muhammad - Dr. Yasir Qadhi",
+      "section": "Arabia and formation",
+      "transcript_sha256": "b3d839c7659d335392d587fb94c0fab648d1047127cbeec5f4afa7d6ba2986e0",
+      "transcript_chars": 71900,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Childhood",
+        "foster care",
+        "orphanhood"
+      ],
+      "attributed_observations": "He recounts foster care with Halimah, notes limited information about the intervening years and Aminah's visit to Yathrib, and draws ethical attention to the care of orphans.",
+      "suggested_product_application": "Create an early care/loss subjourney and family/care lens.",
+      "editorial_boundary": "Separate narrated events from his reflections on looking after orphans; verify hadith attribution separately.",
+      "v2_memory_title_mapping": [
+        2
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        2
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-007-P01",
+          "start_char": 9114,
+          "end_char_exclusive": 9505,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-007-P02",
+          "start_char": 30353,
+          "end_char_exclusive": 30804,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-007-P03",
+          "start_char": 48690,
+          "end_char_exclusive": 49071,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 8,
+      "lecture_id": "YQ-SEERAH-008",
+      "title": "Seerah 8 - The early manhood of Prophet Muhammad - Dr. Yasir Qadhi",
+      "section": "Arabia and formation",
+      "transcript_sha256": "bf667387e174335de4c450cfca6270eef3634daacca4d6c900d1f93dc1c73d8f",
+      "transcript_chars": 69319,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Early work",
+        "justice",
+        "social responsibility"
+      ],
+      "attributed_observations": "He cites shepherding as a reported early occupation; the Hilf al-Fudul is presented as involvement with the surrounding society and collective justice; he expressly qualifies dates of youth events.",
+      "suggested_product_application": "Add shepherding and justice pact as submemories, not one marriage-date event.",
+      "editorial_boundary": "Avoid claiming legal precedents or exact ages without checking primary source.",
+      "v2_memory_title_mapping": [
+        3
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        3
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-008-P01",
+          "start_char": 15627,
+          "end_char_exclusive": 16087,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-008-P03",
+          "start_char": 47644,
+          "end_char_exclusive": 48036,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-008-P04",
+          "start_char": 30715,
+          "end_char_exclusive": 31175,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 9,
+      "lecture_id": "YQ-SEERAH-009",
+      "title": "Seerah 9 - Marriage to Khadija & Re-building Kaa'ba - Dr. Yasir Qadhi",
+      "section": "Arabia and formation",
+      "transcript_sha256": "713f6582294009e501a23eb09ed59583ea239ab9df4725299aba765fc9b7a69d",
+      "transcript_chars": 69197,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Marriage",
+        "fairness",
+        "biography limits"
+      ],
+      "attributed_observations": "He discusses the marriage period and later rebuilding of the Ka'bah, while acknowledging sparse biographical reports from the intervening decade; he cautions that some miracle stories around the trade journey lack strong evidence.",
+      "suggested_product_application": "Develop family, trade, integrity and arbitration as connected but distinct modules.",
+      "editorial_boundary": "Exclude weak miracle stories and invented marriage dialogue from public narration.",
+      "v2_memory_title_mapping": [
+        3,
+        4
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        3,
+        4
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-009-P02",
+          "start_char": 45322,
+          "end_char_exclusive": 45698,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-009-P04",
+          "start_char": 11657,
+          "end_char_exclusive": 12085,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 10,
+      "lecture_id": "YQ-SEERAH-010",
+      "title": "Seerah 10 - Zayd b. Harithah & Beginning of Revelation - Dr. Yasir Qadhi",
+      "section": "Revelation, invitation and hardship",
+      "transcript_sha256": "24c41a8aaff2f611ef042b0f6bc4e984decaa21adf746b15408b57ef908f8740",
+      "transcript_chars": 82746,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Zayd",
+        "revelation",
+        "uncertainty"
+      ],
+      "attributed_observations": "He connects the household relationship with Zayd to the naming principle in 33:5; he interprets the opening revelation as a call to receive and convey the divine text; he notes divergent accounts of the pause duration.",
+      "suggested_product_application": "Place Zayd's story alongside the formation phase and connect the first revelation to 96:1–5.",
+      "editorial_boundary": "Do not conflate Zayd's early story with later legal revelation; distinguish interpretation from verse text, and do not assign exact pause duration.",
+      "v2_memory_title_mapping": [
+        5
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        5
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-010-P01",
+          "start_char": 20275,
+          "end_char_exclusive": 20670,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-010-P03",
+          "start_char": 57628,
+          "end_char_exclusive": 58014,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-010-P04",
+          "start_char": 69761,
+          "end_char_exclusive": 70126,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 11,
+      "lecture_id": "YQ-SEERAH-011",
+      "title": "Seerah 11 - The Second Revelation - Dr. Yasir Qadhi",
+      "section": "Revelation, invitation and hardship",
+      "transcript_sha256": "c42d370577de0b1426d7aba4e1b21c98ae018d4ee377072a6ae51a2e0a4e3ef1",
+      "transcript_chars": 66926,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Return of revelation",
+        "prophetic vocabulary"
+      ],
+      "attributed_observations": "He identifies the opening of Al-Muddaththir with renewed revelation, explores scholarly distinctions between nabi and rasul, and notes differing accounts about manifestation of Jibril.",
+      "suggested_product_application": "Build a revelation-stage explainer and glossary with source qualifications.",
+      "editorial_boundary": "Do not turn a suggested pause length or disputed theological definition into a settled fact.",
+      "v2_memory_title_mapping": [
+        5,
+        6
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        6
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-011-P01",
+          "start_char": 6419,
+          "end_char_exclusive": 6844,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-011-P02",
+          "start_char": 23424,
+          "end_char_exclusive": 23812,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-011-P04",
+          "start_char": 19343,
+          "end_char_exclusive": 19721,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 12,
+      "lecture_id": "YQ-SEERAH-012",
+      "title": "Seerah 12 - Declaration of Prophethood - Dr. Yasir Qadhi",
+      "section": "Revelation, invitation and hardship",
+      "transcript_sha256": "86c7833fb2c78e1e47f3d4882e934bf72556406e9a88fe5c6738540108ff0ccd",
+      "transcript_chars": 73044,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Private teaching",
+        "public call",
+        "integrity"
+      ],
+      "attributed_observations": "He describes the early period of private instruction, the significance of a public announcement at Safa, and distinguishes private teaching from deceptive secrecy.",
+      "suggested_product_application": "Present transition from early believers to public message with a truthfulness lens.",
+      "editorial_boundary": "Qualify the traditional length and avoid extrapolating modern political judgments from biography.",
+      "v2_memory_title_mapping": [
+        7,
+        8
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        7,
+        8
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-012-P01",
+          "start_char": 2540,
+          "end_char_exclusive": 3000,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-012-P02",
+          "start_char": 24413,
+          "end_char_exclusive": 24795,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-012-P03",
+          "start_char": 68558,
+          "end_char_exclusive": 68955,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 13,
+      "lecture_id": "YQ-SEERAH-013",
+      "title": "Seerah 13 - Opposition from the Quraysh - Dr. Yasir Qadhi",
+      "section": "Revelation, invitation and hardship",
+      "transcript_sha256": "eb263da7fc0ccc86c8c672ad13a29e205a7bc056b3e654d64103ebe4d80b9ecc",
+      "transcript_chars": 71037,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Opposition",
+        "courage",
+        "principled dialogue"
+      ],
+      "attributed_observations": "He narrates Ibn Mas'ud's willingness to recite despite vulnerability; he discusses attempted compromises with the Prophet and a traditional association with Al-Kafirun; family connections explain differing protection.",
+      "suggested_product_application": "Use an early-believer courage card and distinguish social pressure from theological compromise.",
+      "editorial_boundary": "Avoid treating a surah's contextual link as an established occasion without checking reports.",
+      "v2_memory_title_mapping": [
+        7,
+        8,
+        9
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-013-P01",
+          "start_char": 2278,
+          "end_char_exclusive": 2674,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-013-P02",
+          "start_char": 44021,
+          "end_char_exclusive": 44481,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-013-P03",
+          "start_char": 66018,
+          "end_char_exclusive": 66426,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 14,
+      "lecture_id": "YQ-SEERAH-014",
+      "title": "Seerah 14 - Torture and persecution of the weak - Dr. Yasir Qadhi",
+      "section": "Revelation, invitation and hardship",
+      "transcript_sha256": "5a09e024dfa78181d852c2b08b0a375d0c9e7a02ae028a611180373e2f1b10e3",
+      "transcript_chars": 64690,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Persecution",
+        "vulnerable believers",
+        "dignity"
+      ],
+      "attributed_observations": "He identifies several early believers who lacked strong protection, and draws attention to Ammar and his mother Sumayyah in reported traditions.",
+      "suggested_product_application": "People of the mission, dignity and compassion under persecution.",
+      "editorial_boundary": "Use sensitive, non-graphic wording; do not infer authenticity of every report from a transcript.",
+      "v2_memory_title_mapping": [
+        9
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        9
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-014-P01",
+          "start_char": 14552,
+          "end_char_exclusive": 14944,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-014-P03",
+          "start_char": 44862,
+          "end_char_exclusive": 45322,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 15,
+      "lecture_id": "YQ-SEERAH-015",
+      "title": "Seerah 15 - Torture to the Prophet & Abyssinia - Dr. Yasir Qadhi",
+      "section": "Revelation, invitation and hardship",
+      "transcript_sha256": "fb31b77f044dee19df5483cd6b0b3f8b3f839ad5c94da1b28f2d7a938ec599a5",
+      "transcript_chars": 66494,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Hardship",
+        "refuge",
+        "religious freedom"
+      ],
+      "attributed_observations": "Qadhi frames persecution as a challenge even to beloved believers, describes the first Abyssinian migration, and emphasizes a just ruler and the freedom to worship as reasons for choosing refuge.",
+      "suggested_product_application": "Cross-theme link from perseverance to refuge and practical judgment.",
+      "editorial_boundary": "Attribute the narrative and avoid converting historical accounts into unqualified modern legal conclusions.",
+      "v2_memory_title_mapping": [
+        9,
+        10
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        10
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-015-P01",
+          "start_char": 19049,
+          "end_char_exclusive": 19425,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-015-P02",
+          "start_char": 36509,
+          "end_char_exclusive": 36969,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-015-P03",
+          "start_char": 57985,
+          "end_char_exclusive": 58445,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 16,
+      "lecture_id": "YQ-SEERAH-016",
+      "title": "Seerah 16 - The Incident of the Satanic Verses - Dr. Yasir Qadhi",
+      "section": "Revelation, invitation and hardship",
+      "transcript_sha256": "eb95d85cadeaf278ffefe8e2507acbd72815c16345940ddc0775292f86cddf07",
+      "transcript_chars": 57338,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Source criticism",
+        "contested accounts"
+      ],
+      "attributed_observations": "He discusses the disputed account often called the Satanic Verses, explains why multiple individually weak chains sometimes strengthen a report, and expresses concern about the lack of an unbroken authentic chain here.",
+      "suggested_product_application": "Advanced research-literacy exhibit, not a routine child-facing story.",
+      "editorial_boundary": "Exclude the disputed narrative itself from public storytelling until a qualified specialist reviews it; do not present the lecturer's view as consensus.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-016-P01",
+          "start_char": 2966,
+          "end_char_exclusive": 3395,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-016-P02",
+          "start_char": 29916,
+          "end_char_exclusive": 30312,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-016-P03",
+          "start_char": 47465,
+          "end_char_exclusive": 47879,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 17,
+      "lecture_id": "YQ-SEERAH-017",
+      "title": "Seerah 17 - The second migration to Abyssinia - Dr. Yasir Qadhi",
+      "section": "Revelation, invitation and hardship",
+      "transcript_sha256": "0b05b001f2dedf459f14bd8a9117ae0b61ddd20970a6ebde3eaa7f90b8edcd59",
+      "transcript_chars": 78162,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Second migration",
+        "Ja'far",
+        "refuge"
+      ],
+      "attributed_observations": "He distinguishes subsequent migration after some returned, interprets the account of Ja'far's audience through eloquence and just treatment, and separates asylum from later local political matters.",
+      "suggested_product_application": "Create second-migration and diplomatic-audience submemories with a Maryam historical-use connection.",
+      "editorial_boundary": "Qualify motives, exact numbers and ruler's conversion chronology; do not reconstruct speeches.",
+      "v2_memory_title_mapping": [
+        10
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        10
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-017-P01",
+          "start_char": 25818,
+          "end_char_exclusive": 26229,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-017-P02",
+          "start_char": 49134,
+          "end_char_exclusive": 49594,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-017-P03",
+          "start_char": 67616,
+          "end_char_exclusive": 68001,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 18,
+      "lecture_id": "YQ-SEERAH-018",
+      "title": "Seerah 18 - Conversion of Omar & Hamza and Boycott - Dr. Yasir Qadhi",
+      "section": "Revelation, invitation and hardship",
+      "transcript_sha256": "49999e51483188f2f624ed4abd2cbe1000969c4882dfa1ed5849dbf5d2fdbfce",
+      "transcript_chars": 66662,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Conversions",
+        "community morale",
+        "hope"
+      ],
+      "attributed_observations": "He treats Hamzah and Umar as separate conversions with a community impact; he recounts traditional reports about increased public confidence and then discusses ethical discernment in outreach.",
+      "suggested_product_application": "Two people-centered submemories and a hope lens; boycott is separately represented in the current prototype.",
+      "editorial_boundary": "Exact interval and details in conversion reports need authentication; frame outreach advice as lecturer's reflection.",
+      "v2_memory_title_mapping": [
+        11,
+        12
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        11,
+        12
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-018-P01",
+          "start_char": 11967,
+          "end_char_exclusive": 12427,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-018-P02",
+          "start_char": 34950,
+          "end_char_exclusive": 35410,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-018-P03",
+          "start_char": 62962,
+          "end_char_exclusive": 63382,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 19,
+      "lecture_id": "YQ-SEERAH-019",
+      "title": "Seerah 19 - Death of Khadija & Abu Talib - Dr. Yasir Qadhi",
+      "section": "Loss, hope and the path to Madinah",
+      "transcript_sha256": "07d8327c6fd42c50ec5e4d3d031eb9cc8c1178d7a0c5711d8632a225650a5125",
+      "transcript_chars": 52252,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Grief",
+        "kinship",
+        "belief"
+      ],
+      "attributed_observations": "Qadhi distinguishes Khadijah’s support within the household from Abu Talib’s external protection, and sets out his Sunni reading of Abu Talib’s death alongside the existence of other interpretations.",
+      "suggested_product_application": "Year of Grief: separate Khadijah’s companionship and Abu Talib’s familial support; keep theological discussion in an advanced drawer.",
+      "editorial_boundary": "Do not present disputed theological conclusions as universal or infer anyone’s inner faith; verify individual reports.",
+      "v2_memory_title_mapping": [
+        13
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        13
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-019-P01",
+          "start_char": 15437,
+          "end_char_exclusive": 15767,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-019-P03",
+          "start_char": 38971,
+          "end_char_exclusive": 39301,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-019-P04",
+          "start_char": 36340,
+          "end_char_exclusive": 36670,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-019-P05",
+          "start_char": 40355,
+          "end_char_exclusive": 40648,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 20,
+      "lecture_id": "YQ-SEERAH-020",
+      "title": "Seerah 20 - Incident of Ta'if - Dr. Yasir Qadhi",
+      "section": "Loss, hope and the path to Madinah",
+      "transcript_sha256": "c126854c54d5f40ee38eb01e7c3223bad369812a068d458d5487f6f28d3a4a73",
+      "transcript_chars": 71738,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Rejection",
+        "refuge",
+        "hope"
+      ],
+      "attributed_observations": "Qadhi relates a moment of shelter following the rejection at Ta'if and juxtaposes human rejection with the Qur'anic account of jinn listening.",
+      "suggested_product_application": "A hope and perseverance receipt paired with a Qur'anic-context card.",
+      "editorial_boundary": "Verify the report of the garden and the precise connection to the cited surah separately.",
+      "v2_memory_title_mapping": [
+        14
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        14
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-020-P01",
+          "start_char": 19303,
+          "end_char_exclusive": 19633,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-020-P02",
+          "start_char": 47665,
+          "end_char_exclusive": 47995,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 21,
+      "lecture_id": "YQ-SEERAH-021",
+      "title": "Seerah 21 - Night Journey & Ascension to Heavens 1 - Dr. Yasir Qadhi",
+      "section": "Loss, hope and the path to Madinah",
+      "transcript_sha256": "4a190f255d56aa2f6d8659fb90a614a53abfa5f64e9d29213d71687004a5e690",
+      "transcript_chars": 77389,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Night Journey",
+        "revelation",
+        "source variants"
+      ],
+      "attributed_observations": "Qadhi presents Isra and Mi'raj as a major personal miracle and distinguishes its two components; he warns that narrations differ in their details.",
+      "suggested_product_application": "Two-part sacred journey diagram with evidence layers.",
+      "editorial_boundary": "No depiction of Prophet ﷺ, angels or unseen realms; chronology and variants need independent verification.",
+      "v2_memory_title_mapping": [
+        15
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        15
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-021-P01",
+          "start_char": 1606,
+          "end_char_exclusive": 1936,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-021-P02",
+          "start_char": 43185,
+          "end_char_exclusive": 43515,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-021-P04",
+          "start_char": 15985,
+          "end_char_exclusive": 16315,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 22,
+      "lecture_id": "YQ-SEERAH-022",
+      "title": "Seerah 22 - Night Journey & Ascension to Heavens 2 - Dr. Yasir Qadhi",
+      "section": "Loss, hope and the path to Madinah",
+      "transcript_sha256": "c04025057539e75a4aea4bc3b2df0dcaa17ddc7b1dd27154f07812fdb0dc419f",
+      "transcript_chars": 72002,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Prayer",
+        "revelation",
+        "chronology"
+      ],
+      "attributed_observations": "Qadhi discusses narrations about revelation associated with Mi'raj and notes uncertainty about when relevant material was given; he addresses differing readings of the return narrative.",
+      "suggested_product_application": "Prayer and revelation learning thread, followed by a source-variants note.",
+      "editorial_boundary": "Do not assign exact dates or settle disputes about physical experience without source review.",
+      "v2_memory_title_mapping": [
+        15
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-022-P02",
+          "start_char": 27624,
+          "end_char_exclusive": 27954,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-022-P04",
+          "start_char": 56562,
+          "end_char_exclusive": 56892,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 23,
+      "lecture_id": "YQ-SEERAH-023",
+      "title": "Seerah 23 - Night Journey & Ascension to Heavens 3 - Dr. Yasir Qadhi",
+      "section": "Loss, hope and the path to Madinah",
+      "transcript_sha256": "223c6fe1411b9221d796142bcb5956c8436e55fcfc34db9263692d1e93a297c5",
+      "transcript_chars": 67373,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Belief",
+        "miracles",
+        "interpretive disagreement"
+      ],
+      "attributed_observations": "Qadhi concludes with theological benefits and notes differences among companions in interpreting whether the Prophet ﷺ saw his Lord.",
+      "suggested_product_application": "Separate spiritual significance from the debate inside an advanced source drawer.",
+      "editorial_boundary": "Attribute theological positions, no literal imagery of unseen realities.",
+      "v2_memory_title_mapping": [
+        15
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        15
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-023-P02",
+          "start_char": 42066,
+          "end_char_exclusive": 42396,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-023-P04",
+          "start_char": 30364,
+          "end_char_exclusive": 30694,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 24,
+      "lecture_id": "YQ-SEERAH-024",
+      "title": "Seerah 24 - Planting the seeds for Yathrib - Dr. Yasir Qadhi",
+      "section": "Loss, hope and the path to Madinah",
+      "transcript_sha256": "e5ace9edc30c56e202a6597170f2ca35a465b8ef8533f66f9d086fcb3261329b",
+      "transcript_chars": 63372,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Invitation",
+        "Yathrib",
+        "unexpected opportunity"
+      ],
+      "attributed_observations": "Qadhi contrasts the modest initial contact with Yathrib with its later importance and discusses its social setting; he associates justice and excellence with an invitation address.",
+      "suggested_product_application": "Show a small contact developing into a community rather than a triumphalist account.",
+      "editorial_boundary": "Verify the precise report and Qur'anic association before publication.",
+      "v2_memory_title_mapping": [
+        16
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-024-P01",
+          "start_char": 17954,
+          "end_char_exclusive": 18284,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-024-P02",
+          "start_char": 31529,
+          "end_char_exclusive": 31859,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-024-P03",
+          "start_char": 48370,
+          "end_char_exclusive": 48700,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 25,
+      "lecture_id": "YQ-SEERAH-025",
+      "title": "Seerah 25 - The Covenant of Women & War protection - Dr. Yasir Qadhi",
+      "section": "Loss, hope and the path to Madinah",
+      "transcript_sha256": "55df517b1f35327a60c7f075ec19fcf20f13fca173e414c860554c4637fc487f",
+      "transcript_chars": 53482,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Covenant",
+        "community",
+        "commitment"
+      ],
+      "attributed_observations": "Qadhi distinguishes initial ethical allegiance from a subsequent commitment involving communal protection and responsibilities.",
+      "suggested_product_application": "Two separate Aqabah covenant memories; compare types of commitment.",
+      "editorial_boundary": "Numbers and exact wording require primary-source verification.",
+      "v2_memory_title_mapping": [
+        16
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        16
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-025-P01",
+          "start_char": 4590,
+          "end_char_exclusive": 4920,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-025-P02",
+          "start_char": 26874,
+          "end_char_exclusive": 27204,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-025-P03",
+          "start_char": 47780,
+          "end_char_exclusive": 48110,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 26,
+      "lecture_id": "YQ-SEERAH-026",
+      "title": "Seerah 26 - The Early Emigration to Madinah - Dr. Yasir Qadhi",
+      "section": "Migration, worship and community foundations",
+      "transcript_sha256": "1400d56d093bb189e7093e1e6d94219c7b6b4312bf7049d4e56b6d341ffa5bc1",
+      "transcript_chars": 79351,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Migration",
+        "solidarity",
+        "family"
+      ],
+      "attributed_observations": "Qadhi discusses the importance of the Ansar and identifies Abu Salama and Umm Salama as participants in both migrations; he notes uncertainty about the announcement date.",
+      "suggested_product_application": "A migration-family thread with refuge and welcome.",
+      "editorial_boundary": "Avoid implying every emigrant followed the same chronology.",
+      "v2_memory_title_mapping": [
+        17
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-026-P01",
+          "start_char": 14348,
+          "end_char_exclusive": 14678,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-026-P02",
+          "start_char": 45864,
+          "end_char_exclusive": 46194,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-026-P04",
+          "start_char": 41776,
+          "end_char_exclusive": 42106,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 27,
+      "lecture_id": "YQ-SEERAH-027",
+      "title": "Seerah 27 - The Hijrah - Emigration to Madinah - Dr. Yasir Qadhi",
+      "section": "Migration, worship and community foundations",
+      "transcript_sha256": "64e11d1f05551c8bde3f7cb9ea8f2c4da5c81c967586714ebc3bae97160bdbd6",
+      "transcript_chars": 63757,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Hijrah",
+        "testimony",
+        "source criticism"
+      ],
+      "attributed_observations": "Qadhi uses Aishah's childhood recollections and Abu Bakr's narrated experience to explain migration; he distinguishes a familiar report lacking a chain from other transmitted accounts.",
+      "suggested_product_application": "Family recollection and evidence hierarchy inside Hijrah.",
+      "editorial_boundary": "Avoid dramatized dialogue and presenting popular details as established.",
+      "v2_memory_title_mapping": [
+        17
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        17
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-027-P01",
+          "start_char": 3384,
+          "end_char_exclusive": 3714,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-027-P02",
+          "start_char": 39739,
+          "end_char_exclusive": 40069,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-027-P04",
+          "start_char": 26991,
+          "end_char_exclusive": 27321,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 28,
+      "lecture_id": "YQ-SEERAH-028",
+      "title": "Seerah 28 - Lessons from Hijrah Blessings of Madinah - Dr. Yasir Qadhi",
+      "section": "Migration, worship and community foundations",
+      "transcript_sha256": "85e9aa2263bf535e515ffaaca10193d64d70e392a4c516a93f390e082c7edce9",
+      "transcript_chars": 68999,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Hijrah lessons",
+        "Madinah",
+        "blessings"
+      ],
+      "attributed_observations": "Qadhi moves from Hijrah lessons into transmitted accounts of Madinah's virtues and explains that scholars interpret the blessing traditions.",
+      "suggested_product_application": "Add a reflection on reliance and a place-based Madinah source card.",
+      "editorial_boundary": "Do not make numerical religious reward or material-benefit claims without verifying texts.",
+      "v2_memory_title_mapping": [
+        17
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-028-P01",
+          "start_char": 8140,
+          "end_char_exclusive": 8470,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-028-P02",
+          "start_char": 28758,
+          "end_char_exclusive": 29088,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-028-P04",
+          "start_char": 26259,
+          "end_char_exclusive": 26589,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 29,
+      "lecture_id": "YQ-SEERAH-029",
+      "title": "Seerah 29 - Introduction to the Madani Phase - Dr. Yasir Qadhi",
+      "section": "Migration, worship and community foundations",
+      "transcript_sha256": "6d9a9306b831a8a81008dbb8361d38b59893642d3e0c567a066cf7263a9d400f",
+      "transcript_chars": 43935,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Madinah",
+        "plural community",
+        "historiography"
+      ],
+      "attributed_observations": "Qadhi warns that interpretations of sources differ and introduces Madinah's demographics, including competing hypotheses concerning Jewish communities.",
+      "suggested_product_application": "Plural social context panel and a methodology side note.",
+      "editorial_boundary": "Speculative community origins and polemical interpretations require careful independent review; avoid stereotyping.",
+      "v2_memory_title_mapping": [
+        18
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-029-P01",
+          "start_char": 5056,
+          "end_char_exclusive": 5386,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-029-P03",
+          "start_char": 36926,
+          "end_char_exclusive": 37256,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-029-P04",
+          "start_char": 19405,
+          "end_char_exclusive": 19735,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 30,
+      "lecture_id": "YQ-SEERAH-030",
+      "title": "Seerah 30 - The Beginning of the Madani Era - Dr. Yasir Qadhi",
+      "section": "Migration, worship and community foundations",
+      "transcript_sha256": "dcbf914332f9438791f835ceee3faf9b2b49504d095e32d7145d85dca4cce13b",
+      "transcript_chars": 72488,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Madinah",
+        "institutions",
+        "worship"
+      ],
+      "attributed_observations": "Qadhi distinguishes the early duty of migration from its later status; he describes Madinah as a collection of settlements and discusses early mosque furniture.",
+      "suggested_product_application": "Community formation map and simple architecture timeline.",
+      "editorial_boundary": "Do not assert exact settlement boundaries, dates or object reconstructions.",
+      "v2_memory_title_mapping": [
+        18
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-030-P01",
+          "start_char": 18473,
+          "end_char_exclusive": 18803,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-030-P02",
+          "start_char": 29992,
+          "end_char_exclusive": 30322,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-030-P03",
+          "start_char": 59101,
+          "end_char_exclusive": 59431,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 31,
+      "lecture_id": "YQ-SEERAH-031",
+      "title": "Seerah 31 - Building of the first Mosques in Islam - Dr. Yasir Qadhi",
+      "section": "Migration, worship and community foundations",
+      "transcript_sha256": "37a88cadee0cd013662f25b13f13da06a85c939505e9e493cfa16c10ea43ec55",
+      "transcript_chars": 59943,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Mosque",
+        "hospitality",
+        "source distinctions"
+      ],
+      "attributed_observations": "Qadhi distinguishes the founding of Quba from the completion of the later mosque and discusses access to the mosque for worship and shelter.",
+      "suggested_product_application": "Two mosque memories and a community-care lens.",
+      "editorial_boundary": "Verify competing identifications of Qur'an 9:108–110; do not conflate the two mosques.",
+      "v2_memory_title_mapping": [
+        18
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        18
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-031-P01",
+          "start_char": 7894,
+          "end_char_exclusive": 8224,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-031-P02",
+          "start_char": 31280,
+          "end_char_exclusive": 31610,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-031-P03",
+          "start_char": 55775,
+          "end_char_exclusive": 56105,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 32,
+      "lecture_id": "YQ-SEERAH-032",
+      "title": "Seerah 32 - The People of As-Suffa - Dr. Yasir Qadhi",
+      "section": "Migration, worship and community foundations",
+      "transcript_sha256": "9c10e2b31bf165f62e0e0e40f23b7e440abc70c1bbd52da52e77ce8b6c4e5117",
+      "transcript_chars": 65977,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Brotherhood",
+        "hospitality",
+        "learning"
+      ],
+      "attributed_observations": "Qadhi situates the Suffa topic in emigrant needs and describes mu'akha as creating bonds between Muhajirun and Ansar, alongside existing generosity.",
+      "suggested_product_application": "Separate mutual aid and learning-community threads.",
+      "editorial_boundary": "Need additional focused passages to substantiate specific Suffa details and Qur'an references.",
+      "v2_memory_title_mapping": [
+        18
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        18
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-032-P01",
+          "start_char": 19959,
+          "end_char_exclusive": 20289,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-032-P02",
+          "start_char": 26630,
+          "end_char_exclusive": 26960,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-032-P03",
+          "start_char": 52346,
+          "end_char_exclusive": 52676,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 33,
+      "lecture_id": "YQ-SEERAH-033",
+      "title": "Seerah 33 - The Treaty & Constitution of Madinah - Dr. Yasir Qadhi",
+      "section": "Migration, worship and community foundations",
+      "transcript_sha256": "96e37e716ce91f3bd1f779c3f05261f1af68b4f59b0dc0ebcf78e1ad90723c81",
+      "transcript_chars": 78378,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Covenant",
+        "justice",
+        "plural community"
+      ],
+      "attributed_observations": "Qadhi discusses authenticity arguments for the Madinah treaty, including its archaic language; he interprets the document as addressing communal governance and wrongs across communities.",
+      "suggested_product_application": "Explore charter principles through an attributed evidence panel.",
+      "editorial_boundary": "Avoid treating a reconstructed text as a verified modern constitution; clause and provenance checks needed.",
+      "v2_memory_title_mapping": [
+        19
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        19
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-033-P01",
+          "start_char": 2065,
+          "end_char_exclusive": 2395,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-033-P02",
+          "start_char": 42583,
+          "end_char_exclusive": 42913,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-033-P03",
+          "start_char": 66839,
+          "end_char_exclusive": 67169,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 34,
+      "lecture_id": "YQ-SEERAH-034",
+      "title": "Seerah 34 - Change of the Qiblah & Abrogation in Qur'an - Dr. Yasir Qadhi",
+      "section": "Migration, worship and community foundations",
+      "transcript_sha256": "bcd71ae18990daa34cc7b9ed4e6c9e58742b108031517a859ed6b6f945099294",
+      "transcript_chars": 70423,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Worship",
+        "Qiblah",
+        "jurisprudence"
+      ],
+      "attributed_observations": "Qadhi connects the changed direction of prayer to early Madinan revelation and discusses naskh; he explicitly notes differences among legal schools.",
+      "suggested_product_application": "A direction-of-prayer visual and advanced optional legal discussion.",
+      "editorial_boundary": "Verify verses and distinguish historical change from disputed categories of abrogation.",
+      "v2_memory_title_mapping": [
+        20
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        20
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-034-P01",
+          "start_char": 12327,
+          "end_char_exclusive": 12657,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-034-P02",
+          "start_char": 24359,
+          "end_char_exclusive": 24689,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-034-P03",
+          "start_char": 66929,
+          "end_char_exclusive": 67259,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-034-P04",
+          "start_char": 30982,
+          "end_char_exclusive": 31312,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 35,
+      "lecture_id": "YQ-SEERAH-035",
+      "title": "Seerah 35 - The Preparation for Badr - Dr. Yasir Qadhi",
+      "section": "Early Madinan trials and Makkan recap",
+      "transcript_sha256": "e7ad0e7cab3f20203bc62f297bae889b831294535e0fdf774db61f73e2d2a5be",
+      "transcript_chars": 73493,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Fasting",
+        "gradual legislation",
+        "resilience"
+      ],
+      "attributed_observations": "Qadhi places the obligation of Ramadan in the early Madinan period and draws a lesson from outcomes not always following expectations.",
+      "suggested_product_application": "Add a worship-development thread and reflective lesson on effort.",
+      "editorial_boundary": "Historical sequence and legal nuances require primary evidence.",
+      "v2_memory_title_mapping": [
+        21
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-035-P01",
+          "start_char": 8802,
+          "end_char_exclusive": 9132,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-035-P02",
+          "start_char": 39886,
+          "end_char_exclusive": 40216,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 36,
+      "lecture_id": "YQ-SEERAH-036",
+      "title": "Seerah 36 - The Battle of Badr 1 - Dr. Yasir Qadhi",
+      "section": "Early Madinan trials and Makkan recap",
+      "transcript_sha256": "a59b03b20b8d3bbe0797f75301bdfd358902b15c315a7aa5d054927bd35c38aa",
+      "transcript_chars": 81229,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Commitment",
+        "Qur'anic context",
+        "Badr"
+      ],
+      "attributed_observations": "Qadhi connects the changed qiblah with later events in Makkah and introduces a precursor involving commitments that he sees as ethically important.",
+      "suggested_product_application": "Non-tactical setting for Badr and a covenant/commitment inquiry.",
+      "editorial_boundary": "Review the relevant full passage before making a specific moral claim.",
+      "v2_memory_title_mapping": [
+        21
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        21
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-036-P01",
+          "start_char": 13861,
+          "end_char_exclusive": 14191,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-036-P02",
+          "start_char": 37826,
+          "end_char_exclusive": 38156,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 37,
+      "lecture_id": "YQ-SEERAH-037",
+      "title": "Seerah 37 - The Battle of Badr 2 - Dr. Yasir Qadhi",
+      "section": "Early Madinan trials and Makkan recap",
+      "transcript_sha256": "e00553f0a7129f7f0b1e1cddda363f3c52634d167a48ac6e1fc8570f73bd3d31",
+      "transcript_chars": 86182,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Qur'an",
+        "Badr",
+        "source linkage"
+      ],
+      "attributed_observations": "Qadhi treats al-Anfal as a major interpretive lens for Badr and proposes studying the surah alongside the narrative.",
+      "suggested_product_application": "Surah context exhibit with verse-specific source checks.",
+      "editorial_boundary": "Do not assume every ayah is a direct event reference.",
+      "v2_memory_title_mapping": [
+        21
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-037-P01",
+          "start_char": 26194,
+          "end_char_exclusive": 26524,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-037-P03",
+          "start_char": 81652,
+          "end_char_exclusive": 81982,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 38,
+      "lecture_id": "YQ-SEERAH-038",
+      "title": "Seerah 38 - The Battle of Badr 3 - Dr. Yasir Qadhi",
+      "section": "Early Madinan trials and Makkan recap",
+      "transcript_sha256": "14eaf7a3ad85125a0f247944f0e1a94aaf8140d31fcfd5cc88a317f0b688f4fc",
+      "transcript_chars": 92358,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Prayer",
+        "early Madinan revelation"
+      ],
+      "attributed_observations": "Qadhi discusses the broad period of al-Baqarah's revelation and draws on a prayer narration attributed to Ali.",
+      "suggested_product_application": "Pair faith and devotion with early Madinan Qur'anic context.",
+      "editorial_boundary": "Revelation dating and hadith wording need verification; avoid exact battle timings.",
+      "v2_memory_title_mapping": [
+        21
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-038-P03",
+          "start_char": 84558,
+          "end_char_exclusive": 84888,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-038-P04",
+          "start_char": 25230,
+          "end_char_exclusive": 25560,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 39,
+      "lecture_id": "YQ-SEERAH-039",
+      "title": "Seerah 39 - The Battle of Badr 4 - Dr. Yasir Qadhi",
+      "section": "Early Madinan trials and Makkan recap",
+      "transcript_sha256": "45a2671fb1cd740d5965a177f69f556918b1aae8d1d9c0a3737171ed36ea969f",
+      "transcript_chars": 80438,
+      "review_status": "limited anchor; further passage review required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Reliance",
+        "effort"
+      ],
+      "attributed_observations": "Qadhi explicitly rejects fatalistic passivity and draws the lesson that reliance involves acting through available means.",
+      "suggested_product_application": "Reflection receipt on tawakkul and purposeful effort.",
+      "editorial_boundary": "One focused thematic passage; additional primary context needed before attaching other claims.",
+      "v2_memory_title_mapping": [
+        21
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-039-P01",
+          "start_char": 25770,
+          "end_char_exclusive": 26100,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 40,
+      "lecture_id": "YQ-SEERAH-040",
+      "title": "Seerah 40 - The Battle of Badr 5 - Dr. Yasir Qadhi",
+      "section": "Early Madinan trials and Makkan recap",
+      "transcript_sha256": "046d5ebe0933806d839bedd27d0d89b54ed123c8f326f0725a1a28e29b002f97",
+      "transcript_chars": 80676,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Source reconciliation",
+        "al-Anfal"
+      ],
+      "attributed_observations": "Qadhi juxtaposes Qur'anic and hadith evidence in a debated theological issue and emphasizes connecting al-Anfal with the Seerah.",
+      "suggested_product_application": "Source-literacy example in an advanced drawer.",
+      "editorial_boundary": "Do not settle the theological issue or claim all verses have an identical historical function.",
+      "v2_memory_title_mapping": [
+        21
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-040-P01",
+          "start_char": 22204,
+          "end_char_exclusive": 22534,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-040-P02",
+          "start_char": 46134,
+          "end_char_exclusive": 46464,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 41,
+      "lecture_id": "YQ-SEERAH-041",
+      "title": "Seerah 41 - The Battle of Badr 6 - Dr. Yasir Qadhi",
+      "section": "Early Madinan trials and Makkan recap",
+      "transcript_sha256": "72c89ea9d88981c0b3ba6ef77c92f536c368c35baa638ade4277ae8c4375b531",
+      "transcript_chars": 75558,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Mercy",
+        "reconciliation",
+        "Qur'an"
+      ],
+      "attributed_observations": "Qadhi relates Abbas's reported association with 8:70 and draws a broad lesson about the value of mercy and later reconciliation.",
+      "suggested_product_application": "Mercy lens and optional verse-context card.",
+      "editorial_boundary": "Verify exact attribution and avoid generalizing an individual report.",
+      "v2_memory_title_mapping": [
+        21
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-041-P02",
+          "start_char": 36107,
+          "end_char_exclusive": 36437,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-041-P03",
+          "start_char": 50827,
+          "end_char_exclusive": 51157,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 42,
+      "lecture_id": "YQ-SEERAH-042",
+      "title": "Seerah 42 - The Battle of Badr 7 - Dr. Yasir Qadhi",
+      "section": "Early Madinan trials and Makkan recap",
+      "transcript_sha256": "b681d6c8a7d26571488e2ff5738274333b0f5c2edeee914a22289fb648013b0d",
+      "transcript_chars": 82197,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Forgiveness",
+        "textual context",
+        "method"
+      ],
+      "attributed_observations": "Qadhi links an al-Anfal passage to the circumstances of Badr and identifies one of his proposed contextual readings as his own inference rather than a transmitted report.",
+      "suggested_product_application": "Teach the distinction between source report and modern scholarly inference.",
+      "editorial_boundary": "Do not elevate proposed asbab al-nuzul or theological status claims to verified facts.",
+      "v2_memory_title_mapping": [
+        21
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        21
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-042-P01",
+          "start_char": 24542,
+          "end_char_exclusive": 24872,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-042-P02",
+          "start_char": 34587,
+          "end_char_exclusive": 34917,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-042-P03",
+          "start_char": 56393,
+          "end_char_exclusive": 56723,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 43,
+      "lecture_id": "YQ-SEERAH-043",
+      "title": "Seerah 43 - Events between Badr & Uhud - Dr. Yasir Qadhi",
+      "section": "Early Madinan trials and Makkan recap",
+      "transcript_sha256": "e93abbab5f87eb5537b781ec64ef58867f506d6ded15b3103d438620f62b0c4c",
+      "transcript_chars": 72546,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Patience",
+        "treaty ethics",
+        "harm reduction"
+      ],
+      "attributed_observations": "Qadhi argues that changes of conviction can take a long time; he emphasizes honoring agreements and minimizing harm.",
+      "suggested_product_application": "Patience and integrity threads bridging community challenges.",
+      "editorial_boundary": "Verify particular treaty narratives and refrain from modern legal generalizations.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-043-P01",
+          "start_char": 16674,
+          "end_char_exclusive": 17004,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-043-P02",
+          "start_char": 38529,
+          "end_char_exclusive": 38859,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-043-P03",
+          "start_char": 57139,
+          "end_char_exclusive": 57469,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 44,
+      "lecture_id": "YQ-SEERAH-044",
+      "title": "Seerah 44 - Assassination of Ka'b ibn al-Ashraf - Dr. Yasir Qadhi",
+      "section": "Early Madinan trials and Makkan recap",
+      "transcript_sha256": "53b7d6cca4358ec32f5c0978525bb41b89462e5f3ec91f5f83a34ddabded85c9",
+      "transcript_chars": 57536,
+      "review_status": "limited anchor; further passage review required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Historical uncertainty",
+        "source criticism"
+      ],
+      "attributed_observations": "Qadhi explicitly acknowledges uncertainty in reconstructing aspects of the episode and qualifies his inference.",
+      "suggested_product_application": "Research-only entry in a contested-history ledger, not an interactive scene.",
+      "editorial_boundary": "Sensitive violence-related episode; independent contextual scholarship required, omit operational detail.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-044-P03",
+          "start_char": 49605,
+          "end_char_exclusive": 49935,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 45,
+      "lecture_id": "YQ-SEERAH-045",
+      "title": "Seerah 45 - Summary of Meccan period - Dr. Yasir Qadhi",
+      "section": "Early Madinan trials and Makkan recap",
+      "transcript_sha256": "85b6d5ef61118bf54556234640c9a02b5256fddd5f1fcd199598068beeaaa03a",
+      "transcript_chars": 72437,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Recap",
+        "persecution",
+        "revelation"
+      ],
+      "attributed_observations": "Qadhi reviews pre-Islamic Makkah, places the persecution of vulnerable believers within the middle Makkan period, and revisits Isra/Mi'raj links.",
+      "suggested_product_application": "Period checkpoint and recap before the later Madinan stories.",
+      "editorial_boundary": "Use broad chronology and verify Qur'anic reference types individually.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-045-P01",
+          "start_char": 6346,
+          "end_char_exclusive": 6676,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-045-P02",
+          "start_char": 44930,
+          "end_char_exclusive": 45260,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-045-P03",
+          "start_char": 68494,
+          "end_char_exclusive": 68824,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 46,
+      "lecture_id": "YQ-SEERAH-046",
+      "title": "Seerah 46 - The Battle of Uhud Part 1 - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "578d99d5a1005f5c87c06ce1d6e5346ff87a5b1e036cbfdafe570ccd464e79c0",
+      "transcript_chars": 73873,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Resilience",
+        "community",
+        "Qur'an"
+      ],
+      "attributed_observations": "Qadhi frames the Uhud setback as a test of communal integrity and connects it with Ali Imran; he notes variant interpretations concerning Uhud's virtues.",
+      "suggested_product_application": "A resilience-focused receipt and source-aware place card.",
+      "editorial_boundary": "Do not turn the event into a tactical simulation or infer individuals' sincerity.",
+      "v2_memory_title_mapping": [
+        22
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-046-P01",
+          "start_char": 21697,
+          "end_char_exclusive": 22027,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-046-P02",
+          "start_char": 47181,
+          "end_char_exclusive": 47511,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-046-P03",
+          "start_char": 59350,
+          "end_char_exclusive": 59680,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 47,
+      "lecture_id": "YQ-SEERAH-047",
+      "title": "Seerah 47 - The Battle of Uhud Part 2 (with Maps) - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "659006c131b71de06f0e9e997c796836f1a44ec9c35afbc328af5615e235dcf7",
+      "transcript_chars": 65532,
+      "review_status": "limited anchor; further passage review required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Geography",
+        "learning context"
+      ],
+      "attributed_observations": "Qadhi uses geographic illustration to situate the Madinan region as part of the lecture sequence.",
+      "suggested_product_application": "Static place orientation for the Madinan chapter, not battle movements.",
+      "editorial_boundary": "Thin selected passage; verify geographic claims and omit operational reconstruction.",
+      "v2_memory_title_mapping": [
+        22
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-047-P03",
+          "start_char": 46745,
+          "end_char_exclusive": 47075,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 48,
+      "lecture_id": "YQ-SEERAH-048",
+      "title": "Seerah 48 - Martyrdom of Hamza | Uhud Part 3 - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "7c6d6b1818952600d292d39b819afa93743d4c1d397665c160052cbbba3faa38",
+      "transcript_chars": 69375,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Memory",
+        "incomplete narratives"
+      ],
+      "attributed_observations": "Qadhi warns that the historical picture consists of separately transmitted stories rather than a complete continuous sequence; he discusses accounts of later changes in conviction.",
+      "suggested_product_application": "Source-literacy panel and a non-graphic reflection on human change.",
+      "editorial_boundary": "Avoid exact reconstruction of violent events and speculation about inner feelings.",
+      "v2_memory_title_mapping": [
+        22
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-048-P01",
+          "start_char": 1509,
+          "end_char_exclusive": 1839,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-048-P02",
+          "start_char": 39007,
+          "end_char_exclusive": 39337,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 49,
+      "lecture_id": "YQ-SEERAH-049",
+      "title": "Seerah 49 - The Prophet Injured | Uhud Part 4 - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "32069a57b5eadfb0f3a542f6cc4fb5bdbf75a4f817ac90b246f3e38e6f54b14f",
+      "transcript_chars": 52312,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Qur'an",
+        "response to hardship"
+      ],
+      "attributed_observations": "Qadhi connects the episode to an Ali Imran passage which places forgiveness and judgement with Allah rather than individual human authority.",
+      "suggested_product_application": "A lesson on humility, mercy and the limits of human judgement.",
+      "editorial_boundary": "Verify verse and report wording independently; exclude conflict operational details.",
+      "v2_memory_title_mapping": [
+        22
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        22
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-049-P02",
+          "start_char": 19502,
+          "end_char_exclusive": 19832,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-049-P04",
+          "start_char": 20301,
+          "end_char_exclusive": 20618,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 50,
+      "lecture_id": "YQ-SEERAH-050",
+      "title": "Seerah 50 - The Battle of Uhud Part 5 - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "5e1f53bc764c8722888459afde06670ad1b90081f8051047c987acc5ce2e1108",
+      "transcript_chars": 63182,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Reflection",
+        "adversity",
+        "wording"
+      ],
+      "attributed_observations": "Qadhi compares the lessons of Badr and Uhud through al-Anfal and Ali Imran; he distinguishes supplication from funeral prayer in a disputed report.",
+      "suggested_product_application": "Compare two surah-context lenses and retain a report-wording note.",
+      "editorial_boundary": "No quantitative or tactical comparison; verify ritual terminology and legal differences.",
+      "v2_memory_title_mapping": [
+        22
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        22
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-050-P02",
+          "start_char": 37983,
+          "end_char_exclusive": 38313,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-050-P04",
+          "start_char": 8466,
+          "end_char_exclusive": 8796,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 51,
+      "lecture_id": "YQ-SEERAH-051",
+      "title": "Seerah 51 - Massacres of Al Raji & Bir Ma'una - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "256392b1d9cd0c5d9b8068009f70b4920905b30d8413009be81f06bfba77f7e8",
+      "transcript_chars": 61698,
+      "review_status": "limited anchor; further passage review required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Grief",
+        "textual history"
+      ],
+      "attributed_observations": "Qadhi discusses reports of recitation associated with these losses and the historical concept of abrogation.",
+      "suggested_product_application": "Research-only context with remembrance and the distinction between transmitted recitation reports and received Mushaf.",
+      "editorial_boundary": "No attack reconstruction; confirm report identification and specialist textual-history interpretation.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-051-P03",
+          "start_char": 44618,
+          "end_char_exclusive": 44948,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 52,
+      "lecture_id": "YQ-SEERAH-052",
+      "title": "Seerah 52 - Background of the wives of Muhammad - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "42cf88102733b89d212c8063fd344702a9e93d4603745c84f8fd473047528b47",
+      "transcript_chars": 69902,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Family",
+        "marriage",
+        "women"
+      ],
+      "attributed_observations": "Qadhi describes Sawdah's voluntary arrangement in the household and relates later household developments to legislation; he distinguishes the biography from separate marital teaching.",
+      "suggested_product_application": "Add a family and Mothers of the Believers pathway, not a single generic marriage card.",
+      "editorial_boundary": "Verify names and report wording; distinguish personal arrangements from general legal expectations.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-052-P01",
+          "start_char": 4456,
+          "end_char_exclusive": 4786,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-052-P02",
+          "start_char": 42908,
+          "end_char_exclusive": 43238,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-052-P03",
+          "start_char": 67095,
+          "end_char_exclusive": 67425,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 53,
+      "lecture_id": "YQ-SEERAH-053",
+      "title": "Seerah 53 - Expulsion of Banu Nadheer - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "c831f9e724a49773d888dd0e90243ebaa20d8d8bba9242687e5ffc6958873364",
+      "transcript_chars": 67972,
+      "review_status": "limited anchor; further passage review required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Qur'an",
+        "distribution",
+        "contested history"
+      ],
+      "attributed_observations": "Qadhi links al-Hashr with the Banu Nadir episode and discusses distribution in relation to need.",
+      "suggested_product_application": "A qualified verse-context and community welfare research card.",
+      "editorial_boundary": "Do not equate an entire community with a hostile act; verify verses and historical context independently.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-053-P02",
+          "start_char": 41362,
+          "end_char_exclusive": 41692,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 54,
+      "lecture_id": "YQ-SEERAH-054",
+      "title": "Seerah 54 - Expedition of al-Muraysi & Banu al-Mustaliq - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "6008987e69705253cc1e08ca53ca6754843dbb5f767a6d28bda4136fefffb45b",
+      "transcript_chars": 66063,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Family",
+        "reconciliation",
+        "Juwayriyah"
+      ],
+      "attributed_observations": "Qadhi introduces Juwayriyah among the Mothers of the Believers and recounts an attributed assessment by Aishah concerning effects on her community.",
+      "suggested_product_application": "People pathway and a sensitive historical family-context card.",
+      "editorial_boundary": "Marriage and captivity context requires careful editorial treatment, no oversimplified consent or motives.",
+      "v2_memory_title_mapping": [
+        23
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-054-P02",
+          "start_char": 40659,
+          "end_char_exclusive": 40989,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-054-P03",
+          "start_char": 47360,
+          "end_char_exclusive": 47690,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 55,
+      "lecture_id": "YQ-SEERAH-055",
+      "title": "Seerah 55 - Return from Al-Muraysi' & Slander of Aisha P1 - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "a7d23fcdf1494a512481e628b111d5dcdcae2d61adbfc5574961a724bc3f8f91",
+      "transcript_chars": 64184,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Rumor",
+        "ethics",
+        "testimony"
+      ],
+      "attributed_observations": "Qadhi emphasizes Aishah's own account and the spread of gossip; he points to the discretion of Seerah authors in narrating the slander.",
+      "suggested_product_application": "Media-literacy and speech ethics lesson centered on source testimony.",
+      "editorial_boundary": "No reproduction of the slander or invented private conversations.",
+      "v2_memory_title_mapping": [
+        23
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-055-P01",
+          "start_char": 19763,
+          "end_char_exclusive": 20093,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-055-P02",
+          "start_char": 35101,
+          "end_char_exclusive": 35431,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-055-P03",
+          "start_char": 54148,
+          "end_char_exclusive": 54478,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 56,
+      "lecture_id": "YQ-SEERAH-056",
+      "title": "Seerah 56 - The Slander of Aisha (ra) Part 2 - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "083d46eda6f7014897b8c8ac8d5572da972139d248ae6cedb2f78269a08f1957",
+      "transcript_chars": 76742,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Justice",
+        "testimony",
+        "vindication"
+      ],
+      "attributed_observations": "Qadhi describes consultation including Barirah's testimony and the revelation that vindicated Aishah, distinguishing reports from the rumor.",
+      "suggested_product_application": "Companion-linked story on evidence, restraint and Qur'anic response.",
+      "editorial_boundary": "Verify Surah al-Nur verse ranges and names against primary reports.",
+      "v2_memory_title_mapping": [
+        23
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        23
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-056-P02",
+          "start_char": 26692,
+          "end_char_exclusive": 27022,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-056-P03",
+          "start_char": 52294,
+          "end_char_exclusive": 52624,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-056-P04",
+          "start_char": 5695,
+          "end_char_exclusive": 6025,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 57,
+      "lecture_id": "YQ-SEERAH-057",
+      "title": "Seerah 57 - The Battle of Khandaq/Ahzab - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "b084681ae243d4c675a976d33d31e70d5b2896c0099b6dabbf38e55ffbacb7b8",
+      "transcript_chars": 67649,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Consultation",
+        "learning across cultures"
+      ],
+      "attributed_observations": "Qadhi notes the imprecision of recorded ages and treats Salman’s Persian background as relevant to a contribution to community decision-making.",
+      "suggested_product_application": "Learning from diverse experience and consultation lens.",
+      "editorial_boundary": "Omit tactical illustration; historical age claims need review.",
+      "v2_memory_title_mapping": [
+        24
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        24
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-057-P01",
+          "start_char": 6844,
+          "end_char_exclusive": 7174,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-057-P02",
+          "start_char": 27490,
+          "end_char_exclusive": 27820,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 58,
+      "lecture_id": "YQ-SEERAH-058",
+      "title": "Seerah 58 - The Battle of Khandaq/Ahzab p2 - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "3ea3a82731f5353934cafa6b0ce351b7b6ac645e885f0fa448731a25f465af3c",
+      "transcript_chars": 51085,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Language",
+        "alliances",
+        "hope"
+      ],
+      "attributed_observations": "Qadhi explains the term Ahzab as the plural of hizb and introduces a later personal-history example as a lesson in hope.",
+      "suggested_product_application": "Terminology card and a separate research lead on change over time.",
+      "editorial_boundary": "Do not derive later biographical details from this limited passage.",
+      "v2_memory_title_mapping": [
+        24
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-058-P01",
+          "start_char": 15959,
+          "end_char_exclusive": 16289,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-058-P02",
+          "start_char": 30070,
+          "end_char_exclusive": 30400,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 59,
+      "lecture_id": "YQ-SEERAH-059",
+      "title": "Seerah 59 - The Battle of Khandaq/Ahzab p3 - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "2f0b833b5b6ee737ea1e38272346d418f66061a766ca3db922913f9d47646b6e",
+      "transcript_chars": 70035,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Rumor",
+        "responsibility",
+        "verification"
+      ],
+      "attributed_observations": "Qadhi links circulating sensitive news with Qur’anic instruction on responsible handling of information and cautions against sensationalizing even truthful reports of wrongdoing.",
+      "suggested_product_application": "Link to slander-affair speech ethics and community responsibility.",
+      "editorial_boundary": "Verify exact verses and avoid inserting modern political conclusions.",
+      "v2_memory_title_mapping": [
+        24
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-059-P03",
+          "start_char": 18055,
+          "end_char_exclusive": 18385,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-059-P04",
+          "start_char": 15903,
+          "end_char_exclusive": 16196,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 60,
+      "lecture_id": "YQ-SEERAH-060",
+      "title": "Seerah 60 - The Battle of Khandaq/Ahzab p4 - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "1d0a816335ea90ef1dadf8bc9187361314144be26cc362a1c38f71ad4ae0e54e",
+      "transcript_chars": 64005,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Supplication",
+        "Qur'anic language"
+      ],
+      "attributed_observations": "Qadhi discusses transmitted supplications and raises an observation about singular and plural wind terminology.",
+      "suggested_product_application": "Devotion lens and an optional linguistic research candidate for Quran Insights.",
+      "editorial_boundary": "Do not state the proposed linguistic rule as an absolute without corpus-wide verification.",
+      "v2_memory_title_mapping": [
+        24
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-060-P02",
+          "start_char": 37492,
+          "end_char_exclusive": 37822,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-060-P03",
+          "start_char": 58877,
+          "end_char_exclusive": 59207,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 61,
+      "lecture_id": "YQ-SEERAH-061",
+      "title": "Seerah 61 - The Tribe of Banu Quraytha - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "8e6c232c98c7a4ebfb606032c069daa674ea3bee2ab52135d4cb9c2715108408",
+      "transcript_chars": 79920,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Interpretive difference",
+        "source wording"
+      ],
+      "attributed_observations": "Qadhi distinguishes a report that neither group was criticized from a stronger wording he considers inauthentic; he identifies a separate debated etiquette issue.",
+      "suggested_product_application": "Research-only source-literacy note on the precision of transmitted wording.",
+      "editorial_boundary": "Sensitive historical episode: require multi-source review, omit harm and tactical details, avoid collective blame.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-061-P01",
+          "start_char": 9099,
+          "end_char_exclusive": 9429,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-061-P04",
+          "start_char": 50788,
+          "end_char_exclusive": 51118,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 62,
+      "lecture_id": "YQ-SEERAH-062",
+      "title": "Seerah 62 - Minor expeditions between Khandaq & Hudaybiyyah - Dr. Yasir Qadhi",
+      "section": "Communal challenges, family and source-critical topics",
+      "transcript_sha256": "f6380bf2025f43338303604f9926adc0101267c3f9a76e756d8b23002c75cb14",
+      "transcript_chars": 72993,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Endurance",
+        "vocabulary"
+      ],
+      "attributed_observations": "Qadhi explains khabat through a report of food scarcity and discusses the restoration of food supplies to Makkah as a source of reflection.",
+      "suggested_product_application": "Prospective hardship, provision and restraint notes; verify food supply narrative.",
+      "editorial_boundary": "Verify the full reports; omit unrelated violent episodes.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-062-P03",
+          "start_char": 64329,
+          "end_char_exclusive": 64659,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-062-P04",
+          "start_char": 15881,
+          "end_char_exclusive": 16190,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 63,
+      "lecture_id": "YQ-SEERAH-063",
+      "title": "Seerah 63 - Between the Battle of Khandaq & Hudaybiyya - P1 - Dr. Yasir Qadhi",
+      "section": "Peace, diplomacy, pilgrimage and later developments",
+      "transcript_sha256": "b0fb730b7fab57ca6301c7bcd87168b0b0a0876ef2be2e5157b4020c3abf4ddf",
+      "transcript_chars": 69997,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Diplomacy",
+        "historical terminology",
+        "worship"
+      ],
+      "attributed_observations": "Qadhi introduces Hudaybiyyah's broader significance and notes disagreement about the first occasion of a prayer practice and terminology for the event.",
+      "suggested_product_application": "Transition to the treaty with a brief vocabulary panel.",
+      "editorial_boundary": "Do not turn attributed legal reflections into contemporary directives.",
+      "v2_memory_title_mapping": [
+        25
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-063-P01",
+          "start_char": 1452,
+          "end_char_exclusive": 1782,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-063-P02",
+          "start_char": 43367,
+          "end_char_exclusive": 43697,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-063-P04",
+          "start_char": 4532,
+          "end_char_exclusive": 4862,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 64,
+      "lecture_id": "YQ-SEERAH-064",
+      "title": "Seerah 64 - The Treaty of Hudaybiyya - Part 2 - Dr. Yasir Qadhi",
+      "section": "Peace, diplomacy, pilgrimage and later developments",
+      "transcript_sha256": "8840f29e2e8b6356d14834d17eac20cbddb057c44b34e711c9d7120f0dd3ac04",
+      "transcript_chars": 78955,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Peace",
+        "respect",
+        "diplomacy"
+      ],
+      "attributed_observations": "Qadhi characterizes Hudaybiyyah as a major victory despite appearances and contrasts respect for the Prophet with respect rooted in material advantage.",
+      "suggested_product_application": "Peaceful resolution and integrity lens.",
+      "editorial_boundary": "Verify narrated encounters; avoid presenting rhetorical comparisons as objective judgments.",
+      "v2_memory_title_mapping": [
+        25
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        25
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-064-P01",
+          "start_char": 6722,
+          "end_char_exclusive": 7052,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-064-P03",
+          "start_char": 55303,
+          "end_char_exclusive": 55633,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 65,
+      "lecture_id": "YQ-SEERAH-065",
+      "title": "Seerah 65 - The Treaty of Hudaybiyya - Part 3 - Dr. Yasir Qadhi",
+      "section": "Peace, diplomacy, pilgrimage and later developments",
+      "transcript_sha256": "21f5da0c5c91e32e68c0e3aecc9df024cb4c20a1369fe70eac46a77f14e14ee7",
+      "transcript_chars": 75187,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Diplomacy",
+        "negotiation",
+        "Uthman"
+      ],
+      "attributed_observations": "Qadhi discusses suitability and trust in selecting a representative and describes the Prophet's active role in treaty negotiation.",
+      "suggested_product_application": "People card for Uthman and a non-gamified negotiation principles exhibit.",
+      "editorial_boundary": "Verify report wording and avoid speculative motives or operational detail.",
+      "v2_memory_title_mapping": [
+        25
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-065-P01",
+          "start_char": 2035,
+          "end_char_exclusive": 2365,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-065-P03",
+          "start_char": 66469,
+          "end_char_exclusive": 66799,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 66,
+      "lecture_id": "YQ-SEERAH-066",
+      "title": "Seerah 66 - The Treaty of Hudaybiyya - Part 4 - Dr. Yasir Qadhi",
+      "section": "Peace, diplomacy, pilgrimage and later developments",
+      "transcript_sha256": "fa8a64dab4514ff1b046cf6e61d64f60086115a2f0da09951645ae861637c1cd",
+      "transcript_chars": 73583,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Commitments",
+        "migration",
+        "variants"
+      ],
+      "attributed_observations": "Qadhi emphasizes the treaty as mutual negotiation, relates Umm Salamah’s consultation at a difficult point, distinguishes the migration arrangement regarding women and notes a chronology variant.",
+      "suggested_product_application": "Priority separate memory on Umm Salamah’s counsel plus treaty implementation.",
+      "editorial_boundary": "Verify the full advice, treaty clauses and prayer report chronology; do not reconstruct dialogue.",
+      "v2_memory_title_mapping": [
+        25
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-066-P01",
+          "start_char": 13509,
+          "end_char_exclusive": 13839,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-066-P02",
+          "start_char": 38011,
+          "end_char_exclusive": 38341,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-066-P03",
+          "start_char": 65801,
+          "end_char_exclusive": 66131,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-066-P04",
+          "start_char": 69248,
+          "end_char_exclusive": 69578,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 67,
+      "lecture_id": "YQ-SEERAH-067",
+      "title": "Seerah 67 - The Treaty of Hudaybiyya - Part 5 - Dr. Yasir Qadhi",
+      "section": "Peace, diplomacy, pilgrimage and later developments",
+      "transcript_sha256": "55f1c3974d33ab11cd49c66a5f32c8e368b00ade8c7fbfac18cbdfa5c190a77a",
+      "transcript_chars": 79284,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Long-term wisdom",
+        "al-Fath",
+        "evidence"
+      ],
+      "attributed_observations": "Qadhi organizes lessons from Hudaybiyyah, emphasizes broader benefits despite immediate costs, and cites al-Zuhri; he marks one literacy question as disputed.",
+      "suggested_product_application": "Flagship peace and patience memory with al-Fath study and evidence drawer.",
+      "editorial_boundary": "Any alphabet-count claim requires computational verification; do not settle historical literacy debate.",
+      "v2_memory_title_mapping": [
+        25
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        25
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-067-P01",
+          "start_char": 10064,
+          "end_char_exclusive": 10394,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-067-P02",
+          "start_char": 38007,
+          "end_char_exclusive": 38337,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-067-P03",
+          "start_char": 58595,
+          "end_char_exclusive": 58925,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-067-P04",
+          "start_char": 16186,
+          "end_char_exclusive": 16516,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 68,
+      "lecture_id": "YQ-SEERAH-068",
+      "title": "Seerah 68 - The Battle of Khaybar Part 1 - Dr. Yasir Qadhi",
+      "section": "Peace, diplomacy, pilgrimage and later developments",
+      "transcript_sha256": "01357411ed985fdb1aa737452f44425a5e63fe9594fe85f3cd033a3c65672e61",
+      "transcript_chars": 67852,
+      "review_status": "limited anchor; further passage review required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Patience",
+        "Qur'anic context"
+      ],
+      "attributed_observations": "Qadhi reads later developments in relation to patience at Hudaybiyyah and an attributed Qur'anic promise.",
+      "suggested_product_application": "Bridge between the treaty and subsequent chapter, focusing on steadfastness.",
+      "editorial_boundary": "Exact verse and interpretation need verification; no battle simulation.",
+      "v2_memory_title_mapping": [
+        27
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        27
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-068-P03",
+          "start_char": 51877,
+          "end_char_exclusive": 52207,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 69,
+      "lecture_id": "YQ-SEERAH-069",
+      "title": "Seerah 69 - The Prophet's Marriage to Zaynab - Dr. Yasir Qadhi",
+      "section": "Peace, diplomacy, pilgrimage and later developments",
+      "transcript_sha256": "2fccb59bab43d3a8cc768a7fccef5190f034903a135d07a01985c7e0682fa2b8",
+      "transcript_chars": 71222,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Family",
+        "revelation",
+        "contested reports"
+      ],
+      "attributed_observations": "Qadhi discusses Zayd and Zaynab through al-Ahzab and explicitly flags authenticity disputes about ancillary reports.",
+      "suggested_product_application": "Advanced family and revelation research card, separate from children's journey.",
+      "editorial_boundary": "Do not infer motives or reproduce contested stories; independently verify verse range and report chains.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-069-P02",
+          "start_char": 24044,
+          "end_char_exclusive": 24374,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-069-P04",
+          "start_char": 23062,
+          "end_char_exclusive": 23392,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 70,
+      "lecture_id": "YQ-SEERAH-070",
+      "title": "Seerah 70 - The Battle of Khaybar Part 2 - Dr. Yasir Qadhi",
+      "section": "Peace, diplomacy, pilgrimage and later developments",
+      "transcript_sha256": "0b40951176ce19f5e0f255df1c81b1fbe6e0cc52a76edd32e143826b38382497",
+      "transcript_chars": 54107,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "People",
+        "hadith transmission",
+        "chronology"
+      ],
+      "attributed_observations": "Qadhi introduces Abu Hurayrah's arrival in the post-Khaybar account and notes that reports differ on the timing of an event.",
+      "suggested_product_application": "People pathway on transmission of hadith, with chronology caveat.",
+      "editorial_boundary": "Marriage and conflict accounts require separate sensitive review; avoid speculation about private feelings.",
+      "v2_memory_title_mapping": [
+        27
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        27
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-070-P03",
+          "start_char": 36623,
+          "end_char_exclusive": 36953,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-070-P04",
+          "start_char": 43755,
+          "end_char_exclusive": 44085,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 71,
+      "lecture_id": "YQ-SEERAH-071",
+      "title": "Seerah 71 - Letters to various Rulers - Dr. Yasir Qadhi",
+      "section": "Peace, diplomacy, pilgrimage and later developments",
+      "transcript_sha256": "eb9a9f1399c4cc61f4a985d4a809ab9d609128777c9fa120840f8d1db7f21090",
+      "transcript_chars": 60881,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Correspondence",
+        "audience",
+        "invitation"
+      ],
+      "attributed_observations": "Qadhi cites the report of correspondence with Heraclius and observes that different letters were tailored to different recipients; he distinguishes an additional emissary report from Bukhari's account.",
+      "suggested_product_application": "Correspondence atlas showing audience-specific communication and source provenance.",
+      "editorial_boundary": "Check authenticity and exact contents separately; do not recreate letters or seals as verified artifacts.",
+      "v2_memory_title_mapping": [
+        26
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        26
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-071-P01",
+          "start_char": 5904,
+          "end_char_exclusive": 6234,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-071-P03",
+          "start_char": 50514,
+          "end_char_exclusive": 50844,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-071-P04",
+          "start_char": 24726,
+          "end_char_exclusive": 25056,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 72,
+      "lecture_id": "YQ-SEERAH-072",
+      "title": "Seerah 72 - Umrah Al Qadah - Dr. Yasir Qadhi",
+      "section": "Peace, diplomacy, pilgrimage and later developments",
+      "transcript_sha256": "32627e699d9c72a217f0c7bea8c16b89d2c16e0a3198e40d06dc56d8a02215bd",
+      "transcript_chars": 66409,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Pilgrimage",
+        "fulfillment",
+        "change"
+      ],
+      "attributed_observations": "Qadhi distinguishes the previously intended Umrah from Umrah al-Qada and presents the latter as a setting for accounts of changing convictions.",
+      "suggested_product_application": "Dedicated pilgrimage continuity memory after Hudaybiyyah.",
+      "editorial_boundary": "Verify date and participants, avoid attributing inner motives without a cited report.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-072-P01",
+          "start_char": 1500,
+          "end_char_exclusive": 1830,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-072-P03",
+          "start_char": 53221,
+          "end_char_exclusive": 53551,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 73,
+      "lecture_id": "YQ-SEERAH-073",
+      "title": "Seerah 73 - Battle of Mu'tah Part 1 - Dr. Yasir Qadhi",
+      "section": "Later Madinan years, Makkah and mercy",
+      "transcript_sha256": "6ad9bee42d027e9540b3ca66784520fd536e2d04a034e570257d08394a6ac59d",
+      "transcript_chars": 72172,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Grief",
+        "reports",
+        "companions"
+      ],
+      "attributed_observations": "Qadhi cautions that fewer detailed reports survive where the Prophet was not present and cites Aishah's account of visible grief over companions.",
+      "suggested_product_application": "Companion remembrance and a source-coverage lesson.",
+      "editorial_boundary": "No tactical reconstruction, casualty enumeration or dramatized feelings.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-073-P02",
+          "start_char": 44262,
+          "end_char_exclusive": 44592,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-073-P04",
+          "start_char": 60577,
+          "end_char_exclusive": 60907,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 74,
+      "lecture_id": "YQ-SEERAH-074",
+      "title": "Seerah 74 - Battle of Mu'tah Part 2 - Dr. Yasir Qadhi",
+      "section": "Later Madinan years, Makkah and mercy",
+      "transcript_sha256": "1d44cd75e649022c9a93d96d9126f0be6bb6c5e344ee7fd3d5f1bd6644051f3c",
+      "transcript_chars": 60353,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Family care",
+        "grief",
+        "leadership"
+      ],
+      "attributed_observations": "Qadhi relates a report involving Ja'far's children and develops an attributed argument about recognition of leadership.",
+      "suggested_product_application": "Family care research lead and optional leadership note.",
+      "editorial_boundary": "Verify exact narration and distinguish theological inference from historical fact.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-074-P01",
+          "start_char": 17694,
+          "end_char_exclusive": 18024,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-074-P03",
+          "start_char": 43272,
+          "end_char_exclusive": 43602,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 75,
+      "lecture_id": "YQ-SEERAH-075",
+      "title": "Seerah 75 - Recap & Battle of Dhat Al Salasil - Dr. Yasir Qadhi",
+      "section": "Later Madinan years, Makkah and mercy",
+      "transcript_sha256": "b13be645576d8cab812aa714b6b97b6cf5958a7d68174c94d28697aa4616dfad",
+      "transcript_chars": 54615,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Humility",
+        "unity",
+        "leadership"
+      ],
+      "attributed_observations": "Qadhi says the purpose of reviewing lesser-known events is to derive lessons and emphasizes the willingness to relinquish personal status for communal unity.",
+      "suggested_product_application": "Humility receipt and a leadership-in-practice theme.",
+      "editorial_boundary": "Verify the particular companion story before naming it as an established example.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-075-P02",
+          "start_char": 35213,
+          "end_char_exclusive": 35543,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-075-P03",
+          "start_char": 37995,
+          "end_char_exclusive": 38325,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 76,
+      "lecture_id": "YQ-SEERAH-076",
+      "title": "Seerah 76 - The Conquest of Makkah Part 1 - Dr. Yasir Qadhi",
+      "section": "Later Madinan years, Makkah and mercy",
+      "transcript_sha256": "7f3afa24e590092b651422b711cd2af0f4d9cf88b12d7950898e1cea1459b18e",
+      "transcript_chars": 52576,
+      "review_status": "limited anchor; further passage review required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Treaty",
+        "community context"
+      ],
+      "attributed_observations": "Qadhi introduces Khuza'ah and Banu Bakr as communities linked to different parties in the earlier agreement.",
+      "suggested_product_application": "Treaty relationship background, only after contextual review.",
+      "editorial_boundary": "One limited context anchor; avoid battle operations or inferring collective motives.",
+      "v2_memory_title_mapping": [
+        28
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-076-P01",
+          "start_char": 7387,
+          "end_char_exclusive": 7717,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 77,
+      "lecture_id": "YQ-SEERAH-077",
+      "title": "Seerah 77 - The Conquest of Makkah Part 2 - Dr. Yasir Qadhi",
+      "section": "Later Madinan years, Makkah and mercy",
+      "transcript_sha256": "97794030db9ef6aba20ed2821035eceeca41789588f77ef8cde958bc2984e42a",
+      "transcript_chars": 63879,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Justice",
+        "forgiveness",
+        "responsibility"
+      ],
+      "attributed_observations": "Qadhi discusses contested legal interpretations of betrayal and contrasts strictness with gentleness in his reading of leadership.",
+      "suggested_product_application": "An advanced discussion of integrity, mercy and accountability.",
+      "editorial_boundary": "Avoid contemporary punitive guidance; verify context and legal pluralism.",
+      "v2_memory_title_mapping": [
+        28
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-077-P01",
+          "start_char": 21163,
+          "end_char_exclusive": 21493,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-077-P02",
+          "start_char": 23645,
+          "end_char_exclusive": 23975,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 78,
+      "lecture_id": "YQ-SEERAH-078",
+      "title": "Seerah 78 - The Conquest of Makkah Part 3 - Dr. Yasir Qadhi",
+      "section": "Later Madinan years, Makkah and mercy",
+      "transcript_sha256": "d1e18975dbd664772e11ac629ed0637ef443c95937b89a44f7e82d531c66d0b5",
+      "transcript_chars": 57981,
+      "review_status": "limited anchor; further passage review required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Migration",
+        "intention"
+      ],
+      "attributed_observations": "Qadhi relates the hadith concerning migration after the conquest and interprets intention in the account of Abbas.",
+      "suggested_product_application": "Link the Hijrah opening and later closure of the migration requirement.",
+      "editorial_boundary": "Verify report wording and legal scope; do not overgeneralize modern migration.",
+      "v2_memory_title_mapping": [
+        28
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-078-P04",
+          "start_char": 5396,
+          "end_char_exclusive": 5726,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 79,
+      "lecture_id": "YQ-SEERAH-079",
+      "title": "Seerah 79 - The Conquest of Makkah Part 4 - Dr. Yasir Qadhi",
+      "section": "Later Madinan years, Makkah and mercy",
+      "transcript_sha256": "09e050973f3480e2bd5490743f6bf6761a64e2de00710563ebde46f00631c89b",
+      "transcript_chars": 58365,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Sacred place",
+        "stewardship",
+        "amnesty"
+      ],
+      "attributed_observations": "Qadhi recounts the role of the Ka'bah keys and discusses the sacred status of Makkah alongside the topic of amnesty.",
+      "suggested_product_application": "Stewardship and sacred-place receipt with an evidence drawer.",
+      "editorial_boundary": "No reconstructed dialogue, depictions or detailed violent exceptions; additional source checks needed.",
+      "v2_memory_title_mapping": [
+        28
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-079-P02",
+          "start_char": 19574,
+          "end_char_exclusive": 19904,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-079-P03",
+          "start_char": 39711,
+          "end_char_exclusive": 40041,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 80,
+      "lecture_id": "YQ-SEERAH-080",
+      "title": "Seerah 80 - The Conquest of Makkah Part 5 - Dr. Yasir Qadhi",
+      "section": "Later Madinan years, Makkah and mercy",
+      "transcript_sha256": "9cd97955204b5e04d794d94847a4092632ad5d530763b0339e925acb5dda4c12",
+      "transcript_chars": 70890,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Completion",
+        "pilgrimage",
+        "continuity"
+      ],
+      "attributed_observations": "Qadhi contrasts an earlier public invitation with later acceptance as a symbolic narrative closure; he distinguishes tawaf from a later Umrah.",
+      "suggested_product_application": "Visual return to early Makkah chapter; worship timeline.",
+      "editorial_boundary": "Mark symbolism as Qadhi's reading; verify chronology and practices.",
+      "v2_memory_title_mapping": [
+        28
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        28
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-080-P01",
+          "start_char": 16392,
+          "end_char_exclusive": 16722,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-080-P02",
+          "start_char": 39774,
+          "end_char_exclusive": 40104,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 81,
+      "lecture_id": "YQ-SEERAH-081",
+      "title": "Seerah 81 - The Conquest of Makkah Part 6 - Dr. Yasir Qadhi",
+      "section": "Later Madinan years, Makkah and mercy",
+      "transcript_sha256": "700ca10577f4e0b4142ac93a5a4d44578f3410ee7fddb99a25c0685b584269c0",
+      "transcript_chars": 68132,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Worship",
+        "commerce",
+        "jurisprudence"
+      ],
+      "attributed_observations": "Qadhi draws on Umm Hani's report in discussing duha prayer and identifies a commercial-law principle connected to the period; he notes disagreement on entering Makkah without ihram.",
+      "suggested_product_application": "People card, worship thread and Faith & Finance research cross-link.",
+      "editorial_boundary": "Do not issue rulings from lecture paraphrases; verify hadith and school-specific positions.",
+      "v2_memory_title_mapping": [
+        28
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-081-P01",
+          "start_char": 5623,
+          "end_char_exclusive": 5953,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-081-P02",
+          "start_char": 24387,
+          "end_char_exclusive": 24717,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-081-P04",
+          "start_char": 63296,
+          "end_char_exclusive": 63626,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 82,
+      "lecture_id": "YQ-SEERAH-082",
+      "title": "Seerah 82 - Battle of Hunayn Part 1 - Dr. Yasir Qadhi",
+      "section": "Later Madinan years, Makkah and mercy",
+      "transcript_sha256": "c8ff78b3b5c41109333ccddc23bd4f2403ecfbf32bcd414cfe0ba7242824ef22",
+      "transcript_chars": 58029,
+      "review_status": "limited anchor; further passage review required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Qur'anic context",
+        "terminology"
+      ],
+      "attributed_observations": "Qadhi corrects himself during discussion of conflict names mentioned in the Qur'an, identifying Hunayn as explicitly named.",
+      "suggested_product_application": "Source-literacy and a verse-context candidate.",
+      "editorial_boundary": "Verify the broader naming claim independently; one limited anchor.",
+      "v2_memory_title_mapping": [
+        29
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-082-P02",
+          "start_char": 22983,
+          "end_char_exclusive": 23313,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 83,
+      "lecture_id": "YQ-SEERAH-083",
+      "title": "Seerah 83 - Battle of Hunayn Part 2 - Dr. Yasir Qadhi",
+      "section": "Later Madinan years, Makkah and mercy",
+      "transcript_sha256": "10dc799accc7ef2bf85509747859dfe17dc5a5f02d26c3560a285dddbb9a645d",
+      "transcript_chars": 77571,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Qur'an",
+        "fairness",
+        "accountability"
+      ],
+      "attributed_observations": "Qadhi identifies 9:25–26 in discussing Hunayn and describes a dispute over distribution as a question of justice and trust.",
+      "suggested_product_application": "Reflection on fairness and a precise verse-reference candidate.",
+      "editorial_boundary": "Primary verse and report checks needed; do not depict conflict.",
+      "v2_memory_title_mapping": [
+        29
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-083-P01",
+          "start_char": 2079,
+          "end_char_exclusive": 2409,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-083-P03",
+          "start_char": 56070,
+          "end_char_exclusive": 56400,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 84,
+      "lecture_id": "YQ-SEERAH-084",
+      "title": "Seerah 84 - Conversion of Ka'b ibn Zuhayr - Dr. Yasir Qadhi",
+      "section": "Later Madinan years, Makkah and mercy",
+      "transcript_sha256": "860f1df3ae0f65a6c2bc954d5453c6783c34b599bd0e4ea32c624af6fe81b689",
+      "transcript_chars": 52840,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Poetry",
+        "reconciliation",
+        "speech"
+      ],
+      "attributed_observations": "Qadhi discusses Ka'b ibn Zuhayr's celebrated poem and a later account of poetry praising the Ansar.",
+      "suggested_product_application": "An optional history-of-poetry thread; potential original commentary receipt.",
+      "editorial_boundary": "Verify poem attribution and rights before any text use; no copied poem or invented verses.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-084-P01",
+          "start_char": 5853,
+          "end_char_exclusive": 6183,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-084-P03",
+          "start_char": 15859,
+          "end_char_exclusive": 16189,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 85,
+      "lecture_id": "YQ-SEERAH-085",
+      "title": "Seerah 85 - Miracles of Prophet Muhammad - Dr. Yasir Qadhi",
+      "section": "Later Madinan years, Makkah and mercy",
+      "transcript_sha256": "9e34640100b46ec1e3dea6d1bef8ba1a32523aebf76e0893c9c58521eec3b946",
+      "transcript_chars": 70377,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Miracles",
+        "Qur'an",
+        "belief"
+      ],
+      "attributed_observations": "Qadhi distinguishes different responses to reports of miracles and frames the Qur'an as the enduring miracle beyond the original historical setting.",
+      "suggested_product_application": "A source-led miracles glossary and cross-link to Quran Insights.",
+      "editorial_boundary": "Independently check authenticity of individual reports and attribute theological claims.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-085-P01",
+          "start_char": 16431,
+          "end_char_exclusive": 16761,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-085-P03",
+          "start_char": 64971,
+          "end_char_exclusive": 65301,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 86,
+      "lecture_id": "YQ-SEERAH-086",
+      "title": "Seerah 86 - Recap & Lessons from Hunayn & Ta'if - Dr. Yasir Qadhi",
+      "section": "Later Madinan years, Makkah and mercy",
+      "transcript_sha256": "cebad86b3602c44fb8f764b031a827a027a1c7df540b0900a175c26d59983765",
+      "transcript_chars": 68787,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Mercy",
+        "Ta'if",
+        "literary tradition"
+      ],
+      "attributed_observations": "Qadhi recalls the earlier and later Ta'if episodes in drawing a lesson on forgiveness; he discusses the conventions of classical poetry.",
+      "suggested_product_application": "Connect two Ta'if memories through mercy and long-term reflection.",
+      "editorial_boundary": "Verify specific forgiveness episodes and separate interpretation from fact.",
+      "v2_memory_title_mapping": [
+        29
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        29
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-086-P02",
+          "start_char": 32228,
+          "end_char_exclusive": 32558,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-086-P03",
+          "start_char": 65993,
+          "end_char_exclusive": 66323,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 87,
+      "lecture_id": "YQ-SEERAH-087",
+      "title": "Seerah 87 - Battle of Tabuk 1 - Dr. Yasir Qadhi",
+      "section": "Accountability, delegations and family",
+      "transcript_sha256": "43aac38176ce422c4698593e5fcf9a1379fdf50bb9b79aaada12231af92d2893",
+      "transcript_chars": 58908,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Hardship",
+        "companionship",
+        "Madinan revelation"
+      ],
+      "attributed_observations": "Qadhi connects Tabuk with the Qur'anic description of a time of difficulty in 9:117 and cites a place-related narration.",
+      "suggested_product_application": "Hardship and solidarity lens; source-checkable Qur'anic context.",
+      "editorial_boundary": "Verify hadith and avoid unsupported modern geographic or prophetic predictions.",
+      "v2_memory_title_mapping": [
+        30
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-087-P01",
+          "start_char": 18802,
+          "end_char_exclusive": 19132,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-087-P02",
+          "start_char": 29717,
+          "end_char_exclusive": 30047,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 88,
+      "lecture_id": "YQ-SEERAH-088",
+      "title": "Seerah 88 - Battle of Tabuk 2 - Dr. Yasir Qadhi",
+      "section": "Accountability, delegations and family",
+      "transcript_sha256": "04dcd417fe0cc2f2bf2be936488720919311ed47247416ee28baffddec3068a4",
+      "transcript_chars": 62691,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Honesty",
+        "narrative testimony"
+      ],
+      "attributed_observations": "Qadhi introduces Ka’b ibn Malik’s first-person recollection through his son, draws a lesson on procrastination and emphasizes choosing truthfulness after a mistake.",
+      "suggested_product_application": "A focused person-led memory on honesty, procrastination and accountability.",
+      "editorial_boundary": "Review primary account with lecture 89; no fictional dialogue.",
+      "v2_memory_title_mapping": [
+        30
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-088-P01",
+          "start_char": 5103,
+          "end_char_exclusive": 5433,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-088-P04",
+          "start_char": 23593,
+          "end_char_exclusive": 23894,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-088-P05",
+          "start_char": 33439,
+          "end_char_exclusive": 33735,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 89,
+      "lecture_id": "YQ-SEERAH-089",
+      "title": "Seerah 89 - Story of Ka'b b. Malik - Dr. Yasir Qadhi",
+      "section": "Accountability, delegations and family",
+      "transcript_sha256": "e86e08e98cb26d00522555bc3e27182d0d3dd23f13347c1324df5d6d40a67cbd",
+      "transcript_chars": 69940,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Truthfulness",
+        "repentance",
+        "Qur'an"
+      ],
+      "attributed_observations": "Qadhi discusses Ka'b's interpretation of 9:118 and cites the hadith linking truthfulness to righteousness.",
+      "suggested_product_application": "Priority new memory: honesty, accountability, repentance and hopeful return.",
+      "editorial_boundary": "Verify Arabic wording, transmitted explanation and hadith locator.",
+      "v2_memory_title_mapping": [
+        30
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        30
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-089-P01",
+          "start_char": 21895,
+          "end_char_exclusive": 22225,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-089-P02",
+          "start_char": 38216,
+          "end_char_exclusive": 38546,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 90,
+      "lecture_id": "YQ-SEERAH-090",
+      "title": "Seerah 90 - Battle of Tabuk 3 - Dr. Yasir Qadhi",
+      "section": "Accountability, delegations and family",
+      "transcript_sha256": "437f95ca230e866a0c0646c0f5d1cdc39c8fff8e92015a4ed77e7b524c42347d",
+      "transcript_chars": 73164,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Generosity",
+        "dignity",
+        "intention"
+      ],
+      "attributed_observations": "Qadhi criticizes belittling small contributions, illustrates non-monetary giving, and connects the Masjid al-Dirar narrative to 9:107–109.",
+      "suggested_product_application": "Generosity and dignity receipt, with a separate context card.",
+      "editorial_boundary": "Confirm reports and Qur'anic links; avoid extending historical labels to modern groups.",
+      "v2_memory_title_mapping": [
+        30
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-090-P01",
+          "start_char": 14336,
+          "end_char_exclusive": 14666,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-090-P02",
+          "start_char": 24436,
+          "end_char_exclusive": 24766,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-090-P03",
+          "start_char": 57123,
+          "end_char_exclusive": 57453,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 91,
+      "lecture_id": "YQ-SEERAH-091",
+      "title": "Seerah 91 - Battle of Tabuk 4 - Dr. Yasir Qadhi",
+      "section": "Accountability, delegations and family",
+      "transcript_sha256": "d89d5c50a627878adc3a02be2b951f5beb47fa6fbf7c17df0b4312b0b14e2e6e",
+      "transcript_chars": 55178,
+      "review_status": "limited anchor; further passage review required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Transmission",
+        "companions"
+      ],
+      "attributed_observations": "Qadhi introduces a report through Mu'adh ibn Jabal and its chain, illustrating a named companion as a transmission source.",
+      "suggested_product_application": "Research lead for a Mu'adh source card.",
+      "editorial_boundary": "Thin anchor establishes provenance only; no specific lesson or report content cleared.",
+      "v2_memory_title_mapping": [
+        30
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-091-P01",
+          "start_char": 11194,
+          "end_char_exclusive": 11524,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 92,
+      "lecture_id": "YQ-SEERAH-092",
+      "title": "Seerah 92 - Battle of Tabuk 5 - Dr. Yasir Qadhi",
+      "section": "Accountability, delegations and family",
+      "transcript_sha256": "48b25b48ca0f36f013349da89efe1c20b571919582cdef8b176587a5e8459633",
+      "transcript_chars": 66915,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Water conservation",
+        "ritual",
+        "chronology"
+      ],
+      "attributed_observations": "Qadhi discusses a report about washing limbs once during wudu when water was scarce; he challenges a popular attribution of a welcome poem to Hijrah.",
+      "suggested_product_application": "Practical simplicity and familiar-story verification lesson.",
+      "editorial_boundary": "Verify ritual legal scope and poem dating; do not include poem text.",
+      "v2_memory_title_mapping": [
+        30
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-092-P02",
+          "start_char": 25642,
+          "end_char_exclusive": 25972,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-092-P03",
+          "start_char": 61467,
+          "end_char_exclusive": 61797,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 93,
+      "lecture_id": "YQ-SEERAH-093",
+      "title": "Seerah 93 - Tafsir of Surat At-Tawbah & Tabuk - Dr. Yasir Qadhi",
+      "section": "Accountability, delegations and family",
+      "transcript_sha256": "f0f2abc6bfc74ebc3b3a20886059e4cbe54a392ad0a82f64a5153821cabc0806",
+      "transcript_chars": 66889,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Qur'an",
+        "revelation groups",
+        "surah order"
+      ],
+      "attributed_observations": "Qadhi distinguishes parts of al-Tawbah by their attributed historical context and discusses intention when participation is impossible; he raises a question about Surah ordering from a reported hadith.",
+      "suggested_product_application": "Priority cross-link to Quran Architecture, with separate canonical and historical coordinates.",
+      "editorial_boundary": "Verify per-ayah context and exact hadith; surah-order conclusion is attributed, not settled.",
+      "v2_memory_title_mapping": [
+        30
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        30
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-093-P02",
+          "start_char": 26888,
+          "end_char_exclusive": 27218,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-093-P03",
+          "start_char": 57056,
+          "end_char_exclusive": 57386,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-093-P04",
+          "start_char": 21554,
+          "end_char_exclusive": 21884,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 94,
+      "lecture_id": "YQ-SEERAH-094",
+      "title": "Seerah 94 - The Year of Delegations - Part 1 - Dr. Yasir Qadhi",
+      "section": "Accountability, delegations and family",
+      "transcript_sha256": "d96fa42e40bc7e14fa30296e586590fbbbb8b04efe0104475831053dcd9309bd",
+      "transcript_chars": 57682,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Delegations",
+        "teaching",
+        "chronology"
+      ],
+      "attributed_observations": "Qadhi presents visitors asking to learn essentials they can teach others; he notes uncertainty in dating some delegations and describes delegations across multiple years.",
+      "suggested_product_application": "New learning-and-teaching pathway and grouped delegation timeline.",
+      "editorial_boundary": "Avoid assigning exact dates where disputed; verify all named groups.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-094-P01",
+          "start_char": 14375,
+          "end_char_exclusive": 14705,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-094-P02",
+          "start_char": 26653,
+          "end_char_exclusive": 26983,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-094-P04",
+          "start_char": 1880,
+          "end_char_exclusive": 2210,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 95,
+      "lecture_id": "YQ-SEERAH-095",
+      "title": "Seerah 95 - The Year of Delegations - Part 2 - Dr. Yasir Qadhi",
+      "section": "Accountability, delegations and family",
+      "transcript_sha256": "2e9df5b19fcb20c1cc89ebd336c00320ba767509334a412db307e81a2162e000",
+      "transcript_chars": 67394,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Invitation",
+        "education",
+        "responsibility"
+      ],
+      "attributed_observations": "Qadhi cites Tufayl's request for supplication for his tribe and relates leadership to eagerness for Qur'anic learning in another delegation.",
+      "suggested_product_application": "Community teachers and knowledgeable-service receipt.",
+      "editorial_boundary": "Confirm individuals' names and exact primary report wording.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-095-P01",
+          "start_char": 4630,
+          "end_char_exclusive": 4960,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-095-P03",
+          "start_char": 60735,
+          "end_char_exclusive": 61065,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 96,
+      "lecture_id": "YQ-SEERAH-096",
+      "title": "Seerah 96 - The Year of Delegations - Part 3 - Dr. Yasir Qadhi",
+      "section": "Accountability, delegations and family",
+      "transcript_sha256": "bdcb97d40149987859e86af4ade262894510a3fca08a0df9cef1eaa452506818",
+      "transcript_chars": 71976,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Interfaith encounter",
+        "delegations"
+      ],
+      "attributed_observations": "Qadhi introduces the Christian delegation from Najran and describes the wider geographic reach of delegations in the later Madinan period.",
+      "suggested_product_application": "A respectful interfaith encounter research card and regional context map.",
+      "editorial_boundary": "Verify specific encounters and geography, avoiding generalizations about religious groups.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-096-P02",
+          "start_char": 37557,
+          "end_char_exclusive": 37887,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-096-P03",
+          "start_char": 57497,
+          "end_char_exclusive": 57827,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 97,
+      "lecture_id": "YQ-SEERAH-097",
+      "title": "Seerah 97 - Maria the Copt & Death of Ibrahim - Dr. Yasir Qadhi",
+      "section": "Accountability, delegations and family",
+      "transcript_sha256": "da72c39f18967d36864edaf15be19c125d035bd4096209a4dfd00295939874a9",
+      "transcript_chars": 65763,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Family",
+        "bereavement",
+        "careful attribution"
+      ],
+      "attributed_observations": "Qadhi identifies transmitted accounts of Ibrahim’s death, discusses the eclipse reports and distinguishes the sources that link them explicitly; he states uncertainty about the timing of Maria’s conversion.",
+      "suggested_product_application": "Priority family-grief memory with a separate evidence drawer for the eclipse and Maria.",
+      "editorial_boundary": "Verify hadith and avoid invented emotions, exact timings or causal conflation; handle slavery and family context carefully.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-097-P02",
+          "start_char": 34557,
+          "end_char_exclusive": 34887,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-097-P03",
+          "start_char": 62078,
+          "end_char_exclusive": 62408,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-097-P05",
+          "start_char": 40749,
+          "end_char_exclusive": 41053,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-097-P06",
+          "start_char": 41964,
+          "end_char_exclusive": 42244,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 98,
+      "lecture_id": "YQ-SEERAH-098",
+      "title": "Seerah 98 - Marital dispute with the Wives - Dr. Yasir Qadhi",
+      "section": "Accountability, delegations and family",
+      "transcript_sha256": "3312c2b35683b1e1027b192ec0dc1ef0c3a65686a261a17eba1c1e3bd2942807",
+      "transcript_chars": 67607,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Household",
+        "simplicity",
+        "choice"
+      ],
+      "attributed_observations": "Qadhi draws on family accounts to discuss disagreement within households and the Prophet's simple way of life; he notes the wives' choices in the episode.",
+      "suggested_product_application": "Advanced family-character path emphasizing respectful context, not idealized fiction.",
+      "editorial_boundary": "Verify reports, verse references and legal context; no generalized gender expectations or invented private emotions.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-098-P01",
+          "start_char": 15727,
+          "end_char_exclusive": 16057,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-098-P03",
+          "start_char": 47822,
+          "end_char_exclusive": 48152,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-098-P04",
+          "start_char": 10234,
+          "end_char_exclusive": 10564,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 99,
+      "lecture_id": "YQ-SEERAH-099",
+      "title": "Seerah 99 - Verse of Sword & Hajj of Abu Bakr - Dr. Yasir Qadhi",
+      "section": "Accountability, delegations and family",
+      "transcript_sha256": "801e86eadef71e245651d5d72ccdf5534c6fee4ba72a5c72dd13fef03868d635",
+      "transcript_chars": 65027,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Pilgrimage",
+        "revelation",
+        "chronology"
+      ],
+      "attributed_observations": "Qadhi distinguishes chronological settings of al-Anfal and al-Tawbah and describes Abu Bakr's pilgrimage leadership with Ali and Abu Hurayrah in the account.",
+      "suggested_product_application": "Pilgrimage continuity before the Farewell Hajj; Quran context candidate.",
+      "editorial_boundary": "Contested interpretive discourse belongs in an advanced review, not generalized modern injunctions.",
+      "v2_memory_title_mapping": [
+        31
+      ],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-099-P02",
+          "start_char": 23695,
+          "end_char_exclusive": 24025,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-099-P03",
+          "start_char": 44875,
+          "end_char_exclusive": 45205,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 100,
+      "lecture_id": "YQ-SEERAH-100",
+      "title": "Seerah 100 - The Farewell Hajj - Dr. Yasir Qadhi",
+      "section": "Farewell and passing",
+      "transcript_sha256": "f69ca7d70e8a7601d4935e5949a8d596e96f031f19ef52e6b9eaf5aa2964a8a0",
+      "transcript_chars": 72233,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Pilgrimage",
+        "equality",
+        "chronology"
+      ],
+      "attributed_observations": "Qadhi discusses the naming of the Farewell Hajj, contrasts earlier pilgrimage practices with the received practice, and notes disagreement about dating the obligation.",
+      "suggested_product_application": "Final pilgrimage memory with sacred-place and worship context.",
+      "editorial_boundary": "Verify each sermon excerpt individually; no synthetic composite quotation or exact disputed date.",
+      "v2_memory_title_mapping": [
+        31
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        31
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-100-P01",
+          "start_char": 5246,
+          "end_char_exclusive": 5576,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-100-P02",
+          "start_char": 27937,
+          "end_char_exclusive": 28267,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-100-P04",
+          "start_char": 1429,
+          "end_char_exclusive": 1759,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 101,
+      "lecture_id": "YQ-SEERAH-101",
+      "title": "Seerah 101 - The Death of Prophet Muhammad - Dr. Yasir Qadhi",
+      "section": "Farewell and passing",
+      "transcript_sha256": "a8c6e1a8ab1a56b6c631fe1b73b7d59c90881080c3ace13a96c867a511a662b2",
+      "transcript_chars": 97028,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_candidate_not_publication_approved",
+      "themes": [
+        "Final illness",
+        "grief",
+        "remembrance"
+      ],
+      "attributed_observations": "Qadhi discusses Abu Bakr's response to a public address, narrations about leading prayer during the illness, and accounts following the death.",
+      "suggested_product_application": "Final chapter of the life journey; compassionate remembrance rather than dramatic reenactment.",
+      "editorial_boundary": "Verify variant reports and exact dates, retain dignity and no invented dialogue.",
+      "v2_memory_title_mapping": [
+        32
+      ],
+      "v2_1_previously_inspected_for_memory": [
+        32
+      ],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-101-P01",
+          "start_char": 30415,
+          "end_char_exclusive": 30745,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-101-P02",
+          "start_char": 39918,
+          "end_char_exclusive": 40248,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-101-P03",
+          "start_char": 67651,
+          "end_char_exclusive": 67981,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 102,
+      "lecture_id": "YQ-SEERAH-102",
+      "title": "Seerah 102 - The Mosque & Grave of Muhammad - Dr. Yasir Qadhi",
+      "section": "Post-lifetime context and succession debates",
+      "transcript_sha256": "b74a4408c7162ccde9a3b5448f3f46641182aba1ef7b5c821c818d4bbbf9dd2a",
+      "transcript_chars": 75109,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Place",
+        "burial",
+        "later history"
+      ],
+      "attributed_observations": "Qadhi discusses variant reports about the space adjoining the mosque, later expansion and differing explanations of objections.",
+      "suggested_product_application": "Separate post-lifetime sacred-place history annex.",
+      "editorial_boundary": "No claimed architectural precision without sources; weak chains and later polemics must be flagged.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-102-P01",
+          "start_char": 9336,
+          "end_char_exclusive": 9666,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-102-P02",
+          "start_char": 28715,
+          "end_char_exclusive": 29045,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-102-P03",
+          "start_char": 60938,
+          "end_char_exclusive": 61268,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-102-P04",
+          "start_char": 36552,
+          "end_char_exclusive": 36882,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 103,
+      "lecture_id": "YQ-SEERAH-103",
+      "title": "Seerah 103 - The 1st Rightful Khalifah of Islam Part 1: Incident of the Scrolls - Dr. Yasir Qadhi",
+      "section": "Post-lifetime context and succession debates",
+      "transcript_sha256": "6c02a812259370b8b9c1b41bcd3e95100add364e5c481b9335ae8ff1ff27eb5e",
+      "transcript_chars": 23593,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Source criticism",
+        "disagreement",
+        "succession"
+      ],
+      "attributed_observations": "Qadhi treats the scroll incident as transmitted history and draws a lesson about disagreement; he introduces the succession discussion.",
+      "suggested_product_application": "Research-only advanced transition to post-lifetime history.",
+      "editorial_boundary": "Contested interpretations require balanced sources; avoid sectarian assertions and spiritual rankings.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-103-P01",
+          "start_char": 7037,
+          "end_char_exclusive": 7367,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-103-P02",
+          "start_char": 8075,
+          "end_char_exclusive": 8405,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    },
+    {
+      "lecture": 104,
+      "lecture_id": "YQ-SEERAH-104",
+      "title": "Seerah 104 - The 1st Rightful Khalifah of Islam Part 2: Election of Abu Bakr - Dr. Yasir Qadhi",
+      "section": "Post-lifetime context and succession debates",
+      "transcript_sha256": "068d01c2682d7b6bc83592bd44d652f8116dfa4def4fea7b833c70f0ea526732",
+      "transcript_chars": 68006,
+      "review_status": "selected passages reviewed; further primary-source checking required",
+      "audio_verified": false,
+      "source_audio_timestamp": null,
+      "editorial_state": "research_only_specialist_review",
+      "themes": [
+        "Succession",
+        "testimony",
+        "governance"
+      ],
+      "attributed_observations": "Qadhi emphasizes the limits of surviving eyewitness testimony in the succession discussion and advances his own reading of leadership-related hadith.",
+      "suggested_product_application": "Separate historiography annex and lesson on evidentiary limits.",
+      "editorial_boundary": "Do not conflate attributed Sunni interpretation with universally agreed history; multi-perspective review required.",
+      "v2_memory_title_mapping": [],
+      "v2_1_previously_inspected_for_memory": [],
+      "passage_locators": [
+        {
+          "anchor_id": "YQ-104-P02",
+          "start_char": 35654,
+          "end_char_exclusive": 35984,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        },
+        {
+          "anchor_id": "YQ-104-P03",
+          "start_char": 55034,
+          "end_char_exclusive": 55364,
+          "locator_kind": "offset_in_archived_normalized_transcript",
+          "audio_verified": false
+        }
+      ]
+    }
+  ]
+}
